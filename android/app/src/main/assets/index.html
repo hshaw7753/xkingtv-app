@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SM7BDJXH5H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // Tell visits from the Android app apart from the website.
+  (function () {
+    var m = navigator.userAgent.match(/MovieDeckApp\/([\d.]+)/);
+    gtag('set', 'user_properties', { app_platform: m ? 'android_app' : 'web', app_version: m ? m[1] : '' });
+  })();
+
+  gtag('config', 'G-SM7BDJXH5H');
+
+  // Force clear old service workers and caches causing the ghost buffering circle
+  if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function(registrations) {
+          for(let registration of registrations) {
+              registration.unregister();
+          }
+      });
+  }
+  if ('caches' in window) {
+      caches.keys().then(function(names) {
+          for (let name of names) caches.delete(name);
+      });
+  }
+</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>XKing TV NI Premium VOD – Discover XKing TV NI Premium VOD — Movies, Trailers, Cast and Ratings</title>
+    <meta name="description" content="Explore trending movies and TV series on XKing TV NI Premium VOD. Watch trailers, see the cast, ratings and where to stream, browse collections and keep a watchlist, all in one place." />
+    <link rel="canonical" id="canonical" href="https://moviedeck.xyz/" />
+    <meta name="theme-color" content="#090911" />
+    <meta name="application-name" content="XKing TV NI Premium VOD" />
+
+    <meta property="og:site_name" content="XKing TV NI Premium VOD" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://moviedeck.xyz/" />
+    <meta property="og:title" content="XKing TV NI Premium VOD – Discover Movies & TV Shows" />
+    <meta property="og:description" content="Trending movies and series, trailers, cast, ratings, collections and where to stream, all in one place." />
+    <meta property="og:image" content="https://moviedeck.xyz/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The XKing TV NI home page" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="XKing TV NI Premium VOD – Discover Movies & TV Shows" />
+    <meta name="twitter:description" content="Trending movies and series, trailers, cast, ratings, collections and where to stream, all in one place." />
+    <meta name="twitter:image" content="https://moviedeck.xyz/assets/og-image.jpg" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://moviedeck.xyz/#website",
+          "url": "https://moviedeck.xyz/",
+          "name": "XKing TV NI Premium VOD",
+          "description": "Discover movies and TV shows: trailers, cast, ratings and where to stream.",
+          "inLanguage": "en",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": { "@type": "EntryPoint", "urlTemplate": "https://moviedeck.xyz/?q={search_term_string}" },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "XKing TV NI Premium VOD",
+          "url": "https://moviedeck.xyz/",
+          "applicationCategory": "EntertainmentApplication",
+          "operatingSystem": "Any",
+          "image": "https://moviedeck.xyz/assets/og-image.jpg",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+        }
+      ]
+    }
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://api.themoviedb.org" crossorigin>
+    <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
+    <link rel="prefetch" href="https://api.themoviedb.org/3/trending/all/day?api_key=4803cc94c4172a32fc2851dda48d254f">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      // Keep the logo hidden until its font is ready, so it never jumps
+      // from a fallback font to the real one on reload.
+      (function () {
+        var root = document.documentElement;
+        function ready() { root.classList.add('fonts-ready'); }
+        var ua = navigator.userAgent;
+        if (/MovieDeckApp\//.test(ua)) root.classList.add('in-app');
+        else if (/Android/i.test(ua)) root.classList.add('is-android');
+        if (!document.fonts || !document.fonts.load) return ready();
+        Promise.race([
+          document.fonts.load('800 1em "Plus Jakarta Sans"'),
+          new Promise(function (r) { setTimeout(r, 1500); })
+        ]).then(ready, ready);
+      })();
+    </script>
+    <link rel="stylesheet" href="style.css?v=33" />
+    <link rel="stylesheet" href="ui.css?v=21" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <link rel="icon" id="favicon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+    <link rel="canonical" href="https://moviedeck.xyz" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "XKing TV NI Premium VOD",
+      "url": "https://moviedeck.xyz",
+      "description": "Premium movie and TV show explorer with a glassmorphism design.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://moviedeck.xyz/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+  </head>
+  <body oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+    <div id="global-loader">
+        <div class="loader-content">
+            <div class="logo-loader">XKing TV NI</div>
+        </div>
+    </div>
+
+    <!-- <div id="adblock-msg" class="adblock-overlay">
+        <div class="adblock-card">
+            <div class="adblock-icon-large">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="adblock-text">
+                <h3>AdBlocker Recommended</h3>
+                <p>For the best cinematic experience, we highly recommend enabling an <b>AdBlocker</b>.</p> -->
+                <!-- <p style="font-size: 0.9rem; margin-top: 10px; color: #ccc;">Don't have one? Get <a href="https://adguard.com/" target="_blank" rel="noopener noreferrer" style="color: #46d369; text-decoration: none; font-weight: bold;">AdGuard</a> or search for an ad blocker in your browser's extension store.</p> -->
+            <!-- </div>
+            <button class="btn-adblock-close" onclick="closeAdblockMsg()"><i class="fas fa-times"></i></button>
+        </div>
+    </div> -->
+
+    <aside class="sidebar" id="sidebar" aria-label="Main menu">
+      <a href="#" class="side-brand" onclick="loadContent('home'); return false;" aria-label="XKing TV NI Premium VOD home">
+        <span class="side-mark"><svg class="deck-mark" viewBox="19 26 58 58" aria-hidden="true" focusable="false"><defs><linearGradient id="mdg-side" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--primary)"/><stop offset="1" style="stop-color:var(--secondary)"/></linearGradient></defs><path d="M44 31H66A6 6 0 0 1 72 37V71A6 6 0 0 1 66 77H44A6 6 0 0 1 38 71V37A6 6 0 0 1 44 31Z" fill="url(#mdg-side)" opacity=".35" transform="rotate(-18 55 76)"/><path d="M44 31H66A6 6 0 0 1 72 37V71A6 6 0 0 1 66 77H44A6 6 0 0 1 38 71V37A6 6 0 0 1 44 31Z" fill="url(#mdg-side)" opacity=".65" transform="rotate(-8 55 76)"/><path d="M44 31H66A6 6 0 0 1 72 37V71A6 6 0 0 1 66 77H44A6 6 0 0 1 38 71V37A6 6 0 0 1 44 31Z" fill="url(#mdg-side)"/><path d="M50 45V63L65 54Z" style="fill:var(--on-primary,#fff)"/></svg></span>
+        <span class="side-name">XKing TV NI</span>
+      </a>
+      <nav class="side-nav">
+        <a href="#" class="side-link" data-nav="nav-home" onclick="loadContent('home'); return false;" title="Home"><i class="fas fa-house"></i><span>Home</span></a>
+        <a href="#" class="side-link" data-nav="nav-search" onclick="openSearchPage(); return false;" title="Search"><i class="fas fa-magnifying-glass"></i><span>Search</span></a>
+        <a href="#" class="side-link" data-nav="nav-explore" onclick="loadExplore(); return false;" title="Explore"><i class="fas fa-compass"></i><span>Explore</span></a>
+        <p class="side-label">Media</p>
+        <a href="#" class="side-link" data-nav="nav-movie" onclick="loadContent('movie'); return false;" title="Movies"><i class="fas fa-film"></i><span>Movies</span></a>
+        <a href="#" class="side-link" data-nav="nav-tv" onclick="loadContent('tv'); return false;" title="TV Series"><i class="fas fa-tv"></i><span>TV Series</span></a>
+        <a href="#" class="side-link" data-nav="nav-list" onclick="loadWishlist(); return false;" title="Watchlist"><i class="fas fa-bookmark"></i><span>Watchlist</span></a>
+        <button type="button" class="side-link" id="side-surprise" onclick="toggleSurprise(event)" title="Surprise Me" aria-haspopup="dialog"><i class="fas fa-dice"></i><span>Surprise Me</span></button>
+        <p class="side-label">More</p>
+        <a href="#" class="side-link" data-nav="nav-settings" onclick="loadSettings(); return false;" title="Settings"><i class="fas fa-gear"></i><span>Settings</span></a>
+        <a href="/app/" class="side-link get-app" title="Android app"><i class="fab fa-android"></i><span>Android app</span></a>
+        <a href="#" class="side-link" onclick="showTextModal('shortcuts'); return false;" title="Keyboard shortcuts"><i class="fas fa-keyboard"></i><span>Shortcuts</span></a>
+        <a href="#" class="side-link" onclick="showTextModal('dmca'); return false;" title="Legal / DMCA"><i class="fas fa-file-lines"></i><span>Legal / DMCA</span></a>
+      </nav>
+      <button type="button" class="side-collapse" onclick="toggleSidebar()" aria-label="Collapse menu" title="Collapse menu">
+        <i class="fas fa-angles-left"></i><span>Collapse</span>
+      </button>
+    </aside>
+
+    <nav class="navbar" id="navbar">
+      <div class="nav-left">
+        <a href="#home" class="logo" onclick="loadContent('home'); return false;" style="text-decoration: none;"><svg class="deck-mark nav-mark" viewBox="19 26 58 58" aria-hidden="true" focusable="false"><defs><linearGradient id="mdg-nav" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--primary)"/><stop offset="1" style="stop-color:var(--secondary)"/></linearGradient></defs><path d="M44 31H66A6 6 0 0 1 72 37V71A6 6 0 0 1 66 77H44A6 6 0 0 1 38 71V37A6 6 0 0 1 44 31Z" fill="url(#mdg-nav)" opacity=".35" transform="rotate(-18 55 76)"/><path d="M44 31H66A6 6 0 0 1 72 37V71A6 6 0 0 1 66 77H44A6 6 0 0 1 38 71V37A6 6 0 0 1 44 31Z" fill="url(#mdg-nav)" opacity=".65" transform="rotate(-8 55 76)"/><path d="M44 31H66A6 6 0 0 1 72 37V71A6 6 0 0 1 66 77H44A6 6 0 0 1 38 71V37A6 6 0 0 1 44 31Z" fill="url(#mdg-nav)"/><path d="M50 45V63L65 54Z" style="fill:var(--on-primary,#fff)"/></svg>XKing TV NI</a>
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active" id="nav-home" onclick="loadContent('home'); return false;">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#tv" class="nav-link" id="nav-tv" onclick="loadContent('tv'); return false;">TV Series</a>
+          </li>
+          <li class="nav-item">
+            <a href="#movie" class="nav-link" id="nav-movie" onclick="loadContent('movie'); return false;">Movies</a>
+          </li>
+          <li class="nav-item">
+            <a href="#explore" class="nav-link" id="nav-explore" onclick="loadExplore(); return false;">Explore</a>
+          </li>
+          <li class="nav-item">
+            <a href="#list" class="nav-link" id="nav-list" onclick="loadWishlist(); return false;">Watchlist</a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <div class="search-container">
+          <button type="button" class="nav-search-btn" onclick="toggleSearch()" aria-label="Search" title="Search (/)">
+            <i class="fas fa-search nav-icon" style="color: var(--primary);"></i>
+          </button>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search movies and series"
+            autocomplete="off"
+            enterkeyhint="search"
+            aria-label="Search movies and series"
+          />
+        </div>
+
+        <div class="surprise-container" style="position: relative; cursor: pointer;">
+          <div class="surprise-box" onclick="toggleSurprise(event)" title="Surprise Me!">
+            <i class="fas fa-dice nav-icon" style="color: var(--primary);"></i>
+          </div>
+
+        </div>
+
+
+        <div class="profile-container">
+          <div class="profile-icon" onclick="loadSettings()" title="Settings" role="button" aria-label="Settings">
+            <i class="fas fa-smile" style="color: white; font-size: 18px"></i>
+          </div>
+
+        </div>
+        <div class="menu-toggle" onclick="toggleMobileMenu()">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Menus: opened from the sidebar (desktop) or the top bar (phone) -->
+    <div class="surprise-panel" id="surprise-dropdown" role="dialog" aria-label="Surprise me" onclick="event.stopPropagation()">
+            <p class="sp-label">What do you feel like?</p>
+            <div class="sp-segment" role="radiogroup" aria-label="Type">
+              <button type="button" role="radio" data-type="any" onclick="setSurpriseType('any')">Anything</button>
+              <button type="button" role="radio" data-type="movie" onclick="setSurpriseType('movie')">Movie</button>
+              <button type="button" role="radio" data-type="tv" onclick="setSurpriseType('tv')">Series</button>
+            </div>
+            <div class="sp-row">
+              <p class="sp-label">Genres <span class="sp-hint">pick any</span></p>
+              <button type="button" class="link-btn" id="sp-clear" onclick="clearSurpriseGenres()" hidden>Clear</button>
+            </div>
+            <div class="sp-chips" id="sp-chips"></div>
+            <button type="button" class="sp-go" onclick="startSurprise()">
+              <i class="fas fa-dice"></i> Surprise me
+            </button>
+          </div>
+
+
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="logo">XKing TV NI</div>
+            <i class="fas fa-times" onclick="toggleMobileMenu()" style="font-size: 1.5rem; cursor: pointer;"></i>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#" onclick="toggleMobileMenu(); openSearchPage();">Search</a></li>
+            <li><a href="#home" onclick="loadContent('home'); toggleMobileMenu();">Home</a></li>
+            <li><a href="#tv" onclick="loadContent('tv'); toggleMobileMenu();">TV Series</a></li>
+            <li><a href="#movie" onclick="loadContent('movie'); toggleMobileMenu();">Movies</a></li>
+            <li><a href="#explore" onclick="loadExplore(); toggleMobileMenu();">Explore</a></li>
+            <li><a href="#list" onclick="loadWishlist(); toggleMobileMenu();">Watchlist</a></li>
+            <li><a href="#" onclick="loadSettings(); toggleMobileMenu();">Settings</a></li>
+            <li class="get-app"><a href="/app/"><i class="fab fa-android"></i> Get the Android app</a></li>
+        </ul>
+    </div>
+
+    <header class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-dots" id="hero-dots" aria-label="Featured titles"></div>
+      <div class="hero-content" id="hero-content-box">
+        <p class="hero-eyebrow" id="hero-eyebrow"></p>
+        <h1 class="hero-title" id="hero-title"XKing TV NI</h1>
+        <div class="hero-chips" id="hero-chips"></div>
+        <p class="hero-desc" id="hero-desc">
+          Discover trending movies and series, watch trailers and keep a watchlist, all in one place.
+        </p>
+        <div id="hero-buttons" class="hero-buttons" style="display: none;">
+          <button class="btn btn-white hero-play" onclick="playMedia(window.currentHeroItem)">
+            <i class="fas fa-play"></i> <span class="btn-text">Play</span>
+          </button>
+          <button class="btn btn-grey btn-square" onclick="playTrailer(window.currentHeroItem)" title="Trailer" aria-label="Watch trailer">
+            <i class="fas fa-film"></i>
+          </button>
+          <button class="btn btn-grey btn-square" onclick="addToWishlistHero()" title="Add to Watchlist" aria-label="Add to Watchlist">
+            <i class="fas fa-plus"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="main-content"></div>
+
+    <div class="modal-overlay" id="modal" onclick="closeModal(event)">
+      <div class="modal-card">
+        <button class="modal-close" onclick="closeModal(event)">
+          <i class="fas fa-times"></i>
+        </button>
+        <div class="modal-hero" id="m-bg">
+          <div class="modal-gradient"></div>
+          <div class="modal-content-layer">
+            <h2 class="modal-title" id="m-title">Title</h2>
+            <div class="modal-buttons">
+              <button class="btn btn-white" onclick="playMedia(currentModalItem)">
+                <i class="fas fa-play"></i> <span class="btn-text" id="m-play-text">Play</span>
+              </button>
+              <button class="btn btn-grey" onclick="playTrailer(currentModalItem)">
+                <i class="fas fa-film"></i> <span class="btn-text">Trailer</span>
+              </button>
+              <button class="btn btn-grey" onclick="addToWishlistModal()">
+                <i class="fas fa-plus"></i> <span class="btn-text">Watchlist</span>
+              </button>
+              <button class="btn btn-grey" onclick="showCast(currentModalItem)">
+                <i class="fas fa-users"></i> <span class="btn-text">Cast</span>
+              </button>
+              <button class="btn btn-grey" onclick="shareContent()">
+                <i class="fas fa-share-alt"></i> <span class="btn-text">Share</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="modal-info-container">
+          <div>
+            <div class="meta-line">
+              <span id="m-date">2023</span>
+              <span class="badge-imdb" id="m-imdb">IMDb 8.5</span>
+              <span id="m-genres" style="color: #bbb; margin-left: 15px;">Loading...</span>
+            </div>
+            <div class="modal-body-content">
+                <p id="m-desc" class="modal-desc"></p>
+                <div id="m-extra-info" class="modal-extra-info" style="display: none; margin-bottom: 0px; color: #ccc; font-size: 0.95rem; line-height: 1.8;">
+                    <div><strong style="color: white; width: 80px; display: inline-block;">Director:</strong> <span id="m-director"></span></div>
+                    <div><strong style="color: white; width: 80px; display: inline-block;">Budget:</strong> <span id="m-budget"></span></div>
+                    <div><strong style="color: white; width: 80px; display: inline-block;">Revenue:</strong> <span id="m-revenue"></span></div>
+                </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="modal-tabs">
+            <div class="modal-tab active" onclick="switchModalTab('more-like-this')">More Like This</div>
+            <div class="modal-tab" onclick="switchModalTab('reviews')">Reviews</div>
+        </div>
+
+        <div id="reviews-section" class="reviews-section" style="display: none;">
+            <div id="reviews-list"></div>
+        </div>
+
+        <div id="tv-section" style="display: none">
+          <div class="season-header">
+            <h3>Episodes</h3>
+            <select
+              id="season-select"
+              class="season-selector"
+              onchange="changeSeason(this.value)"
+            ></select>
+          </div>
+          <div id="episode-list"></div>
+        </div>
+        <div class="more-like-this-container" id="rec-section">
+          <div class="recommendation-grid" id="rec-grid"></div>
+        </div>
+      </div>
+    </div>
+
+
+    <button type="button" id="ep-sheet-toggle" onclick="toggleEpisodeSheet()" aria-label="Episodes">📺 Episodes</button>
+  <div id="ep-sheet" role="dialog" aria-label="Episodes">
+    <div class="ep-sheet-head">
+      <strong>Episodes</strong>
+      <button type="button" class="ep-sheet-close" onclick="toggleEpisodeSheet(false)" aria-label="Close">✕</button>
+    </div>
+    <select id="ep-sheet-season" onchange="loadSheetEpisodes(this.value)" aria-label="Season"></select>
+    <div id="ep-sheet-list"></div>
+  </div>
+  <div id="video-overlay" class="player watch" role="dialog" aria-modal="true" aria-labelledby="video-title">
+      <button type="button" class="watch-toggle watch-nav-toggle" onclick="toggleSidebar()" aria-label="Collapse menu" title="Collapse menu">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="watch-main">
+        <header class="watch-top">
+          <button class="watch-back" onclick="closeVideo()" aria-label="Back" title="Back (Esc)">
+            <i class="fas fa-arrow-left"></i>
+          </button>
+          <div class="player-heading">
+            <span id="video-title" class="player-title"></span>
+            <span id="video-subtitle" class="player-subtitle"></span>
+          </div>
+        </header>
+
+        <div class="player-stage">
+          <iframe id="video-frame" title="Video player" allowfullscreen allow="autoplay; fullscreen; encrypted-media; picture-in-picture" referrerpolicy="origin"></iframe>
+          <div id="player-veil" class="player-veil" aria-hidden="true">
+            <img id="player-veil-poster" alt="" hidden>
+            <div id="player-veil-title"></div>
+            <div class="player-spinner"></div>
+            <span id="player-veil-text">Connecting to Server 1…</span>
+            <button type="button" id="player-veil-skip" hidden>Show player</button>
+          </div>
+          <div id="player-soon" class="player-soon" hidden>
+            <span class="player-soon-badge"><i class="fas fa-calendar"></i> Not out yet</span>
+            <strong id="player-soon-title"></strong>
+            <span id="player-soon-text"></span>
+          </div>
+        </div>
+
+        <section class="now-bar">
+          <div class="now-text">
+            <span class="now-label"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="now-label">Now Playing</span></span>
+            <span class="now-title" id="now-title"></span>
+          </div>
+          <div class="ep-stepper" id="episode-nav" hidden>
+            <button class="now-btn sm" id="btn-prev-ep" onclick="prevEpisode()" aria-label="Previous episode" title="Previous episode (P)">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <span id="current-ep-info" class="ep-stepper-label">S1 · E1</span>
+            <button class="now-btn sm" id="btn-next-ep" onclick="nextEpisode()" aria-label="Next episode" title="Next episode (N)">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+          <div class="now-actions">
+            <button type="button" class="now-btn" id="watch-list-btn" onclick="toggleWatchlistPlaying()" aria-label="Add to Watchlist" title="Add to Watchlist">
+              <i class="fas fa-plus"></i>
+            </button>
+            <button type="button" class="now-btn" onclick="sharePlaying()" aria-label="Share" title="Share a link">
+              <i class="fas fa-share-nodes"></i>
+            </button>
+            <a id="video-external-link" class="now-btn" href="#" target="_blank" rel="noopener" aria-label="Open in a new tab" title="Open this server in a new tab">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </section>
+
+        <div id="watch-servers">
+          <p class="srv-note"><i class="fas fa-circle-info"></i> Not playing? Pick another server. An ad blocker or the Brave browser helps too.</p>
+          <div id="src-menu" class="srv-grid" role="listbox" aria-label="Choose a server"></div>
+        </div>
+
+        <section id="watch-episodes" class="watch-episodes" hidden>
+          <div class="we-head">
+            <h3>Episodes</h3>
+            <select id="watch-season" class="we-season" onchange="loadWatchEpisodes(this.value)" aria-label="Season"></select>
+          </div>
+          <div id="watch-episode-list" class="we-list"></div>
+        </section>
+
+        <section class="watch-recs" id="watch-recs" hidden>
+          <div class="row-header">
+            <h2>Recommended</h2>
+            <div class="row-tools" id="watch-recs-tools"></div>
+          </div>
+          <div class="row-posters" id="watch-recs-row"></div>
+        </section>
+
+        <p class="watch-disclaimer">XKing TV NI does not host any files. Videos are streamed from third-party services.</p>
+      </div>
+
+      <button type="button" class="watch-toggle watch-side-toggle" onclick="toggleWatchPanel()" aria-label="Hide details" title="Hide details">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+
+      <aside class="watch-side" id="watch-side" aria-label="About this title">
+        <div class="ws-card ws-intro">
+          <div class="ws-backdrop" id="ws-backdrop" aria-hidden="true"></div>
+          <div class="ws-top">
+            <div class="ws-poster">
+              <img id="ws-poster" alt="">
+              <span id="ws-rating" class="ws-rating" hidden></span>
+            </div>
+            <dl class="ws-facts" id="ws-facts"></dl>
+          </div>
+          <h2 id="ws-title" class="ws-title"></h2>
+          <p id="ws-overview" class="ws-overview"></p>
+          <div id="ws-genres" class="ws-genres"></div>
+          <div id="ws-trailers-wrap" hidden>
+            <h3 class="ws-h">Trailers</h3>
+            <div id="ws-trailers" class="ws-trailers"></div>
+          </div>
+        </div>
+        <div class="ws-card" id="ws-cast-wrap" hidden>
+          <div class="ws-head">
+            <h3 class="ws-h">Cast</h3>
+            <button type="button" class="ws-more" id="ws-cast-all" onclick="toggleCastAll()"></button>
+          </div>
+          <div id="ws-cast" class="ws-cast"></div>
+        </div>
+      </aside>
+    </div>
+
+    <div id="trailer-overlay" class="video-overlay" onclick="closeTrailer()">
+      <div class="video-close-btn" onclick="closeTrailer()">
+        <i class="fas fa-times"></i>
+      </div>
+      <div class="video-container" onclick="event.stopPropagation()">
+        <iframe id="trailer-frame" width="100%" height="100%" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="person-modal" onclick="closePersonModal(event)">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closePersonModal(event)">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="modal-back" id="p-back-btn" onclick="goBackToMovie()" style="display:none;">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <div class="person-content" style="padding: 40px;">
+                <div style="display: flex; gap: 30px; flex-wrap: wrap;">
+                    <div id="p-img-container" style="flex: 0 0 300px;">
+                        <img id="p-img" src="" style="width: 100%; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.5);">
+                    </div>
+                    <div style="flex: 1; min-width: 300px;">
+                        <h2 id="p-name" style="font-size: 2.5rem; margin-bottom: 20px;">Name</h2>
+                        <p id="p-bio" style="color: #ccc; line-height: 1.6; margin-bottom: 30px; max-height: 200px; overflow-y: auto;">Bio...</p>
+                        <div class="meta-line" id="p-meta" style="flex-wrap: wrap; white-space: normal;">
+                            <span id="p-birth" style="color: #aaa;">Born: -</span>
+                            <span id="p-place" style="color: #aaa;">Place: -</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-top: 30px;" id="p-known-for-container">
+                     <h3 id="p-known-for">Known For</h3>
+                     <div class="recommendation-grid" id="p-credits-grid" style="margin-top: 15px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-inline-container">
+            <div class="footer-copyright">
+                <p>&copy; 2026 XKing TV NI</p>
+            </div>
+            
+            <div class="footer-social-icons">
+                <a href="https://github.com/itzzharshil" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/itzzharshil" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://instagram.com/itzzharshil" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:hello@harshil.xyz" class="social-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <div class="footer-legal-inline">
+                <a href="/movie/">Movies</a><span>|</span>
+                <a href="/tv/">TV Shows</a><span>|</span>
+                <a href="/app/" class="get-app">Android app</a><span class="get-app">|</span>
+                <a href="javascript:void(0)" onclick="showTextModal('privacy'); return false;">Privacy</a><span>|</span>
+                <a href="javascript:void(0)" onclick="showTextModal('terms'); return false;">Terms</a><span>|</span>
+                <a href="javascript:void(0)" onclick="showTextModal('dmca'); return false;">DMCA</a>
+            </div>
+
+            <div class="footer-attribution">
+                <p>Powered by <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a></p>
+            </div>
+        </div>
+        <div class="footer-disclaimer">
+            <p>This site does not store any files on its servers. All media is hosted on third-party services.</p>
+        </div>
+    </footer>
+
+    <div id="text-modal" class="modal-overlay" onclick="closeTextModal(event)">
+        <div class="modal-card text-modal-card">
+            <div class="modal-header">
+                <h2 id="tm-title">Title</h2>
+                <div class="modal-close-btn" onclick="closeTextModal(event)">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            <div class="modal-body" id="tm-body">
+            </div>
+        </div>
+    </div>
+
+    <!-- Surprise Me Animation Overlay -->
+    <div id="surprise-overlay" class="surprise-overlay">
+        <div class="surprise-container">
+            <div class="surprise-card" id="surprise-card">
+                <div class="surprise-card-inner" id="surprise-inner">
+                    <div class="surprise-card-front">
+                        <i id="surprise-q" class="fas fa-question" style="font-size: 5rem; color: var(--primary); text-shadow: 0 0 20px var(--primary);"></i>
+                    </div>
+                    <div class="surprise-card-back">
+                        <i class="fas fa-question" style="font-size: 5rem; color: var(--primary); text-shadow: 0 0 20px var(--primary); position: absolute; z-index: 1;"></i>
+                        <img id="surprise-img" src="" alt="Surprise Movie" style="position: absolute; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.6s ease;">
+                    </div>
+                </div>
+            </div>
+            <h2 id="surprise-text" class="surprise-text">Get Ready!</h2>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js" defer></script>
+    <script src="script.js?v=48" defer></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android TV home banner: XKing TV NI artwork on black -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/black" />
+    <item>
+        <bitmap
+            android:src="@drawable/tv_banner_xking"
+            android:gravity="center" />
+    </item>
+</layer-list>

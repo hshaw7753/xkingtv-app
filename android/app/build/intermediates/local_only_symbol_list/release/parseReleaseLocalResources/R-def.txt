@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable app_bg_wave
+drawable splash_logo
+drawable tv_banner
+drawable tv_banner_xking
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+style Theme.MovieDeck
+xml file_paths
+xml network_security_config

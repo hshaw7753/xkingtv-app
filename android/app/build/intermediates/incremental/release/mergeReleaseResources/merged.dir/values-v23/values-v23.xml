@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MovieDeck" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_logo</item>
+        <item name="android:statusBarColor">#FF090911</item>
+        <item name="android:navigationBarColor">#FF090911</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
