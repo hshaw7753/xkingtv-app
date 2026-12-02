@@ -25,7 +25,7 @@ Marking id:chronometer:2131165231 reachable: referenced from E:\XKingTvBuild\and
 Marking id:time:2131165338 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:right_side:2131165318 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:line3:2131165304 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking drawable:notification_icon_background:2131034208 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:notification_icon_background:2131034209 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:notification_main_column:2131165311 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking dimen:notification_top_pad:2130968637 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking dimen:notification_top_pad_large_text:2130968638 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
@@ -34,22 +34,23 @@ Marking id:tag_accessibility_actions:2131165322 reachable: referenced from E:\XK
 Marking id:accessibility_action_clickable_span:2131165184 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:tag_accessibility_clickable_spans:2131165323 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:is_pooling_container_tag:2131165300 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_unhandled_key_event_manager:2131165332 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_unhandled_key_listeners:2131165333 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:call_notification_screening_text:2131492872 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:call_notification_ongoing_text:2131492871 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:call_notification_incoming_text:2131492870 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_unhandled_key_listeners:2131165333 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:default_error_message:2131492875 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:abc_vector_test:2131034112 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:pooling_container_listener_holder_tag:2131165315 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:androidx_compose_ui_view_composition_context:2131165225 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:view_tree_saved_state_registry_owner:2131165343 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking drawable:app_bg_wave:2131034113 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:m3c_snackbar_dismiss:2131492973 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:m3c_dialog:2131492968 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:app_bg_wave:2131034113 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:view_tree_on_back_pressed_dispatcher_owner:2131165342 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:tag_on_apply_window_listener:2131165326 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:tag_window_insets_animation_callback:2131165334 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:view_tree_lifecycle_owner:2131165341 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:pooling_container_listener_holder_tag:2131165315 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:inspection_slot_table_set:2131165299 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking style:DialogWindowTheme:2131558400 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:compose_view_saveable_id_tag:2131165233 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
@@ -58,8 +59,8 @@ Marking id:report_drawn:2131165316 reachable: referenced from E:\XKingTvBuild\an
 Marking attr:alpha:2130837506 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:lStar:2130837540 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:consume_window_insets_tag:2131165234 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_unhandled_key_event_manager:2131165332 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:default_popup_window_title:2131492876 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking drawable:login_logo:2131034201 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:hide_graphics_layer_in_inspector_tag:2131165293 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:tab:2131492999 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:switch_role:2131492998 reachable: referenced from E:\XKingTvBuild\android\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
@@ -216,8 +217,8 @@ cipherSuites
 w
 x
 information
-1.0.0
 ProgressBarRangeInfo
+1.0.1
 data:
 propertyXName
 custom_cache_key
@@ -309,8 +310,8 @@ burlywood
 :Item
 omx.sec.
 TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SH...
-Warning
 pink
+Warning
 .aac
 cmn
 INADEQUATE_SECURITY
@@ -403,9 +404,9 @@ ERROR_CODE_PERMISSION_DENIED
 css
 _isCompleting$volatile
 namath
+onPlayTimeshift
 Bradford
 endColor
-onPlayTimeshift
 quic
 impl
 centerColor
@@ -574,9 +575,9 @@ CONTINUATION
 currentDtvCcPacket
 map.entries
 Outlined
-Rounded.Refresh
 unknown
 undefined
+Rounded.Refresh
 proxySelector
 cornflowerblue
 android.widget.SeekBar
@@ -984,8 +985,8 @@ int2
 int1
 in_tc_v
 in_tc_y
-onCheckForUpdates
 valueType
+onCheckForUpdates
 INTERNAL
 TRACE_TAG_APP
 :cc
@@ -1544,10 +1545,10 @@ GPSHPositioningError
 gzip
 android.media.mediaparser.ts.ignoreAv...
 failure_reason
-onSignOut
 KW
 updateSettings
 Lab
+onSignOut
 KY
 KZ
 LA
@@ -1710,9 +1711,9 @@ connectionCode
 L123
 thistle
 kotlinx.coroutines.semaphore.segmentSize
-onSyncCatalog
 SSL_RSA_EXPORT_WITH_DES40_CBC_SHA
 android.view.accessibility.extra.DATA...
+onSyncCatalog
 Repeated
 ALBUMARTIST
 nebula
@@ -2922,8 +2923,8 @@ HandlerCompat
 TrackGroup
 Medium
 GAP
-createAudioDecoder
 Now
+createAudioDecoder
 Enter
 yellowgreen
 cueTimesUs
@@ -3504,7 +3505,6 @@ application/json
 HttpUtil
 java.util.Set
 sslSocketSession
-Rounded.PlayCircle
 textEmphasis
 Suffix
 Switch
@@ -3781,8 +3781,8 @@ audioTrackInit
 G3421
 FileSource
 video/dv_hevc
-FocalLengthIn35mmFilm
 Rounded.Lock
+FocalLengthIn35mmFilm
 G3423
 fontStyle
 G3426
@@ -4217,8 +4217,8 @@ limegreen
 DpOffset.Unspecified
 ContentDescription
 ContentComponent
-onInstallUpdate
 PsDurationReader
+onInstallUpdate
 view.resources
 scheme
 streamReader
@@ -4425,8 +4425,8 @@ android.intent.action.DEVICE_STORAGE_OK
 auxiliary
 ACTION_SCROLL_LEFT
 android.support.v4.media.description....
-HTTP/1.
 kotlin.Comparable
+HTTP/1.
 groupSlotIndex
 OMX.google.vorbis.decoder
 nature
@@ -4442,8 +4442,8 @@ srp
 TLS_DHE_RSA_WITH_AES_256_CBC_SHA
 DefaultCropSize
 F3213
-updateStatus
 _LifecycleAdapter
+updateStatus
 F3211
 CLEAN
 ENABLED
@@ -4681,8 +4681,8 @@ mediumturquoise
 vodCats
 tappableElement
 LineHeightStyle.Trim.LastLineBottom
-onUpdateSettings
 idle
+onUpdateSettings
 NX541J
 Supporting
 jar:file:
@@ -4753,18 +4753,18 @@ Marking dimen:notification_small_icon_size_as_large:2130968635 used because it m
 Marking dimen:notification_subtext_size:2130968636 used because it matches string pool constant notification
 Marking dimen:notification_top_pad:2130968637 used because it matches string pool constant notification
 Marking dimen:notification_top_pad_large_text:2130968638 used because it matches string pool constant notification
-Marking drawable:notification_action_background:2131034201 used because it matches string pool constant notification
-Marking drawable:notification_bg:2131034202 used because it matches string pool constant notification
-Marking drawable:notification_bg_low:2131034203 used because it matches string pool constant notification
-Marking drawable:notification_bg_low_normal:2131034204 used because it matches string pool constant notification
-Marking drawable:notification_bg_low_pressed:2131034205 used because it matches string pool constant notification
-Marking drawable:notification_bg_normal:2131034206 used because it matches string pool constant notification
-Marking drawable:notification_bg_normal_pressed:2131034207 used because it matches string pool constant notification
-Marking drawable:notification_icon_background:2131034208 used because it matches string pool constant notification
-Marking drawable:notification_oversize_large_icon_bg:2131034209 used because it matches string pool constant notification
-Marking drawable:notification_template_icon_bg:2131034210 used because it matches string pool constant notification
-Marking drawable:notification_template_icon_low_bg:2131034211 used because it matches string pool constant notification
-Marking drawable:notification_tile_bg:2131034212 used because it matches string pool constant notification
+Marking drawable:notification_action_background:2131034202 used because it matches string pool constant notification
+Marking drawable:notification_bg:2131034203 used because it matches string pool constant notification
+Marking drawable:notification_bg_low:2131034204 used because it matches string pool constant notification
+Marking drawable:notification_bg_low_normal:2131034205 used because it matches string pool constant notification
+Marking drawable:notification_bg_low_pressed:2131034206 used because it matches string pool constant notification
+Marking drawable:notification_bg_normal:2131034207 used because it matches string pool constant notification
+Marking drawable:notification_bg_normal_pressed:2131034208 used because it matches string pool constant notification
+Marking drawable:notification_icon_background:2131034209 used because it matches string pool constant notification
+Marking drawable:notification_oversize_large_icon_bg:2131034210 used because it matches string pool constant notification
+Marking drawable:notification_template_icon_bg:2131034211 used because it matches string pool constant notification
+Marking drawable:notification_template_icon_low_bg:2131034212 used because it matches string pool constant notification
+Marking drawable:notification_tile_bg:2131034213 used because it matches string pool constant notification
 Marking id:notification_background:2131165310 used because it matches string pool constant notification
 Marking id:notification_main_column:2131165311 used because it matches string pool constant notification
 Marking id:notification_main_column_container:2131165312 used because it matches string pool constant notification
@@ -5256,6 +5256,7 @@ Marking attr:player_layout_id:2130837548 used because it matches string pool con
 @drawable/ic_call_answer_video_low : reachable=false
 @drawable/ic_call_decline : reachable=true
 @drawable/ic_call_decline_low : reachable=false
+@drawable/login_logo : reachable=true
 @drawable/notification_action_background : reachable=true
     @color/androidx_core_ripple_material_light
     @dimen/compat_button_inset_horizontal_material
@@ -6047,19 +6048,20 @@ The root reachable resources are:
  drawable:ic_call_answer:2131034195
  drawable:ic_call_answer_video:2131034197
  drawable:ic_call_decline:2131034199
- drawable:notification_action_background:2131034201
- drawable:notification_bg:2131034202
- drawable:notification_bg_low:2131034203
- drawable:notification_bg_low_normal:2131034204
- drawable:notification_bg_low_pressed:2131034205
- drawable:notification_bg_normal:2131034206
- drawable:notification_bg_normal_pressed:2131034207
- drawable:notification_icon_background:2131034208
- drawable:notification_oversize_large_icon_bg:2131034209
- drawable:notification_template_icon_bg:2131034210
- drawable:notification_template_icon_low_bg:2131034211
- drawable:notification_tile_bg:2131034212
- drawable:tv_banner:2131034215
+ drawable:login_logo:2131034201
+ drawable:notification_action_background:2131034202
+ drawable:notification_bg:2131034203
+ drawable:notification_bg_low:2131034204
+ drawable:notification_bg_low_normal:2131034205
+ drawable:notification_bg_low_pressed:2131034206
+ drawable:notification_bg_normal:2131034207
+ drawable:notification_bg_normal_pressed:2131034208
+ drawable:notification_icon_background:2131034209
+ drawable:notification_oversize_large_icon_bg:2131034210
+ drawable:notification_template_icon_bg:2131034211
+ drawable:notification_template_icon_low_bg:2131034212
+ drawable:notification_tile_bg:2131034213
+ drawable:tv_banner:2131034216
  font:roboto_medium_numbers:2131099648
  id:accessibility_action_clickable_span:2131165184
  id:accessibility_custom_action_0:2131165185

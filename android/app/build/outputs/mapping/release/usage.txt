@@ -12582,6 +12582,7 @@ androidx.compose.material.icons.rounded.PixKt
 androidx.compose.material.icons.rounded.PlaceKt
 androidx.compose.material.icons.rounded.PlagiarismKt
 androidx.compose.material.icons.rounded.PlayCircleFilledKt
+androidx.compose.material.icons.rounded.PlayCircleKt
 androidx.compose.material.icons.rounded.PlayCircleOutlineKt
 androidx.compose.material.icons.rounded.PlayDisabledKt
 androidx.compose.material.icons.rounded.PlayForWorkKt
@@ -47482,9 +47483,9 @@ androidx.compose.foundation.ImageKt$Image$1$1:
     public final void invoke$3()
 androidx.compose.foundation.ImageKt$Image$2:
     public final synthetic int $$default
-    public final synthetic java.lang.String $contentDescription
     public final void invoke$2()
-androidx.compose.foundation.ImageKt$Image$semantics$1$1
+androidx.compose.foundation.ImageKt$Image$semantics$1$1:
+    public final void invoke$11()
 androidx.compose.foundation.Indication$-CC
 androidx.compose.foundation.IndicationKt$LocalIndication$1:
     public static androidx.compose.foundation.Indication invoke()
@@ -50510,8 +50511,6 @@ androidx.compose.material.icons.rounded.PauseKt:
 androidx.compose.material.icons.rounded.PictureInPictureAltKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.PlayArrowKt:
-    static void <clinit>()
-androidx.compose.material.icons.rounded.PlayCircleKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.RefreshKt:
     static void <clinit>()
@@ -57860,7 +57859,6 @@ androidx.compose.ui.res.ImageVectorCache$ImageVectorEntry:
     public static androidx.compose.ui.graphics.vector.ImageVector getImageVector()
 androidx.compose.ui.res.ImageVectorCache$Key:
     public static final int $stable
-    public final int id
     static void <clinit>()
 androidx.compose.ui.res.ImageVectorCache:
     public static final int $stable

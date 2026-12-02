@@ -1,1210 +1,1214 @@
 [
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_vr.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_vr.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout-v21_notification_template_icon_group.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout-v21\\notification_template_icon_group.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_audiotrack.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_audiotrack.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-xhdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_skip_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_skip_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_check.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_check.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_repeat_all.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_repeat_all.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_vr.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_vr.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-mdpi-v4\\notification_bg_normal.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_audiotrack.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_audiotrack.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_pause.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_pause.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_skip_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_skip_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_media_cancel_action.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_media_cancel_action.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_notification_bg_low.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\notification_bg_low.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_vr.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_vr.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-xxhdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_chevron_right.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_chevron_right.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_rewind.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_rewind.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-mdpi-v4/notification_bg_normal.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_play_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_play_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_speed.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_speed.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_check.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_check.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_stop.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_stop.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_forward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_forward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_default_album_image.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_default_album_image.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_notification_icon_background.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/notification_icon_background.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_ic_call_decline_low.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\ic_call_decline_low.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_default_album_image.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_default_album_image.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_chevron_right.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_chevron_right.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_edit_mode_logo.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_edit_mode_logo.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_chevron_left.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_chevron_left.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_skip_next.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_skip_next.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_default_album_image.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_default_album_image.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_ic_call_answer_video.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/ic_call_answer_video.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_part_chronometer.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout\\notification_template_part_chronometer.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_ic_call_answer.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/ic_call_answer.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_notification_bg.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\notification_bg.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_pause_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_pause_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_player_control_rewind_button.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_player_control_rewind_button.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_settings.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_settings.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-hdpi-v4/notification_bg_low_normal.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_pause_circle_filled.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_pause_circle_filled.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_pause_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_pause_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_subtitle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_subtitle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_check.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_check.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_stop.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_stop.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_shuffle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_shuffle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_media_action.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_media_action.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_fastforward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_fastforward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_edit_mode_logo.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_edit_mode_logo.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_subtitle_off.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_subtitle_off.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_subtitle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_subtitle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_speed.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_speed.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_ic_call_answer_video.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\ic_call_answer_video.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_pause_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_pause_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_skip_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_skip_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_fullscreen_exit.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_fullscreen_exit.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_shuffle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_shuffle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_repeat_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_repeat_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_skip_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_skip_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-mdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_edit_mode_logo.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_edit_mode_logo.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_skip_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_skip_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_check.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_check.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_repeat_all.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_repeat_all.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_part_chronometer.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout/notification_template_part_chronometer.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-mdpi-v4\\notify_panel_notification_icon_bg.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_stop.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_stop.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_repeat_off.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_repeat_off.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_repeat_one.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_repeat_one.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_circular_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_circular_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_audiotrack.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_audiotrack.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_icon_circular_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_icon_circular_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_big_media_narrow.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_template_big_media_narrow.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_pause_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_pause_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_vr.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_vr.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_chevron_left.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_chevron_left.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_shuffle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_shuffle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_pause_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_pause_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_circular_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_circular_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_settings.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_settings.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_ic_call_decline_low.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/ic_call_decline_low.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_chevron_right.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_chevron_right.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_shuffle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_shuffle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-xxhdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_edit_mode_logo.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_edit_mode_logo.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_legacy_player_control_view.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_legacy_player_control_view.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_speed.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_speed.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_subtitle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_subtitle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-xhdpi-v4\\notification_bg_normal_pressed.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_ic_call_decline.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/ic_call_decline.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_settings.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_settings.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_rewind.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_rewind.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_edit_mode_logo.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_edit_mode_logo.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-hdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_default_album_image.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_default_album_image.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_fastforward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_fastforward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-xxxhdpi\\ic_launcher_foreground.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-hdpi-v4/notification_bg_low_pressed.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_fullscreen_exit.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_fullscreen_exit.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_shuffle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_shuffle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_default_album_image.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_default_album_image.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_fastforward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_fastforward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_subtitle_off.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_subtitle_off.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_chevron_right.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_chevron_right.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_shuffle_on.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_shuffle_on.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_check.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_check.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_check.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_check.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_notification_bg.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/notification_bg.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_tv_banner.xml.flat",
-        "source": "com.moviedeck.app-main-6:/drawable/tv_banner.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_circular_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_circular_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_shuffle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_shuffle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_circular_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_circular_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/font_roboto_medium_numbers.ttf.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/font/roboto_medium_numbers.ttf"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_shuffle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_shuffle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-v21_notification_action_background.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-v21/notification_action_background.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_fullscreen_exit.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_fullscreen_exit.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_forward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_forward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_fastforward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_fastforward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_speed.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_speed.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_repeat_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_repeat_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/color_vector_tint_color.xml.flat",
-        "source": "com.moviedeck.app-ui-release-25:/color/vector_tint_color.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_circular_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_circular_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_settings.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_settings.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_edit_mode_logo.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_edit_mode_logo.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_circular_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_circular_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_player_view.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_player_view.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/xml_file_paths.xml.flat",
-        "source": "com.moviedeck.app-main-6:/xml/file_paths.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_pause_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_pause_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_audiotrack.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_audiotrack.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_check.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_check.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_notification_tile_bg.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/notification_tile_bg.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_subtitle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_subtitle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_pause_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_pause_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_subtitle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_subtitle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout-v21_notification_template_custom_big.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout-v21\\notification_template_custom_big.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_player_control_view.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_player_control_view.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_vr.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_vr.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_stop.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_stop.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_check.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_check.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_repeat_all.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_repeat_all.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-hdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_skip_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_skip_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_play_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_play_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_subtitle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_subtitle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_pause_circle_filled.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_pause_circle_filled.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_fastforward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_fastforward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_shuffle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_shuffle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_notification_icon_background.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\notification_icon_background.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_fastforward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_fastforward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_play_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_play_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-xhdpi-v4/notification_bg_normal.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_audiotrack.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_audiotrack.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_subtitle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_subtitle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_chevron_left.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_chevron_left.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_pause.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_pause.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_vr.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_vr.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_fastforward.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_fastforward.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_skip_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_skip_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_subtitle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_subtitle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_subtitle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_subtitle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_skip_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_skip_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_settings.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_settings.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_audiotrack.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_audiotrack.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_big_media_narrow_custom.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_template_big_media_narrow_custom.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_speed.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_speed.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_repeat_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_repeat_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-xxxhdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_big_media_narrow_custom.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_template_big_media_narrow_custom.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_chevron_right.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_chevron_right.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_repeat_one.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_repeat_one.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_list_divider.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_list_divider.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_chevron_right.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_chevron_right.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_pause_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_pause_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_skip_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_skip_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-hdpi-v4\\notification_bg_normal.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_audiotrack.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_audiotrack.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_subtitle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_subtitle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_shuffle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_shuffle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_edit_mode_logo.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_edit_mode_logo.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_subtitle_on.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_subtitle_on.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_edit_mode_logo.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_edit_mode_logo.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_repeat_off.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_repeat_off.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_speed.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_speed.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_previous.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_previous.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_audiotrack.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_audiotrack.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_forward.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_forward.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_rewind.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_rewind.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_chevron_left.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_chevron_left.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-xhdpi_ic_launcher.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-xhdpi/ic_launcher.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_pause_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_pause_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-hdpi_ic_launcher.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-hdpi/ic_launcher.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-xhdpi-v4\\notification_bg_normal.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_check.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_check.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-xhdpi-v4\\notification_bg_low_normal.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_skip_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_skip_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_skip_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_skip_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-hdpi-v4/notification_bg_normal.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_fastforward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_fastforward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_repeat_one.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_repeat_one.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_pause_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_pause_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-xxhdpi_ic_launcher.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-xxhdpi/ic_launcher.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_pause.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_pause.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_chevron_right.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_chevron_right.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_audiotrack.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_audiotrack.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_circular_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_circular_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_check.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_check.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_play_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_play_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_tv_banner_xking.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\drawable\\tv_banner_xking.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_play_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_play_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_speed.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_speed.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_track_selection_dialog.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_track_selection_dialog.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_styled_sub_settings_list_item.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_styled_sub_settings_list_item.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_edit_mode_logo.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_edit_mode_logo.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_icon_circular_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_icon_circular_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_check.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_check.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_settings.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_settings.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_pause.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_pause.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_stop.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_stop.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\color_vector_tint_color.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-ui-release-25:\\color\\vector_tint_color.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_styled_settings_list_item.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_styled_settings_list_item.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_big_media.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_template_big_media.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout-v21_notification_template_custom_big.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout-v21/notification_template_custom_big.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_vr.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_vr.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_speed.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_speed.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_edit_mode_logo.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_edit_mode_logo.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_ic_call_answer_video_low.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/ic_call_answer_video_low.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-xhdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-hdpi-v4/notification_bg_normal_pressed.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_play_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_play_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_play_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_play_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_stop.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_stop.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_repeat_all.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_repeat_all.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-mdpi-v4\\notification_bg_normal_pressed.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_subtitle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_subtitle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout-v21_notification_action.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout-v21\\notification_action.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_play_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_play_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_big_media_custom.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_template_big_media_custom.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_big_media_custom.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_template_big_media_custom.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_skip_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_skip_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_pause.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_pause.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-hdpi-v4\\notification_bg_low_pressed.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_pause_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_pause_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_forward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_forward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_skip_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_skip_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_player_control_ffwd_button.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_player_control_ffwd_button.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_styled_sub_settings_list_item.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_styled_sub_settings_list_item.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_player_control_view.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_player_control_view.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_play_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_play_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_ime_secondary_split_test_activity.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout\\ime_secondary_split_test_activity.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_custom_dialog.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout/custom_dialog.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_ic_call_decline.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\ic_call_decline.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout-v21_notification_action.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout-v21/notification_action.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_vr.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_vr.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_play_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_play_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_abc_vector_test.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-appcompat-resources-1.6.1-40:\\drawable\\abc_vector_test.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-xhdpi_ic_launcher_round.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-xhdpi/ic_launcher_round.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_play.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_play.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_stop.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_stop.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_media_cancel_action.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_media_cancel_action.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_chevron_left.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_chevron_left.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_pause_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_pause_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_repeat_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_repeat_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_pause.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_pause.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-xxxhdpi_ic_launcher.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-xxxhdpi/ic_launcher.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-xxxhdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_stop.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_stop.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_repeat_all.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_repeat_all.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-mdpi_ic_launcher_round.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-mdpi/ic_launcher_round.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_chevron_right.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_chevron_right.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_chevron_right.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_chevron_right.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_next.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_next.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_default_album_image.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_default_album_image.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_check.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_check.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_rewind.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_rewind.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_default_album_image.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_default_album_image.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_media_custom.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_template_media_custom.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_ic_call_answer_video_low.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\ic_call_answer_video_low.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_splash_logo.xml.flat",
-        "source": "com.moviedeck.app-main-6:/drawable/splash_logo.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_repeat_one.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_repeat_one.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_skip_previous.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_skip_previous.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_skip_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_skip_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_skip_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_skip_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_shuffle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_shuffle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_speed.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_speed.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_abc_vector_test.xml.flat",
-        "source": "com.moviedeck.app-appcompat-resources-1.6.1-40:/drawable/abc_vector_test.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_subtitle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_subtitle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_circular_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_circular_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_pause.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_pause.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_repeat_all.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_repeat_all.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_chevron_left.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_chevron_left.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_audiotrack.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_audiotrack.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_media_action.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_media_action.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_legacy_player_control_view.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_legacy_player_control_view.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_chevron_right.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_chevron_right.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_forward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_forward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_stop.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_stop.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-mdpi-v4/notification_bg_low_normal.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_ic_call_answer.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\ic_call_answer.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_skip_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_skip_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_settings.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_settings.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_chevron_left.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_chevron_left.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\xml_file_paths.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\xml\\file_paths.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_subtitle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_subtitle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_repeat_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_repeat_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_ime_base_split_test_activity.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout/ime_base_split_test_activity.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_shuffle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_shuffle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_check.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_check.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_stop.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_stop.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_rewind.png"
+        "merged": "com.moviedeck.app-release-5:/drawable-nodpi_login_logo.jpg.flat",
+        "source": "com.moviedeck.app-main-6:/drawable-nodpi/login_logo.jpg"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_repeat_one.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_repeat_one.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-mdpi-v4\\notification_bg_low_normal.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_audiotrack.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_audiotrack.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_play_circle_filled.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_play_circle_filled.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_default_album_image.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_default_album_image.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout-v23_exo_player_control_ffwd_button.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout-v23\\exo_player_control_ffwd_button.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_player_view.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_player_view.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_subtitle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_subtitle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_repeat_all.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_repeat_all.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_ime_secondary_split_test_activity.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout/ime_secondary_split_test_activity.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_speed.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_speed.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_chevron_left.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_chevron_left.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_settings.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_settings.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_subtitle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_subtitle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-hdpi-v4\\notify_panel_notification_icon_bg.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_edit_mode_logo.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_edit_mode_logo.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout-v23_exo_player_control_ffwd_button.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout-v23/exo_player_control_ffwd_button.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_fullscreen_enter.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_fullscreen_enter.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_skip_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_skip_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_repeat_one.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_repeat_one.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_ime_base_split_test_activity.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout\\ime_base_split_test_activity.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_custom_dialog.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout\\custom_dialog.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_shuffle_on.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_shuffle_on.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_repeat_one.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_repeat_one.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_big_media.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_template_big_media.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_speed.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_speed.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_circular_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_circular_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_shuffle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_shuffle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_vr.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_vr.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_forward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_forward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_ic_call_answer_low.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/ic_call_answer_low.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_repeat_all.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_repeat_all.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_forward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_forward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_play_circle_filled.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_play_circle_filled.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_tv_banner.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\drawable\\tv_banner.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_pause.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_pause.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_fastforward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_fastforward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_notification_tile_bg.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\notification_tile_bg.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_repeat_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_repeat_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_forward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_forward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_fastforward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_fastforward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_settings.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_settings.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_shuffle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_shuffle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_exo_rounded_rectangle.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable\\exo_rounded_rectangle.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout-v23_exo_player_control_rewind_button.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout-v23/exo_player_control_rewind_button.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_subtitle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_subtitle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_subtitle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_subtitle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_circular_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_circular_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_default_album_image.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_default_album_image.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-hdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_settings.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_settings.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_edit_mode_logo.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_edit_mode_logo.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_lines_media.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_template_lines_media.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_audiotrack.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_audiotrack.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_exo_rounded_rectangle.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable/exo_rounded_rectangle.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_shuffle_off.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_shuffle_off.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_shuffle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_shuffle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_repeat_all.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_repeat_all.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_subtitle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_subtitle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_chevron_left.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_chevron_left.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-nodpi_app_bg_wave.jpg.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\drawable-nodpi\\app_bg_wave.jpg"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_ic_speed.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_ic_speed.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_shuffle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_shuffle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_styled_settings_list_item.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_styled_settings_list_item.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_styled_settings_list.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_styled_settings_list.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\xml_network_security_config.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\xml\\network_security_config.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_check.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_check.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_repeat_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_repeat_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_settings.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_settings.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_media.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_template_media.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-mdpi-v4\\notification_bg_low_pressed.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_subtitle_on.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_subtitle_on.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_settings.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_settings.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_list_divider.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_list_divider.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_shuffle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_shuffle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_rewind.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_rewind.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_forward.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_forward.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_chevron_right.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_chevron_right.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-hdpi-v4\\notification_bg_normal_pressed.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_player_control_rewind_button.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_player_control_rewind_button.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_notification_oversize_large_icon_bg.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-hdpi-v4\\notification_oversize_large_icon_bg.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout-v21_notification_action_tombstone.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout-v21/notification_action_tombstone.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_settings.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_settings.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_pause.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_pause.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_repeat_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_repeat_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_fastforward.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_fastforward.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-hdpi_ic_launcher_round.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-hdpi/ic_launcher_round.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_tv_banner_xking.png.flat",
-        "source": "com.moviedeck.app-main-6:/drawable/tv_banner_xking.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_chevron_left.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_chevron_left.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/color_vector_tint_theme_color.xml.flat",
-        "source": "com.moviedeck.app-ui-release-25:/color/vector_tint_theme_color.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_big_media_narrow.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_template_big_media_narrow.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_part_time.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout/notification_template_part_time.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_repeat_all.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_repeat_all.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_part_time.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout\\notification_template_part_time.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_repeat_all.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_repeat_all.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_repeat_one.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_repeat_one.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-xhdpi-v4\\notify_panel_notification_icon_bg.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_default_album_image.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_default_album_image.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_speed.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_speed.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_shuffle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_shuffle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-xxhdpi_ic_launcher_round.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-xxhdpi/ic_launcher_round.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-hdpi-v4\\notification_bg_low_normal.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_play.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_play.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_shuffle_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_shuffle_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_styled_settings_list.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_styled_settings_list.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_audiotrack.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_audiotrack.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-xhdpi-v4\\notification_bg_low_pressed.9.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_forward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_forward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_fullscreen_enter.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_fullscreen_enter.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-xhdpi-v4/notification_bg_low_pressed.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout-v21_notification_action_tombstone.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\layout-v21\\notification_action_tombstone.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_fullscreen_enter.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_fullscreen_enter.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\font_roboto_medium_numbers.ttf.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\font\\roboto_medium_numbers.ttf"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_settings.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_settings.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_chevron_left.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_chevron_left.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_play.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_play.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_icon_fastforward.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_icon_fastforward.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_forward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_forward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_notification_oversize_large_icon_bg.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-hdpi-v4/notification_oversize_large_icon_bg.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_skip_next.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_skip_next.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_exo_player_control_ffwd_button.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/layout/exo_player_control_ffwd_button.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_forward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_forward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout-v21_notification_template_icon_group.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/layout-v21/notification_template_icon_group.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout-v23_exo_player_control_rewind_button.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout-v23\\exo_player_control_rewind_button.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_chevron_right.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_chevron_right.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_chevron_left.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_chevron_left.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_skip_next.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_skip_next.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_fullscreen_enter.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_fullscreen_enter.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_play_circle_filled.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_play_circle_filled.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_speed.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_speed.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_stop.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_stop.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\mipmap-mdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_lines_media.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_template_lines_media.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_play_circle_filled.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_play_circle_filled.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_shuffle_off.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_shuffle_off.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_vr.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_vr.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_skip_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_skip_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_repeat_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_repeat_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/layout_notification_template_media.xml.flat",
-        "source": "com.moviedeck.app-media-1.7.0-45:/layout/notification_template_media.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_forward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_forward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-mdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_pause.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_pause.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-v21_notification_action_background.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable-v21\\notification_action_background.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-mdpi-v4/notification_bg_low_pressed.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_subtitle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_subtitle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_default_album_image.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_default_album_image.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_skip_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_skip_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_next.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_next.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_notification_template_media_custom.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media-1.7.0-45:\\layout\\notification_template_media_custom.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_fullscreen_exit.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_fullscreen_exit.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_ic_skip_previous.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_ic_skip_previous.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-nodpi_app_bg_wave.jpg.flat",
-        "source": "com.moviedeck.app-main-6:/drawable-nodpi/app_bg_wave.jpg"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_chevron_right.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_chevron_right.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_ic_chevron_left.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_ic_chevron_left.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_subtitle_off.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_subtitle_off.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_icon_pause.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_icon_pause.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_repeat_one.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_repeat_one.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_skip_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_skip_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_default_album_image.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_default_album_image.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_repeat_off.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_repeat_off.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_ic_call_answer_low.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-core-1.15.0-12:\\drawable\\ic_call_answer_low.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-hdpi-v4_exo_icon_repeat_one.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-hdpi-v4/exo_icon_repeat_one.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_edit_mode_logo.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_edit_mode_logo.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_fullscreen_enter.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_fullscreen_enter.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_ic_subtitle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_ic_subtitle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_ic_default_album_image.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_ic_default_album_image.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_subtitle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_subtitle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-xhdpi-v4/notification_bg_low_normal.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_chevron_left.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_chevron_left.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_subtitle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_subtitle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable_splash_logo.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-main-6:\\drawable\\splash_logo.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_repeat_one.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_repeat_one.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_fullscreen_exit.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_fullscreen_exit.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxxhdpi-v4_exo_ic_default_album_image.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxxhdpi-v4/exo_ic_default_album_image.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_icon_previous.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_icon_previous.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_previous.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_previous.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_icon_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_icon_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable-mdpi-v4/notification_bg_normal_pressed.9.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxxhdpi-v4_exo_ic_skip_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxxhdpi-v4\\exo_ic_skip_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xhdpi-v4_exo_ic_subtitle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xhdpi-v4/exo_ic_subtitle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_repeat_all.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_repeat_all.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/mipmap-mdpi_ic_launcher.png.flat",
-        "source": "com.moviedeck.app-main-6:/mipmap-mdpi/ic_launcher.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\layout_exo_track_selection_dialog.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\layout\\exo_track_selection_dialog.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/xml_network_security_config.xml.flat",
-        "source": "com.moviedeck.app-main-6:/xml/network_security_config.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_icon_shuffle_on.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_icon_shuffle_on.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_edit_mode_logo.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_edit_mode_logo.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_chevron_right.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_chevron_right.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_stop.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_stop.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-hdpi-v4_exo_ic_forward.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-hdpi-v4\\exo_ic_forward.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable_notification_bg_low.xml.flat",
-        "source": "com.moviedeck.app-core-1.15.0-12:/drawable/notification_bg_low.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_icon_repeat_one.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_icon_repeat_one.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-xxhdpi-v4_exo_icon_pause.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-xxhdpi-v4/exo_icon_pause.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-mdpi-v4_exo_ic_skip_next.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-mdpi-v4\\exo_ic_skip_next.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-ldpi-v4_exo_icon_shuffle_on.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-ldpi-v4/exo_icon_shuffle_on.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xxhdpi-v4_exo_ic_audiotrack.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xxhdpi-v4\\exo_ic_audiotrack.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_icon_play.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_icon_play.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-anydpi-v21_exo_icon_fullscreen_exit.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-anydpi-v21\\exo_icon_fullscreen_exit.xml"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-mdpi-v4_exo_ic_skip_previous.png.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-mdpi-v4/exo_ic_skip_previous.png"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-ldpi-v4_exo_icon_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-ldpi-v4\\exo_icon_rewind.png"
     },
     {
-        "merged": "com.moviedeck.app-release-5:/drawable-anydpi-v21_exo_ic_fullscreen_enter.xml.flat",
-        "source": "com.moviedeck.app-media3-ui-1.5.1-42:/drawable-anydpi-v21/exo_ic_fullscreen_enter.xml"
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\color_vector_tint_theme_color.xml.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-ui-release-25:\\color\\vector_tint_theme_color.xml"
+    },
+    {
+        "merged": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-release-5:\\drawable-xhdpi-v4_exo_ic_rewind.png.flat",
+        "source": "E:\\nfros\\.gradle\\daemon\\8.11.1\\com.moviedeck.app-media3-ui-1.5.1-42:\\drawable-xhdpi-v4\\exo_ic_rewind.png"
     }
 ]

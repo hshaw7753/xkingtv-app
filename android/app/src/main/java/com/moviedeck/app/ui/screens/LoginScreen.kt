@@ -20,7 +20,6 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Lock
-import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -96,21 +95,23 @@ fun LoginScreen(
                 .padding(horizontal = 28.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            Spacer(Modifier.height(88.dp))
+            Spacer(Modifier.height(56.dp))
 
-            Icon(
-                Icons.Rounded.PlayCircle,
-                contentDescription = null,
-                tint = palette.accent,
-                modifier = Modifier.size(84.dp)
+            // XKing TV NI brand logo (crown + retro TV on black — blends
+            // straight into the dark login background)
+            Image(
+                painter = painterResource(R.drawable.login_logo),
+                contentDescription = "XKing TV NI",
+                contentScale = ContentScale.Fit,
+                modifier = Modifier.size(180.dp)
             )
 
-            Spacer(Modifier.height(18.dp))
+            Spacer(Modifier.height(10.dp))
 
             Text(
                 text = "XKing TV NI Premium VOD",
                 color = Color.White,
-                fontSize = 34.sp,
+                fontSize = 22.sp,
                 fontWeight = FontWeight.Bold,
                 letterSpacing = 0.5.sp
             )
