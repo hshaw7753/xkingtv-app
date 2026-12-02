@@ -63,14 +63,12 @@ import androidx.compose.ui.unit.sp
 import com.moviedeck.app.data.FavouriteEntry
 import com.moviedeck.app.data.LocalStore
 import com.moviedeck.app.data.MediaKind
-import com.moviedeck.app.data.TrialCodes
 import com.moviedeck.app.ui.player.NativeVideoPlayerScreen
 import com.moviedeck.app.ui.screens.MovieWebScreen
 import com.moviedeck.app.ui.screens.LoginScreen
 import com.moviedeck.app.ui.screens.LiveTvScreen
 import com.moviedeck.app.ui.screens.SettingsScreen
 import com.moviedeck.app.ui.screens.WebViewHolder
-import com.moviedeck.app.ui.screens.TrialLockScreen
 import com.moviedeck.app.ui.screens.ensureWebViewCreated
 import com.moviedeck.app.ui.screens.WEB_ORIGIN
 import com.moviedeck.app.ui.screens.WEB_TAB_PATHS
@@ -92,23 +90,66 @@ class MainActivity : ComponentActivity() {
     // thing it always respects is an active MediaSession in PLAYING state
     // (same mechanism Netflix/YT use). We run a bare playing session while
     // any video is open so the panel stays on the stream.
+    //
+    // Verified on the Fire TV Cube (waketest harness, 2026-12-02): the panel
+    // only stays out of Ambient when the session's playback state is kept
+    // FRESH — a state set once with a frozen position is treated as stale by
+    // Fire OS. So the state is re-published every 5s with an advancing
+    // position, exactly like a real player.
+    private val sessionTickHandler = android.os.Handler(android.os.Looper.getMainLooper())
+    private var sessionTickPosition = 0L
+    private val sessionTick = object : Runnable {
+        override fun run() {
+            val s = playbackSession ?: return
+            sessionTickPosition += 5000
+            runCatching {
+                s.setPlaybackState(
+                    android.media.session.PlaybackState.Builder()
+                        .setActions(android.media.session.PlaybackState.ACTION_PLAY_PAUSE)
+                        .setState(
+                            android.media.session.PlaybackState.STATE_PLAYING,
+                            sessionTickPosition,
+                            1f,
+                            System.currentTimeMillis()
+                        )
+                        .build()
+                )
+            }
+            sessionTickHandler.postDelayed(this, 5000)
+        }
+    }
+
     internal fun setPlaybackSession(active: Boolean) {
         runCatching {
             if (!active) {
+                sessionTickHandler.removeCallbacks(sessionTick)
                 playbackSession?.release()
                 playbackSession = null
                 return
             }
-            if (playbackSession != null) return
+            if (playbackSession != null) {
+                // Session already up — just make sure the fresh-state tick runs.
+                sessionTickHandler.removeCallbacks(sessionTick)
+                sessionTickHandler.postDelayed(sessionTick, 5000)
+                return
+            }
             val session = android.media.session.MediaSession(this, "XKingTVNIPlayback")
+            sessionTickPosition = 0L
             session.setPlaybackState(
                 android.media.session.PlaybackState.Builder()
                     .setActions(android.media.session.PlaybackState.ACTION_PLAY_PAUSE)
-                    .setState(android.media.session.PlaybackState.STATE_PLAYING, 0, 1f)
+                    .setState(
+                        android.media.session.PlaybackState.STATE_PLAYING,
+                        0,
+                        1f,
+                        System.currentTimeMillis()
+                    )
                     .build()
             )
             session.isActive = true
             playbackSession = session
+            sessionTickHandler.removeCallbacks(sessionTick)
+            sessionTickHandler.postDelayed(sessionTick, 5000)
         }
     }
     internal var isTvUiRef: () -> Boolean = { false }
@@ -148,9 +189,7 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             val themeState by viewModel.uiState.collectAsState()
-            val revoked by viewModel.trialRevokedFlow.collectAsState()
-            // XKing TV NI build: no trial lock — the app is fully unlocked.
-            var locked by remember { mutableStateOf(false) }
+            // XKing TV NI build: no trial — the app is fully unlocked.
 
             MovieDeckTheme(themeState.settings.themeId, themeState.settings.accentId) {
                 val updater = remember { AppUpdater(applicationContext) }
@@ -602,8 +641,6 @@ fun MovieDeckApp(viewModel: DeckViewModel, updater: AppUpdater) {
                 TAB_SETTINGS -> SettingsScreen(
                     state = state,
                     updateStatus = updater.status,
-                    trialUnlocked = viewModel.isTrialUnlocked(),
-                    trialRemainingMs = viewModel.trialRemainingMs(),
                     onUpdateSettings = viewModel::updateSettings,
                     onSyncCatalog = { viewModel.syncCatalog(silent = false) },
                     onSignOut = { viewModel.signOut() },

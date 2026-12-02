@@ -36732,7 +36732,6 @@ com.moviedeck.app.MainActivity$onCreate$1:
     private static final void invoke$lambda$4(androidx.compose.runtime.MutableState,boolean)
 com.moviedeck.app.MainActivity:
     public final kotlin.jvm.functions.Function0 getOnPipClosedRef$app_release()
-    public final android.media.session.MediaSession getPlaybackSession$app_release()
     public final kotlin.jvm.functions.Function0 getVideoPlayingRef$app_release()
     public final kotlin.jvm.functions.Function0 isTvUiRef$app_release()
     public final void setPlaybackSession$app_release(android.media.session.MediaSession)
@@ -54405,7 +54404,6 @@ androidx.compose.ui.graphics.ClipOp
 androidx.compose.ui.graphics.Color$Companion:
     public static long getBlue-0d7_KjU()
     public static long getRed-0d7_KjU()
-    public static long getTransparent-0d7_KjU()
     public static long getUnspecified-0d7_KjU()
 androidx.compose.ui.graphics.Color:
     public static final androidx.compose.ui.graphics.Color$Companion Companion
@@ -57422,6 +57420,8 @@ androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$obtainImageVecto
     public final androidx.compose.runtime.DisposableEffectResult invoke()
 androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$obtainResourceIdCache$1$1:
     public final androidx.compose.runtime.DisposableEffectResult invoke()
+androidx.compose.ui.platform.AndroidCompositionLocals_androidKt:
+    public static final androidx.compose.runtime.StaticProvidableCompositionLocal getLocalContext()
 androidx.compose.ui.platform.AndroidFontResourceLoader:
     public static final int $stable
     public final android.content.Context context
@@ -63363,13 +63363,14 @@ com.moviedeck.app.MainActivity:
     public static synthetic boolean $r8$lambda$NuOiF7osXpLNLYD8DrJRaIkEdbI()
     public static synthetic boolean $r8$lambda$_9j0UbcVVih2HWKCtEhQevjPeME()
     static void <clinit>()
+    public static android.media.session.MediaSession getPlaybackSession$app_release()
     public static android.os.PowerManager$WakeLock getPlaybackWakeLock$app_release()
     public static final boolean isTvUiRef$lambda$2()
     public static final kotlin.Unit onPipClosedRef$lambda$3()
-    public static void setOnPipClosedRef$app_release()
+    public final void setOnPipClosedRef$app_release(kotlin.jvm.functions.Function0)
     public static void setPlaybackWakeLock$app_release()
-    public static void setTvUiRef$app_release()
-    public static void setVideoPlayingRef$app_release()
+    public final void setTvUiRef$app_release(kotlin.jvm.functions.Function0)
+    public final void setVideoPlayingRef$app_release(kotlin.jvm.functions.Function0)
     public static final boolean videoPlayingRef$lambda$0()
 com.moviedeck.app.MainActivityKt$$InternalSyntheticLambda$1$74211ffc20151fd4db7f7dc45216716608e92e5cada0b0a9cd33747c328c3cb6$6:
     public final synthetic com.moviedeck.app.viewmodel.DeckViewModel f$0
@@ -63434,6 +63435,7 @@ com.moviedeck.app.MainActivityKt$MovieDeckApp$9$1:
     public final java.lang.Object invoke$4()
 com.moviedeck.app.MainActivityKt$WhenMappings
 com.moviedeck.app.MainActivityKt:
+    public static final com.moviedeck.app.viewmodel.DeckUiState MovieDeckApp$lambda$0(androidx.compose.runtime.MutableState)
     public static final void MovieDeckApp$lambda$40(androidx.compose.runtime.MutableState,boolean)
     public static final void MovieDeckApp$lambda$51(androidx.compose.runtime.MutableIntState,int)
 com.moviedeck.app.R$drawable
@@ -63443,10 +63445,10 @@ com.moviedeck.app.data.AppSettings:
     static void <clinit>()
     public static com.moviedeck.app.data.AppSettings copy()
     public static java.lang.String getAccentId()
-    public static boolean getDisableSubtitlesByDefault()
-    public static int getLastTab()
+    public final boolean getDisableSubtitlesByDefault()
+    public final int getLastTab()
     public static java.lang.String getStreamFormat()
-    public static float getSubtitleScale()
+    public final float getSubtitleScale()
     public static java.lang.String getThemeId()
     public final boolean getUse24HourClock()
 com.moviedeck.app.data.AuthSession:
@@ -63480,6 +63482,7 @@ com.moviedeck.app.data.EpgProgram:
 com.moviedeck.app.data.FavouriteEntry:
     static void <clinit>()
     public static java.lang.String getExtension()
+    public final java.lang.String getId()
     public static java.lang.String getImageUrl()
     public static int getItemId()
     public static com.moviedeck.app.data.MediaKind getKind()
@@ -63522,13 +63525,12 @@ com.moviedeck.app.data.PlaybackMedia:
     public final com.moviedeck.app.data.SeriesEpisode nextEpisode
     static void <clinit>()
     public static java.lang.String getAlternateLiveUrl()
-    public static java.lang.String getImageUrl()
+    public final java.lang.String getImageUrl()
     public final com.moviedeck.app.data.MediaKind getKind()
     public static void getNextEpisode()
     public static com.moviedeck.app.data.SeriesItem getSeriesItem()
-    public final int getStreamId()
     public static java.lang.String getSubtitle()
-    public static java.lang.String getTitle()
+    public final java.lang.String getTitle()
 com.moviedeck.app.data.SeriesDetail
 com.moviedeck.app.data.SeriesEpisode
 com.moviedeck.app.data.SeriesItem:
@@ -63747,6 +63749,7 @@ com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$8$$InternalSyntheticLambda$3$0a521f03c1127e268252ccf593db663c2e4bd478ce132a64ff5d1451f8e3bdf4$0
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$8$$InternalSyntheticLambda$3$0a521f03c1127e268252ccf593db663c2e4bd478ce132a64ff5d1451f8e3bdf4$1
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$8:
+    public final synthetic com.moviedeck.app.data.PlaybackMedia $media
     public final synthetic kotlin.jvm.functions.Function2 $onPlayNextEpisode
     public final synthetic com.moviedeck.app.ui.theme.DeckPalette $palette
     public final synthetic androidx.compose.runtime.MutableIntState $upNextCountdown$delegate
@@ -64096,12 +64099,13 @@ com.moviedeck.app.viewmodel.DeckUiState:
     public static final int $stable
     static void <clinit>()
     public static com.moviedeck.app.viewmodel.DeckUiState copy()
+    public final com.moviedeck.app.data.CatalogData getCatalog()
     public final java.util.Map getEpgByChannel()
     public final java.util.Set getEpgLoadingChannelIds()
     public final java.util.List getFavourites()
     public final java.util.List getLiveRecents()
+    public final com.moviedeck.app.data.PlaybackMedia getPlayback()
     public static com.moviedeck.app.data.AuthSession getSession()
-    public final com.moviedeck.app.data.AppSettings getSettings()
     public static java.lang.String getToastMessage()
     public static boolean isSyncingCatalog()
 com.moviedeck.app.viewmodel.DeckViewModel$$InternalSyntheticThrowCCEIfNotNull$157$386f2bbf1b304905d0385c2d250a1fbfa4d2e23b735783291498b0177114cb2a$0
@@ -64137,7 +64141,7 @@ com.moviedeck.app.viewmodel.DeckViewModel:
     public static void consumeToast()
     public static kotlinx.coroutines.flow.StateFlow getTrialRevokedFlow()
     public static kotlinx.coroutines.flow.StateFlow getUiState()
-    public static boolean hasPreviousLiveChannel()
+    public final boolean hasPreviousLiveChannel()
     public static boolean isTrialUnlocked()
     public static void playSeriesEpisode()
     public static void recallPreviousLive()

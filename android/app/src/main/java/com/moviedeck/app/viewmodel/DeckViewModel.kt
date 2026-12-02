@@ -58,30 +58,8 @@ class DeckViewModel(private val localStore: LocalStore) : ViewModel() {
     private var epgJobs = mutableMapOf<Int, Job>()
     private val epgSemaphore = Semaphore(6)
 
-    /** Flips true when the remotely-verified unlock gets revoked. */
-    private val _trialRevoked = MutableStateFlow(false)
-    val trialRevokedFlow: StateFlow<Boolean> = _trialRevoked.asStateFlow()
-
     init {
         _uiState.update { it.copy(settings = localStore.loadSettings()) }
-        // Startup revocation check: if this device unlocked with a code that is
-        // no longer in the remote codes.txt list, lock it again.
-        viewModelScope.launch(kotlinx.coroutines.Dispatchers.IO) {
-            if (localStore.isTrialUnlocked()) {
-                val used = localStore.unlockedCodeHash()
-                if (used.isNotEmpty()) {
-                    val list = com.moviedeck.app.data.TrialCodes.fetchRemoteHashes()
-                    if (list != null) {
-                        localStore.setCachedCodeHashes(list)
-                        if (list.isNotEmpty() && used !in list) {
-                            localStore.setTrialUnlocked(false)
-                            localStore.setUnlockedCodeHash("")
-                            _trialRevoked.value = true
-                        }
-                    }
-                }
-            }
-        }
         val saved = localStore.loadCredentials()
         if (saved != null) {
             _uiState.update {
@@ -175,17 +153,6 @@ class DeckViewModel(private val localStore: LocalStore) : ViewModel() {
             _uiState.update { it.copy(liveCategoryId = id) }
         }
     }
-
-    // Test-drive (trial) helpers for the Settings screen
-    fun isTrialUnlocked(): Boolean = localStore.isTrialUnlocked()
-
-    fun trialRemainingMs(): Long {
-        val first = localStore.trialFirstLaunchAt()
-        if (first <= 0L) return com.moviedeck.app.data.TRIAL_WINDOW_MS
-        val elapsed = System.currentTimeMillis() - first
-        return (com.moviedeck.app.data.TRIAL_WINDOW_MS - elapsed).coerceAtLeast(0L)
-    }
-
 
     fun toggleFavourite(entry: FavouriteEntry) {
         val current = _uiState.value.favourites

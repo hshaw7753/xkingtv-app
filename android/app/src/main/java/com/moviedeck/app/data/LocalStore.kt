@@ -4,9 +4,6 @@ import android.content.Context
 import org.json.JSONArray
 import org.json.JSONObject
 
-/** Test-drive window: the app runs fully for 6 hours from first launch. */
-const val TRIAL_WINDOW_MS: Long = 6L * 60L * 60L * 1000L
-
 class LocalStore(private val context: Context) {
 
     private val prefs = context.getSharedPreferences("moviedeck_native_v1", Context.MODE_PRIVATE)
@@ -114,8 +111,6 @@ class LocalStore(private val context: Context) {
             val v = arr.optInt(i, -1); if (v >= 0) v else null
         }
     }.getOrDefault(emptyList())
-
-    // --- Test-drive (trial) window ------------------------------------------
 
     // --- Catalog cache: instant start, background refresh -------------------
 
@@ -246,50 +241,6 @@ class LocalStore(private val context: Context) {
         )
     }.getOrNull()?.takeIf { it.liveChannels.isNotEmpty() }
 
-    fun isTrialUnlocked(): Boolean = prefs.getBoolean(KEY_TRIAL_UNLOCKED, false)
-
-    fun setTrialUnlocked(unlocked: Boolean) {
-        prefs.edit().putBoolean(KEY_TRIAL_UNLOCKED, unlocked).apply()
-    }
-
-    /** Hash of the code this device unlocked with (for remote revocation). */
-    fun unlockedCodeHash(): String = prefs.getString(KEY_UNLOCKED_HASH, null).orEmpty()
-
-    fun setUnlockedCodeHash(hash: String) {
-        prefs.edit().putString(KEY_UNLOCKED_HASH, hash).apply()
-    }
-
-    fun cachedCodeHashes(): List<String> =
-        (prefs.getString(KEY_CODE_HASHES, "") ?: "")
-            .split("\n")
-            .map { it.trim() }
-            .filter { it.isNotBlank() }
-
-    fun setCachedCodeHashes(hashes: List<String>) {
-        prefs.edit().putString(KEY_CODE_HASHES, hashes.joinToString("\n")).apply()
-    }
-
-    /** True once the 6-hour test-drive window (starting at first app launch)
-     *  has elapsed. Also stamps the first launch time if not yet recorded. */
-    fun isTrialExpired(): Boolean {
-        // XKing TV NI Premium VOD build: no trial window, always unlocked.
-        return false
-    }
-
-    fun isTrialExpiredLegacy(): Boolean {
-        val now = System.currentTimeMillis()
-        var first = prefs.getLong(KEY_FIRST_LAUNCH, -1L)
-        if (first == -1L) {
-            first = now
-            prefs.edit().putLong(KEY_FIRST_LAUNCH, first).apply()
-        }
-        return now - first >= TRIAL_WINDOW_MS
-    }
-
-    fun trialFirstLaunchAt(): Long = prefs.getLong(KEY_FIRST_LAUNCH, -1L)
-
-
-
     fun loadFavourites(): List<FavouriteEntry> {
         val raw = prefs.getString(KEY_FAVOURITES, null) ?: return emptyList()
         return runCatching {
@@ -344,9 +295,5 @@ class LocalStore(private val context: Context) {
         private const val KEY_SUBS_SCALE = "subtitle_scale"
         private const val KEY_LIVE_RECENTS = "live_recents"
         private const val KEY_FAVOURITES = "favourites_json"
-        private const val KEY_FIRST_LAUNCH = "first_launch_at"
-        private const val KEY_TRIAL_UNLOCKED = "trial_unlocked"
-        private const val KEY_UNLOCKED_HASH = "unlocked_code_hash"
-        private const val KEY_CODE_HASHES = "cached_code_hashes"
     }
 }

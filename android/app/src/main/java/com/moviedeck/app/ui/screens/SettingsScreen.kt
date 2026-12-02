@@ -49,7 +49,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.moviedeck.app.BuildConfig
-import com.moviedeck.app.data.TrialCodes
 import com.moviedeck.app.ui.theme.ACCENTS
 import com.moviedeck.app.ui.theme.APP_THEMES
 import com.moviedeck.app.ui.theme.LocalDeckPalette
@@ -64,8 +63,6 @@ import java.util.Locale
 fun SettingsScreen(
     state: DeckUiState,
     updateStatus: AppUpdater.Status,
-    trialUnlocked: Boolean,
-    trialRemainingMs: Long,
     onUpdateSettings: ((com.moviedeck.app.data.AppSettings) -> com.moviedeck.app.data.AppSettings) -> Unit,
     onSyncCatalog: () -> Unit,
     onSignOut: () -> Unit,
@@ -116,92 +113,6 @@ fun SettingsScreen(
             }
         }
 
-        // Test drive (trial) status & unlock-code rotation
-        item {
-            SettingsCard(title = "🎟️ Test Drive") {
-                val hours = (trialRemainingMs / 3_600_000L).toInt()
-                val minutes = ((trialRemainingMs % 3_600_000L) / 60_000L).toInt()
-                if (trialUnlocked) {
-                    Text(
-                        "🔓 Unlocked forever on this device.",
-                        color = palette.successGreen,
-                        fontSize = 13.sp,
-                        fontWeight = FontWeight.SemiBold
-                    )
-                } else if (trialRemainingMs > 0) {
-                    Text(
-                        "🍿 Test drive active — $hours h $minutes min remaining.",
-                        color = Color.White,
-                        fontSize = 13.sp,
-                        fontWeight = FontWeight.SemiBold
-                    )
-                } else {
-                    Text(
-                        "⏳ Test drive expired — enter the unlock code to continue.",
-                        color = palette.gold,
-                        fontSize = 13.sp,
-                        fontWeight = FontWeight.SemiBold
-                    )
-                }
-                Text(
-                    "Unlock codes are checked online, so replacing the code stops " +
-                        "every copy of the old code from unlocking (already-unlocked " +
-                        "devices are re-checked at each app start too).",
-                    color = palette.textSecondary,
-                    fontSize = 12.sp
-                )
-
-                // Owner tool: get the SHA-256 of a code for the codes.txt list
-                var hashInput by remember { mutableStateOf("") }
-                var hashOut by remember { mutableStateOf<String?>(null) }
-                OutlinedTextField(
-                    value = hashInput,
-                    onValueChange = { hashInput = it.uppercase(); hashOut = null },
-                    label = { Text("Owner tool — code to hash") },
-                    singleLine = true,
-                    modifier = Modifier.fillMaxWidth().tvFocused(RoundedCornerShape(10.dp)),
-                    colors = OutlinedTextFieldDefaults.colors(
-                        focusedBorderColor = palette.accent,
-                        unfocusedBorderColor = palette.border,
-                        focusedTextColor = Color.White,
-                        unfocusedTextColor = Color.White,
-                        cursorColor = palette.accent,
-                        focusedLabelColor = palette.accent,
-                        unfocusedLabelColor = palette.textMuted
-                    )
-                )
-                Button(
-                    onClick = { hashOut = TrialCodes.sha256(hashInput) },
-                    enabled = hashInput.trim().length >= 4,
-                    shape = RoundedCornerShape(10.dp),
-                    modifier = Modifier.tvFocused(RoundedCornerShape(10.dp)),
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = palette.accent,
-                        contentColor = Color.White
-                    )
-                ) {
-                    Text("Show SHA-256", fontWeight = FontWeight.SemiBold)
-                }
-                hashOut?.let { h ->
-                    Text(
-                        "Put ONLY this line in the repo's codes.txt to make this the " +
-                            "single working code (rotates the old one out):",
-                        color = palette.textMuted,
-                        fontSize = 11.sp
-                    )
-                    SelectionContainer {
-                        Text(
-                            h,
-                            color = palette.gold,
-                            fontSize = 11.sp,
-                            lineHeight = 15.sp
-                        )
-                    }
-                }
-            }
-        }
-
-        // Account
         item {
             SettingsCard(title = "Account") {
                 Row(
