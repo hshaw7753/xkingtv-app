@@ -1415,55 +1415,8 @@ androidx.collection.IntSetKt:
     public static final varargs androidx.collection.MutableIntSet mutableIntSetOf(int[])
 androidx.collection.LongFloatMap
 androidx.collection.LongFloatMapKt
-androidx.collection.LongIntMap:
-    public final boolean all(kotlin.jvm.functions.Function2)
-    public final boolean any()
-    public final boolean any(kotlin.jvm.functions.Function2)
-    public final boolean contains(long)
-    public final boolean containsKey(long)
-    public final boolean containsValue(int)
-    public final int count()
-    public final int count(kotlin.jvm.functions.Function2)
-    public final void forEach(kotlin.jvm.functions.Function2)
-    public final void forEachIndexed(kotlin.jvm.functions.Function1)
-    public final void forEachKey(kotlin.jvm.functions.Function1)
-    public final void forEachValue(kotlin.jvm.functions.Function1)
-    public static synthetic void getKeys$annotations()
-    public static synthetic void getMetadata$annotations()
-    public final int getOrDefault(long,int)
-    public final int getOrElse(long,kotlin.jvm.functions.Function0)
-    public static synthetic void getValues$annotations()
-    public static synthetic void get_capacity$collection$annotations()
-    public static synthetic void get_size$collection$annotations()
-    public final boolean isNotEmpty()
-    public final java.lang.String joinToString()
-    public final java.lang.String joinToString(java.lang.CharSequence)
-    public final java.lang.String joinToString(java.lang.CharSequence,java.lang.CharSequence)
-    public final java.lang.String joinToString(java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence)
-    public final java.lang.String joinToString(java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int)
-    public final java.lang.String joinToString(java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence)
-    public final java.lang.String joinToString(java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function2)
-    public final java.lang.String joinToString(java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,kotlin.jvm.functions.Function2)
-    public final java.lang.String joinToString(java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,kotlin.jvm.functions.Function2)
-    public final java.lang.String joinToString(java.lang.CharSequence,java.lang.CharSequence,kotlin.jvm.functions.Function2)
-    public final java.lang.String joinToString(java.lang.CharSequence,kotlin.jvm.functions.Function2)
-    public final java.lang.String joinToString(kotlin.jvm.functions.Function2)
-    public static synthetic java.lang.String joinToString$default(androidx.collection.LongIntMap,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,int,java.lang.Object)
-    public static synthetic java.lang.String joinToString$default(androidx.collection.LongIntMap,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function2,int,java.lang.Object)
-    public final boolean none()
-androidx.collection.LongIntMapKt:
-    public static final androidx.collection.LongIntMap emptyLongIntMap()
-    public static final androidx.collection.LongIntMap longIntMapOf()
-    public static final androidx.collection.LongIntMap longIntMapOf(long,int)
-    public static final androidx.collection.LongIntMap longIntMapOf(long,int,long,int)
-    public static final androidx.collection.LongIntMap longIntMapOf(long,int,long,int,long,int)
-    public static final androidx.collection.LongIntMap longIntMapOf(long,int,long,int,long,int,long,int)
-    public static final androidx.collection.LongIntMap longIntMapOf(long,int,long,int,long,int,long,int,long,int)
-    public static final androidx.collection.MutableLongIntMap mutableLongIntMapOf(long,int)
-    public static final androidx.collection.MutableLongIntMap mutableLongIntMapOf(long,int,long,int)
-    public static final androidx.collection.MutableLongIntMap mutableLongIntMapOf(long,int,long,int,long,int)
-    public static final androidx.collection.MutableLongIntMap mutableLongIntMapOf(long,int,long,int,long,int,long,int)
-    public static final androidx.collection.MutableLongIntMap mutableLongIntMapOf(long,int,long,int,long,int,long,int,long,int)
+androidx.collection.LongIntMap
+androidx.collection.LongIntMapKt
 androidx.collection.LongList
 androidx.collection.LongListKt
 androidx.collection.LongLongMap
@@ -1473,6 +1426,7 @@ androidx.collection.LongObjectMap:
     public final boolean all(kotlin.jvm.functions.Function2)
     public final boolean any()
     public final boolean any(kotlin.jvm.functions.Function2)
+    public final boolean contains(long)
     public final boolean containsValue(java.lang.Object)
     public final int count()
     public final int count(kotlin.jvm.functions.Function2)
@@ -1504,17 +1458,7 @@ androidx.collection.LongObjectMap:
     public static synthetic java.lang.String joinToString$default(androidx.collection.LongObjectMap,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,int,java.lang.Object)
     public static synthetic java.lang.String joinToString$default(androidx.collection.LongObjectMap,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function2,int,java.lang.Object)
     public final boolean none()
-androidx.collection.LongObjectMapKt:
-    public static final androidx.collection.LongObjectMap longObjectMapOf()
-    public static final androidx.collection.LongObjectMap longObjectMapOf(long,java.lang.Object,long,java.lang.Object)
-    public static final androidx.collection.LongObjectMap longObjectMapOf(long,java.lang.Object,long,java.lang.Object,long,java.lang.Object)
-    public static final androidx.collection.LongObjectMap longObjectMapOf(long,java.lang.Object,long,java.lang.Object,long,java.lang.Object,long,java.lang.Object)
-    public static final androidx.collection.LongObjectMap longObjectMapOf(long,java.lang.Object,long,java.lang.Object,long,java.lang.Object,long,java.lang.Object,long,java.lang.Object)
-    public static final androidx.collection.MutableLongObjectMap mutableLongObjectMapOf(long,java.lang.Object)
-    public static final androidx.collection.MutableLongObjectMap mutableLongObjectMapOf(long,java.lang.Object,long,java.lang.Object)
-    public static final androidx.collection.MutableLongObjectMap mutableLongObjectMapOf(long,java.lang.Object,long,java.lang.Object,long,java.lang.Object)
-    public static final androidx.collection.MutableLongObjectMap mutableLongObjectMapOf(long,java.lang.Object,long,java.lang.Object,long,java.lang.Object,long,java.lang.Object)
-    public static final androidx.collection.MutableLongObjectMap mutableLongObjectMapOf(long,java.lang.Object,long,java.lang.Object,long,java.lang.Object,long,java.lang.Object,long,java.lang.Object)
+androidx.collection.LongObjectMapKt
 androidx.collection.LongSet:
     public final boolean all(kotlin.jvm.functions.Function1)
     public final boolean any()
@@ -1713,37 +1657,24 @@ androidx.collection.MutableIntSet:
     public final int trim()
     private final void writeMetadata(int,long)
 androidx.collection.MutableLongFloatMap
-androidx.collection.MutableLongIntMap:
-    public void <init>()
-    public final void clear()
-    public final int getOrPut(long,kotlin.jvm.functions.Function0)
-    public final void minusAssign(long)
-    public final void minusAssign(androidx.collection.LongList)
-    public final void minusAssign(androidx.collection.LongSet)
-    public final void minusAssign(long[])
-    public final void plusAssign(androidx.collection.LongIntMap)
-    public final int put(long,int,int)
-    public final void put(long,int)
-    public final void putAll(androidx.collection.LongIntMap)
-    public final void remove(long)
-    public final boolean remove(long,int)
-    public final void removeIf(kotlin.jvm.functions.Function2)
-    public final void removeValueAt(int)
-    public final int trim()
-    private final void writeMetadata(int,long)
+androidx.collection.MutableLongIntMap
 androidx.collection.MutableLongList
 androidx.collection.MutableLongLongMap
 androidx.collection.MutableLongObjectMap:
     public void <init>()
+    public synthetic void <init>(int,int,kotlin.jvm.internal.DefaultConstructorMarker)
     public final java.lang.Object getOrPut(long,kotlin.jvm.functions.Function0)
     public final void minusAssign(long)
     public final void minusAssign(androidx.collection.LongList)
     public final void minusAssign(androidx.collection.LongSet)
     public final void minusAssign(long[])
     public final void plusAssign(androidx.collection.LongObjectMap)
+    public final java.lang.Object put(long,java.lang.Object)
     public final void putAll(androidx.collection.LongObjectMap)
+    public final java.lang.Object remove(long)
     public final boolean remove(long,java.lang.Object)
     public final void removeIf(kotlin.jvm.functions.Function2)
+    public final java.lang.Object removeValueAt(int)
     public final int trim()
     private final void writeMetadata(int,long)
 androidx.collection.MutableLongSet:
@@ -3325,6 +3256,7 @@ androidx.compose.foundation.FocusableKt$FocusableInNonTouchModeElement$1:
 androidx.compose.foundation.FocusableKt$focusGroup$1
 androidx.compose.foundation.FocusableKt:
     public static final androidx.compose.ui.Modifier focusGroup(androidx.compose.ui.Modifier)
+    public static synthetic androidx.compose.ui.Modifier focusable$default(androidx.compose.ui.Modifier,boolean,androidx.compose.foundation.interaction.MutableInteractionSource,int,java.lang.Object)
     public static final androidx.compose.ui.Modifier focusableInNonTouchMode(androidx.compose.ui.Modifier,boolean,androidx.compose.foundation.interaction.MutableInteractionSource)
 androidx.compose.foundation.FocusedBoundsKt
 androidx.compose.foundation.FocusedBoundsObserverElement
@@ -5269,9 +5201,12 @@ androidx.compose.foundation.text.ComposableSingletons$BasicTextFieldKt:
     public final kotlin.jvm.functions.Function3 getLambda-4$foundation_release()
 androidx.compose.foundation.text.ContextMenu_androidKt$ContextMenuArea$3$1
 androidx.compose.foundation.text.ContextMenu_androidKt$ContextMenuArea$4
+androidx.compose.foundation.text.ContextMenu_androidKt$ContextMenuArea$5$1
+androidx.compose.foundation.text.ContextMenu_androidKt$ContextMenuArea$6
 androidx.compose.foundation.text.ContextMenu_androidKt$TextItem$2
 androidx.compose.foundation.text.ContextMenu_androidKt:
     public static final void ContextMenuArea(androidx.compose.foundation.text.input.internal.selection.TextFieldSelectionState,boolean,kotlin.jvm.functions.Function2,androidx.compose.runtime.Composer,int)
+    public static final void ContextMenuArea(androidx.compose.foundation.text.selection.SelectionManager,kotlin.jvm.functions.Function2,androidx.compose.runtime.Composer,int)
     public static final void TextItem(androidx.compose.foundation.contextmenu.ContextMenuScope,androidx.compose.foundation.contextmenu.ContextMenuState,androidx.compose.foundation.text.TextContextMenuItems,boolean,kotlin.jvm.functions.Function0)
 androidx.compose.foundation.text.FixedMotionDurationScale
 androidx.compose.foundation.text.HeightInLinesModifierKt:
@@ -5853,10 +5788,7 @@ androidx.compose.foundation.text.input.internal.TextLayoutState:
     public final void setOnTextLayout(kotlin.jvm.functions.Function2)
     public final void setTextLayoutNodeCoordinates(androidx.compose.ui.layout.LayoutCoordinates)
     public final void updateNonMeasureInputs(androidx.compose.foundation.text.input.internal.TransformedTextFieldState,androidx.compose.ui.text.TextStyle,boolean,boolean)
-androidx.compose.foundation.text.input.internal.TextLayoutStateKt:
-    public static final long fromDecorationToTextLayout-Uv8p0NA(androidx.compose.foundation.text.input.internal.TextLayoutState,long)
-    public static final long fromTextLayoutToCore-Uv8p0NA(androidx.compose.foundation.text.input.internal.TextLayoutState,long)
-    public static final long fromWindowToDecoration-Uv8p0NA(androidx.compose.foundation.text.input.internal.TextLayoutState,long)
+androidx.compose.foundation.text.input.internal.TextLayoutStateKt
 androidx.compose.foundation.text.input.internal.TransformedTextFieldState$Companion$WhenMappings
 androidx.compose.foundation.text.input.internal.TransformedTextFieldState$Companion:
     public static final synthetic androidx.compose.foundation.text.input.internal.TransformedTextFieldState$TransformedText access$calculateTransformedText(androidx.compose.foundation.text.input.internal.TransformedTextFieldState$Companion,androidx.compose.foundation.text.input.TextFieldCharSequence,androidx.compose.foundation.text.input.OutputTransformation,androidx.compose.foundation.text.input.internal.SelectionWedgeAffinity)
@@ -6101,29 +6033,71 @@ androidx.compose.foundation.text.selection.ClicksCounter:
     public final androidx.compose.ui.input.pointer.PointerInputChange getPrevClick()
     public final void setClicks(int)
     public final void setPrevClick(androidx.compose.ui.input.pointer.PointerInputChange)
+androidx.compose.foundation.text.selection.Direction
 androidx.compose.foundation.text.selection.DownResolution
 androidx.compose.foundation.text.selection.HandlePositionProvider:
     public static final int $stable
-androidx.compose.foundation.text.selection.MultiSelectionLayout:
-    public final java.util.List getInfoList()
-    public final androidx.collection.LongIntMap getSelectableIdToInfoListIndex()
+androidx.compose.foundation.text.selection.MultiSelectionLayout$WhenMappings
+androidx.compose.foundation.text.selection.MultiSelectionLayout$createSubSelections$2$1
+androidx.compose.foundation.text.selection.MultiSelectionLayout
+androidx.compose.foundation.text.selection.MultiWidgetSelectionDelegate:
+    public void appendSelectableInfoToBuilder(androidx.compose.foundation.text.selection.SelectionLayoutBuilder)
+    public androidx.compose.ui.geometry.Rect getBoundingBox(int)
+    public float getCenterYForOffset(int)
+    public long getHandlePosition-dBAh8RU(androidx.compose.foundation.text.selection.Selection,boolean)
+    public androidx.compose.ui.layout.LayoutCoordinates getLayoutCoordinates()
+    public float getLineLeft(int)
+    public float getLineRight(int)
+    public long getRangeOfLineContaining--jx7JFs(int)
+    public androidx.compose.foundation.text.selection.Selection getSelectAllSelection()
+    public long getSelectableId()
+    public androidx.compose.ui.text.AnnotatedString getText()
+androidx.compose.foundation.text.selection.MultiWidgetSelectionDelegateKt
+androidx.compose.foundation.text.selection.Selectable:
+    public abstract void appendSelectableInfoToBuilder(androidx.compose.foundation.text.selection.SelectionLayoutBuilder)
+    public abstract androidx.compose.ui.geometry.Rect getBoundingBox(int)
+    public abstract float getCenterYForOffset(int)
+    public abstract long getHandlePosition-dBAh8RU(androidx.compose.foundation.text.selection.Selection,boolean)
+    public abstract androidx.compose.ui.layout.LayoutCoordinates getLayoutCoordinates()
+    public abstract float getLineLeft(int)
+    public abstract float getLineRight(int)
+    public abstract long getRangeOfLineContaining--jx7JFs(int)
+    public abstract androidx.compose.foundation.text.selection.Selection getSelectAllSelection()
+    public abstract long getSelectableId()
+    public abstract androidx.compose.ui.text.AnnotatedString getText()
+androidx.compose.foundation.text.selection.SelectableInfo:
+    public final androidx.compose.foundation.text.selection.Selection makeSingleLayoutSelection(int,int)
 androidx.compose.foundation.text.selection.Selection$AnchorInfo:
     public static final int $stable
     public final androidx.compose.ui.text.style.ResolvedTextDirection component1()
     public final int component2()
     public final long component3()
+    public final androidx.compose.ui.text.style.ResolvedTextDirection getDirection()
 androidx.compose.foundation.text.selection.Selection:
     public static final int $stable
     public synthetic void <init>(androidx.compose.foundation.text.selection.Selection$AnchorInfo,androidx.compose.foundation.text.selection.Selection$AnchorInfo,boolean,int,kotlin.jvm.internal.DefaultConstructorMarker)
     public final androidx.compose.foundation.text.selection.Selection$AnchorInfo component1()
     public final androidx.compose.foundation.text.selection.Selection$AnchorInfo component2()
     public final boolean component3()
+    public final androidx.compose.foundation.text.selection.Selection merge(androidx.compose.foundation.text.selection.Selection)
     public final long toTextRange-d9O1mEE()
 androidx.compose.foundation.text.selection.SelectionAdjustment$Companion:
     public final androidx.compose.foundation.text.selection.SelectionAdjustment getCharacter()
 androidx.compose.foundation.text.selection.SelectionContainerKt$DisableSelection$1
-androidx.compose.foundation.text.selection.SelectionContainerKt:
-    public static final void DisableSelection(kotlin.jvm.functions.Function2,androidx.compose.runtime.Composer,int)
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$1$1
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$2
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1$1$1$1$1$1
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1$1$1$1$positionProvider$1$1
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1$1$1$1$positionProvider$1$2
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1$1
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$4$1$invoke$$inlined$onDispose$1
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$4$1
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$5
+androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$registrarImpl$1
+androidx.compose.foundation.text.selection.SelectionContainerKt$sam$androidx_compose_foundation_text_selection_OffsetProvider$0
+androidx.compose.foundation.text.selection.SelectionContainerKt
 androidx.compose.foundation.text.selection.SelectionGesturesKt$mouseSelectionBtf2$1
 androidx.compose.foundation.text.selection.SelectionGesturesKt$mouseSelectionBtf2$shouldConsumeUp$1
 androidx.compose.foundation.text.selection.SelectionGesturesKt$mouseSelectionBtf2$shouldConsumeUp$2
@@ -6156,22 +6130,57 @@ androidx.compose.foundation.text.selection.SelectionHandleInfo:
     public final long getPosition-F1C5BW0()
     public final boolean getVisible()
 androidx.compose.foundation.text.selection.SelectionLayout:
+    public abstract androidx.collection.LongObjectMap createSubSelections(androidx.compose.foundation.text.selection.Selection)
     public abstract androidx.compose.foundation.text.selection.SelectableInfo getLastInfo()
+androidx.compose.foundation.text.selection.SelectionLayoutBuilder$WhenMappings
+androidx.compose.foundation.text.selection.SelectionLayoutBuilder
+androidx.compose.foundation.text.selection.SelectionLayoutKt$WhenMappings
 androidx.compose.foundation.text.selection.SelectionLayoutKt:
     public static final int UNASSIGNED_SLOT
+    public static final androidx.compose.foundation.text.selection.Direction resolve2dDirection(androidx.compose.foundation.text.selection.Direction,androidx.compose.foundation.text.selection.Direction)
 androidx.compose.foundation.text.selection.SelectionMagnifierKt:
     public static final long getOffsetDisplacementThreshold()
     public static final androidx.compose.animation.core.TwoWayConverter getUnspecifiedSafeOffsetVectorConverter()
-androidx.compose.foundation.text.selection.SelectionManager:
-    public final void contextMenuOpenAdjustment-k-4lQ0M(long)
-    public final androidx.compose.ui.platform.ClipboardManager getClipboardManager()
-    public final androidx.compose.ui.hapticfeedback.HapticFeedback getHapticFeedBack()
-    public final androidx.compose.foundation.text.selection.SelectionLayout getPreviousSelectionLayout$foundation_release()
-    public static synthetic void getPreviousSelectionLayout$foundation_release$annotations()
-    public final boolean getShowToolbar$foundation_release()
-    public final androidx.compose.ui.platform.TextToolbar getTextToolbar()
-    public final void setFocusRequester(androidx.compose.ui.focus.FocusRequester)
-    public final void setPreviousSelectionLayout$foundation_release(androidx.compose.foundation.text.selection.SelectionLayout)
+androidx.compose.foundation.text.selection.SelectionManager$1
+androidx.compose.foundation.text.selection.SelectionManager$2
+androidx.compose.foundation.text.selection.SelectionManager$3
+androidx.compose.foundation.text.selection.SelectionManager$4
+androidx.compose.foundation.text.selection.SelectionManager$5
+androidx.compose.foundation.text.selection.SelectionManager$6
+androidx.compose.foundation.text.selection.SelectionManager$7
+androidx.compose.foundation.text.selection.SelectionManager$detectNonConsumingTap$2
+androidx.compose.foundation.text.selection.SelectionManager$getSelectionLayout-Wko1d7g$$inlined$compareBy$1
+androidx.compose.foundation.text.selection.SelectionManager$handleDragObserver$1
+androidx.compose.foundation.text.selection.SelectionManager$modifier$1
+androidx.compose.foundation.text.selection.SelectionManager$modifier$2
+androidx.compose.foundation.text.selection.SelectionManager$modifier$3
+androidx.compose.foundation.text.selection.SelectionManager$modifier$4
+androidx.compose.foundation.text.selection.SelectionManager$modifier$5
+androidx.compose.foundation.text.selection.SelectionManager$onClearSelectionRequested$1$1
+androidx.compose.foundation.text.selection.SelectionManager$onClearSelectionRequested$1
+androidx.compose.foundation.text.selection.SelectionManager$onSelectionChange$1
+androidx.compose.foundation.text.selection.SelectionManager$onSelectionChange$2
+androidx.compose.foundation.text.selection.SelectionManager$updateSelectionToolbar$1
+androidx.compose.foundation.text.selection.SelectionManager$updateSelectionToolbar$2
+androidx.compose.foundation.text.selection.SelectionManager
+androidx.compose.foundation.text.selection.SelectionManagerKt$WhenMappings
+androidx.compose.foundation.text.selection.SelectionManagerKt:
+    public static final synthetic java.util.List access$firstAndLast(java.util.List)
+    public static final synthetic androidx.compose.ui.geometry.Rect access$getInvertedInfiniteRect$p()
+    public static final long calculateSelectionMagnifierCenterAndroid-O0kMr_c(androidx.compose.foundation.text.selection.SelectionManager,long)
+    private static final java.util.List firstAndLast(java.util.List)
+    private static final long getMagnifierCenter-JVtK1S4(androidx.compose.foundation.text.selection.SelectionManager,long,androidx.compose.foundation.text.selection.Selection$AnchorInfo)
+    public static final androidx.compose.ui.geometry.Rect getSelectedRegionRect(java.util.List,androidx.compose.ui.layout.LayoutCoordinates)
+    public static final androidx.compose.foundation.text.selection.Selection merge(androidx.compose.foundation.text.selection.Selection,androidx.compose.foundation.text.selection.Selection)
+androidx.compose.foundation.text.selection.SelectionManager_androidKt$contextMenuBuilder$1$invoke$$inlined$TextItem$1
+androidx.compose.foundation.text.selection.SelectionManager_androidKt$contextMenuBuilder$1$invoke$$inlined$TextItem$2
+androidx.compose.foundation.text.selection.SelectionManager_androidKt$contextMenuBuilder$1
+androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1$1$1
+androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1$2$1$1
+androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1$2$1$2
+androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1$2$1
+androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1
+androidx.compose.foundation.text.selection.SelectionManager_androidKt
 androidx.compose.foundation.text.selection.SelectionMode$Horizontal
 androidx.compose.foundation.text.selection.SelectionMode$Vertical
 androidx.compose.foundation.text.selection.SelectionMode
@@ -6181,20 +6190,15 @@ androidx.compose.foundation.text.selection.SelectionRegistrar:
     public static final long InvalidSelectableId
     static void <clinit>()
     public abstract void notifySelectionUpdateSelectAll(long,boolean)
-androidx.compose.foundation.text.selection.SelectionRegistrarImpl:
-    public final kotlin.jvm.functions.Function1 getAfterSelectableUnsubscribe$foundation_release()
-    public final kotlin.jvm.functions.Function1 getOnPositionChangeCallback$foundation_release()
-    public final kotlin.jvm.functions.Function1 getOnSelectableChangeCallback$foundation_release()
-    public final kotlin.jvm.functions.Function6 getOnSelectionUpdateCallback$foundation_release()
-    public final kotlin.jvm.functions.Function0 getOnSelectionUpdateEndCallback$foundation_release()
-    public final kotlin.jvm.functions.Function2 getOnSelectionUpdateSelectAll$foundation_release()
-    public final kotlin.jvm.functions.Function4 getOnSelectionUpdateStartCallback$foundation_release()
-    public final boolean getSorted$foundation_release()
-    public void notifySelectionUpdateSelectAll(long,boolean)
-    public final void setSorted$foundation_release(boolean)
+androidx.compose.foundation.text.selection.SelectionRegistrarImpl$Companion$Saver$1
+androidx.compose.foundation.text.selection.SelectionRegistrarImpl$Companion$Saver$2
+androidx.compose.foundation.text.selection.SelectionRegistrarImpl$Companion
+androidx.compose.foundation.text.selection.SelectionRegistrarImpl$sort$1
+androidx.compose.foundation.text.selection.SelectionRegistrarImpl
 androidx.compose.foundation.text.selection.SingleSelectionLayout:
     public static final long DEFAULT_SELECTABLE_ID
     public static final int DEFAULT_SLOT
+    public androidx.collection.LongObjectMap createSubSelections(androidx.compose.foundation.text.selection.Selection)
     public androidx.compose.foundation.text.selection.SelectableInfo getLastInfo()
 androidx.compose.foundation.text.selection.TextFieldPreparedSelection:
     public synthetic void <init>(androidx.compose.ui.text.input.TextFieldValue,androidx.compose.ui.text.input.OffsetMapping,androidx.compose.foundation.text.TextLayoutResultProxy,androidx.compose.foundation.text.selection.TextPreparedSelectionState,int,kotlin.jvm.internal.DefaultConstructorMarker)
@@ -21290,6 +21294,7 @@ androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$16
 androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$17
 androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$18
 androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$3
+androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$4
 androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$5
 androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$6
 androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$7
@@ -21299,8 +21304,10 @@ androidx.compose.runtime.internal.ComposableLambdaImpl:
     public static final int $stable
     public final int getKey()
     public java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,androidx.compose.runtime.Composer,int)
+    public java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,androidx.compose.runtime.Composer,int)
     public synthetic bridge java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)
     public java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,androidx.compose.runtime.Composer,int)
+    public synthetic bridge java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)
     public java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,androidx.compose.runtime.Composer,int)
     public synthetic bridge java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)
     public java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,androidx.compose.runtime.Composer,int)
@@ -22234,6 +22241,10 @@ androidx.compose.ui.geometry.Rect$Companion:
     public static synthetic void getZero$annotations()
 androidx.compose.ui.geometry.Rect:
     public static final int $stable
+    public final float component1()
+    public final float component2()
+    public final float component3()
+    public final float component4()
     public final androidx.compose.ui.geometry.Rect deflate(float)
     public static synthetic void getBottom$annotations()
     public final long getBottomCenter-F1C5BW0()
@@ -25668,6 +25679,8 @@ androidx.compose.ui.platform.TestTagElement
 androidx.compose.ui.platform.TestTagKt
 androidx.compose.ui.platform.TestTagNode
 androidx.compose.ui.platform.TextToolbar$DefaultImpls
+androidx.compose.ui.platform.TextToolbar:
+    public static synthetic void showMenu$default(androidx.compose.ui.platform.TextToolbar,androidx.compose.ui.geometry.Rect,kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function0,int,java.lang.Object)
 androidx.compose.ui.platform.TextToolbarHelperMethods:
     public static final int $stable
 androidx.compose.ui.platform.UriHandler:
@@ -36726,10 +36739,6 @@ com.google.common.xml.package-info
 com.google.thirdparty.publicsuffix.PublicSuffixPatterns
 com.google.thirdparty.publicsuffix.PublicSuffixType
 com.google.thirdparty.publicsuffix.TrieParser
-com.moviedeck.app.MainActivity$onCreate$1:
-    private static final boolean invoke$lambda$1(androidx.compose.runtime.State)
-    private static final boolean invoke$lambda$3(androidx.compose.runtime.MutableState)
-    private static final void invoke$lambda$4(androidx.compose.runtime.MutableState,boolean)
 com.moviedeck.app.MainActivity:
     public final kotlin.jvm.functions.Function0 getOnPipClosedRef$app_release()
     public final kotlin.jvm.functions.Function0 getVideoPlayingRef$app_release()
@@ -36824,25 +36833,17 @@ com.moviedeck.app.data.LiveChannel:
     public static synthetic com.moviedeck.app.data.LiveChannel copy$default(com.moviedeck.app.data.LiveChannel,int,int,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean,int,int,java.lang.Object)
 com.moviedeck.app.data.LocalStore:
     private static final java.lang.String KEY_ACCENT
-    private static final java.lang.String KEY_CODE_HASHES
     private static final java.lang.String KEY_DISABLE_SUBS
     private static final java.lang.String KEY_FAVOURITES
-    private static final java.lang.String KEY_FIRST_LAUNCH
     private static final java.lang.String KEY_LAST_TAB
     private static final java.lang.String KEY_LIVE_RECENTS
     private static final java.lang.String KEY_PASS
     private static final java.lang.String KEY_STREAM_FORMAT
     private static final java.lang.String KEY_SUBS_SCALE
     private static final java.lang.String KEY_THEME
-    private static final java.lang.String KEY_TRIAL_UNLOCKED
-    private static final java.lang.String KEY_UNLOCKED_HASH
     private static final java.lang.String KEY_USER
     private static final java.lang.String KEY_USER_INFO
     private static final java.lang.String KEY_USE_24H
-    public final java.util.List cachedCodeHashes()
-    public final boolean isTrialExpired()
-    public final boolean isTrialExpiredLegacy()
-com.moviedeck.app.data.LocalStoreKt
 com.moviedeck.app.data.MediaKind:
     public static kotlin.enums.EnumEntries getEntries()
 com.moviedeck.app.data.PlaybackMedia:
@@ -36928,9 +36929,6 @@ com.moviedeck.app.data.SeriesItem:
     public final java.lang.String component9()
     public final com.moviedeck.app.data.SeriesItem copy(int,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
     public static synthetic com.moviedeck.app.data.SeriesItem copy$default(com.moviedeck.app.data.SeriesItem,int,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,int,java.lang.Object)
-com.moviedeck.app.data.TrialCodes:
-    public static final int $stable
-    public static final java.lang.String REMOTE_URL
 com.moviedeck.app.data.UserInfo:
     public static final int $stable
     public final java.lang.String component1()
@@ -36990,8 +36988,6 @@ com.moviedeck.app.ui.player.NativeTrackChoice:
     public static synthetic com.moviedeck.app.ui.player.NativeTrackChoice copy$default(com.moviedeck.app.ui.player.NativeTrackChoice,java.lang.String,int,int,boolean,int,java.lang.Object)
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$invoke$lambda$9$lambda$8$lambda$7$$inlined$items$default$2
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$invoke$lambda$9$lambda$8$lambda$7$$inlined$items$default$6
-com.moviedeck.app.ui.screens.ComposableSingletons$TrialLockScreenKt$lambda-1$1
-com.moviedeck.app.ui.screens.ComposableSingletons$TrialLockScreenKt
 com.moviedeck.app.ui.screens.LiveTvScreenKt:
     private static final float DP_PER_MINUTE
     private static final int TIMELINE_HOURS
@@ -37001,9 +36997,6 @@ com.moviedeck.app.ui.screens.MovieWebScreenKt:
     public static final java.lang.String WEB_ORIGIN
     public static final java.util.List getMOVIE_GENRES()
     public static final java.util.List getTV_GENRES()
-com.moviedeck.app.ui.screens.TrialLockScreenKt$TrialLockScreen$1$3$1$1
-com.moviedeck.app.ui.screens.TrialLockScreenKt$TrialLockScreen$1$4
-com.moviedeck.app.ui.screens.TrialLockScreenKt
 com.moviedeck.app.ui.screens.WebViewHolder:
     public static final int $stable
 com.moviedeck.app.ui.theme.AccentOption:
@@ -38356,6 +38349,7 @@ kotlin.collections.ArraysKt___ArraysKt:
     private static final boolean isNotEmpty(java.lang.Object[])
     private static final boolean isNotEmpty(short[])
     private static final boolean isNotEmpty(boolean[])
+    public static final java.lang.Appendable joinTo(byte[],java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
     public static final java.lang.Appendable joinTo(char[],java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
     public static final java.lang.Appendable joinTo(double[],java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
     public static final java.lang.Appendable joinTo(float[],java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
@@ -38373,6 +38367,7 @@ kotlin.collections.ArraysKt___ArraysKt:
     public static synthetic java.lang.Appendable joinTo$default(java.lang.Object[],java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
     public static synthetic java.lang.Appendable joinTo$default(short[],java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
     public static synthetic java.lang.Appendable joinTo$default(boolean[],java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
+    public static final java.lang.String joinToString(byte[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
     public static final java.lang.String joinToString(char[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
     public static final java.lang.String joinToString(double[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
     public static final java.lang.String joinToString(float[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
@@ -38381,6 +38376,7 @@ kotlin.collections.ArraysKt___ArraysKt:
     public static final java.lang.String joinToString(java.lang.Object[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
     public static final java.lang.String joinToString(short[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
     public static final java.lang.String joinToString(boolean[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1)
+    public static synthetic java.lang.String joinToString$default(byte[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
     public static synthetic java.lang.String joinToString$default(char[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
     public static synthetic java.lang.String joinToString$default(double[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
     public static synthetic java.lang.String joinToString$default(float[],java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object)
@@ -40306,17 +40302,23 @@ kotlin.io.FilesKt__UtilsKt:
     public static final java.lang.String toRelativeString(java.io.File,java.io.File)
     private static final java.lang.String toRelativeStringOrNull$FilesKt__UtilsKt(java.io.File,java.io.File)
 kotlin.io.LineReader
+kotlin.io.LinesSequence$iterator$1
+kotlin.io.LinesSequence
 kotlin.io.NoSuchFileException
 kotlin.io.OnErrorAction
 kotlin.io.ReadAfterEOFException
 kotlin.io.SerializableKt
 kotlin.io.TerminateException
+kotlin.io.TextStreamsKt$readLines$1
 kotlin.io.TextStreamsKt:
     private static final java.io.BufferedReader buffered(java.io.Reader,int)
     private static final java.io.BufferedWriter buffered(java.io.Writer,int)
     static synthetic java.io.BufferedReader buffered$default(java.io.Reader,int,int,java.lang.Object)
     static synthetic java.io.BufferedWriter buffered$default(java.io.Writer,int,int,java.lang.Object)
+    public static final void forEachLine(java.io.Reader,kotlin.jvm.functions.Function1)
+    public static final kotlin.sequences.Sequence lineSequence(java.io.BufferedReader)
     public static final byte[] readBytes(java.net.URL)
+    public static final java.util.List readLines(java.io.Reader)
     private static final java.lang.String readText(java.net.URL,java.nio.charset.Charset)
     static synthetic java.lang.String readText$default(java.net.URL,java.nio.charset.Charset,int,java.lang.Object)
     private static final java.io.StringReader reader(java.lang.String)
@@ -40435,6 +40437,8 @@ kotlin.jvm.functions.Function22:
     public abstract java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)
 kotlin.jvm.functions.Function5:
     public abstract java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)
+kotlin.jvm.functions.Function6:
+    public abstract java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)
 kotlin.jvm.functions.Function7:
     public abstract java.lang.Object invoke(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)
 kotlin.jvm.functions.Function8:
@@ -46236,21 +46240,10 @@ androidx.collection.IntSet
 androidx.collection.IntSetKt:
     public static final androidx.collection.MutableIntSet EmptyIntSet
     public static final androidx.collection.MutableIntSet mutableIntSetOf()
-androidx.collection.LongIntMap$$InternalSyntheticBackport$6$8dd864f9a7fdab9f910677ee52ec1dcf99f7bee3238564a0c31a48a3a6cc6072$0
-androidx.collection.LongIntMap$$InternalSyntheticBackport$6$a7078d800168e793cc627ad99b37d6758e178b037c53987238190a59f220c7f8$0
-androidx.collection.LongIntMap
-androidx.collection.LongIntMapKt:
-    public static final androidx.collection.MutableLongIntMap EmptyLongIntMap
-    public static final androidx.collection.MutableLongIntMap mutableLongIntMapOf()
 androidx.collection.LongObjectMap$$InternalSyntheticBackport$2$abc5b929dc007cdf3e8dda0fe955d64518978050ea965052ed508509157140e3$0
 androidx.collection.LongObjectMap$$InternalSyntheticBackport$2$b19ce675eb51eeac66beec6ed6e9f87111e77ed4cceba7ee1731cef4ea324ee6$0
 androidx.collection.LongObjectMap$$InternalSyntheticBackport$2$dccd70dbc4003984c3d0a5e92c8fbf70f7cc10bf8b32db629e72597ae16dd8f1$0
-androidx.collection.LongObjectMap$$InternalSyntheticBackport$6$07d6edfe1684f5d1f834ed8b067398767e2e50dd159ad8608ed45976552cef1b$0
 androidx.collection.LongObjectMap
-androidx.collection.LongObjectMapKt:
-    public static final androidx.collection.MutableLongObjectMap emptyLongObjectMap()
-    public static final androidx.collection.MutableLongObjectMap longObjectMapOf(long,androidx.compose.foundation.text.selection.Selection)
-    public static final androidx.collection.MutableLongObjectMap mutableLongObjectMapOf()
 androidx.collection.LongSet$$InternalSyntheticBackport$2$0da77ee6a55b938cbbc54888a3a8a4d6a64f178d82873eef38bdf711487b3be6$0
 androidx.collection.LongSet$$InternalSyntheticBackport$2$adab385dc8edfd6de6d4bb04aad01aa13af609bf6b04eebc739336346f787633$0
 androidx.collection.LongSet
@@ -46272,7 +46265,7 @@ androidx.collection.LruCache:
     public static void evictAll()
     public static int maxSize()
     public static int size()
-androidx.collection.MutableFloatSet$$InternalSyntheticThrowCCEIfNotNull$328$43182fb1594507a514bf18492a0543eba5365d3c2285497da49e3ee6a9723e21$0
+androidx.collection.MutableFloatSet$$InternalSyntheticThrowCCEIfNotNull$331$43182fb1594507a514bf18492a0543eba5365d3c2285497da49e3ee6a9723e21$0
 androidx.collection.MutableFloatSet
 androidx.collection.MutableIntIntMap$$InternalSyntheticBackport$3$15e6104ff01201a6d281f1a20f2f41326c8b1162e7d385980a10e8baa0db7760$0
 androidx.collection.MutableIntIntMap:
@@ -46323,40 +46316,22 @@ androidx.collection.MutableIntSet:
     public static boolean remove()
     public static boolean removeAll()
     public static void resizeStorage()
-androidx.collection.MutableLongIntMap$$InternalSyntheticBackport$6$999d80f5d676582cc4cf6ab9bafd65e5853e639df8c6ea84411151d230eea84e$0
-androidx.collection.MutableLongIntMap$$InternalSyntheticBackport$7$8315d7a9767dafafac1b40d59643e97dc343463b0d5aff622a8d7f2e45baacdb$0
-androidx.collection.MutableLongIntMap$$InternalSyntheticBackport$8$e38031d86b5103167956d1e1b45202d737c908a754241b5342b69f8e256cd8ee$0
-androidx.collection.MutableLongIntMap$$InternalSyntheticBackport$8$f63927b379695070aa4b7e226ffaa872f746c587ee23104b3755e020675ba1bb$0
-androidx.collection.MutableLongIntMap:
+androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$2$1c9cb0b81d5aa70b6b199c0104d4d194582268a3e83375930fa6b75bbd30772a$0
+androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$3$52041d764a673a8a5bb96a1019394a4986aa0f40a5d50d57984d6cde81c81542$0
+androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$4$30d83d26cdb53bcaef45a2b86f1d63bf836a3bd3c892fde867b8ec1a51b33253$0
+androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$4$745bdae52a5e1d965e1c8c6e1708b9072cc3e3cc610c57dce7d7cc81f0f7e830$0
+androidx.collection.MutableLongObjectMap:
     public static void adjustStorage()
+    public static void clear()
+    public final boolean containsKey(long)
     public static void dropDeletes()
-    public static int findInsertIndex()
-    public static int findKeyIndex()
+    public static int findAbsoluteInsertIndex()
     public static int getCapacity()
     public static int getSize()
     public final void initializeGrowth()
     public static void initializeMetadata()
     public static boolean isEmpty()
     public static void resizeStorage()
-androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$2$1c9cb0b81d5aa70b6b199c0104d4d194582268a3e83375930fa6b75bbd30772a$0
-androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$3$52041d764a673a8a5bb96a1019394a4986aa0f40a5d50d57984d6cde81c81542$0
-androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$4$30d83d26cdb53bcaef45a2b86f1d63bf836a3bd3c892fde867b8ec1a51b33253$0
-androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$4$745bdae52a5e1d965e1c8c6e1708b9072cc3e3cc610c57dce7d7cc81f0f7e830$0
-androidx.collection.MutableLongObjectMap$$InternalSyntheticBackport$6$5be46486213deb4a8ebb926a4dbdb809e8b2082820e8021c15cc63782e45235e$0
-androidx.collection.MutableLongObjectMap:
-    public static void adjustStorage()
-    public static void clear()
-    public static void dropDeletes()
-    public static int getCapacity()
-    public static int getSize()
-    public final void initializeGrowth()
-    public static void initializeMetadata()
-    public final boolean isEmpty()
-    public final void put(long,androidx.compose.foundation.text.selection.Selection)
-    public static java.lang.Object remove()
-    public static java.lang.Object removeValueAt()
-    public static void resizeStorage()
-    public final void set(long,java.lang.Object)
 androidx.collection.MutableLongSet$$InternalSyntheticBackport$2$34ca34c1c0abddf9b48e44d37edb6d23af52303c36a6aa9a4a42a324a25c4fe5$0
 androidx.collection.MutableLongSet$$InternalSyntheticBackport$2$a85f433aa168adcc98a5e0f64eb74452e46af2137183bb6b20c2074cc1980f86$0
 androidx.collection.MutableLongSet$$InternalSyntheticBackport$3$878e3da652e985203c438cf3b08b64640d03bbe677851ba7737b927025f27e51$0
@@ -47131,7 +47106,7 @@ androidx.compose.animation.core.TransitionKt$SeekableStateObserver$2$1:
     public final void invoke$7()
 androidx.compose.animation.core.TransitionKt$SeekableStateObserver$2:
     public static androidx.compose.runtime.snapshots.SnapshotStateObserver invoke()
-androidx.compose.animation.core.TransitionKt$SeekableTransitionStateTotalDurationChanged$1$$InternalSyntheticOutline$329$5b87162324b9c91d90dfa8e687b3420dbfcde098c4f8c6f2c9a396cb91339b00$0
+androidx.compose.animation.core.TransitionKt$SeekableTransitionStateTotalDurationChanged$1$$InternalSyntheticOutline$332$5b87162324b9c91d90dfa8e687b3420dbfcde098c4f8c6f2c9a396cb91339b00$0
 androidx.compose.animation.core.TransitionKt$SeekableTransitionStateTotalDurationChanged$1$$InternalSyntheticThrowCCEIfNotNull$18$5b87162324b9c91d90dfa8e687b3420dbfcde098c4f8c6f2c9a396cb91339b00$0
 androidx.compose.animation.core.TransitionKt$SeekableTransitionStateTotalDurationChanged$1
 androidx.compose.animation.core.TransitionKt$createChildTransitionInternal$1$1:
@@ -47641,6 +47616,7 @@ androidx.compose.foundation.contextmenu.ContextMenuArea_androidKt$ContextMenu$2:
     public final synthetic int $$default
     public final void invoke$2()
 androidx.compose.foundation.contextmenu.ContextMenuArea_androidKt$ContextMenuArea$2:
+    public final synthetic int $$default
     public final void invoke$2()
 androidx.compose.foundation.contextmenu.ContextMenuColors:
     static void <clinit>()
@@ -47690,6 +47666,7 @@ androidx.compose.foundation.contextmenu.ContextMenuState:
     static void <clinit>()
     public final androidx.compose.foundation.contextmenu.ContextMenuState$Status getStatus()
     public final void setStatus(androidx.compose.foundation.contextmenu.ContextMenuState$Status)
+androidx.compose.foundation.contextmenu.ContextMenuState_androidKt
 androidx.compose.foundation.contextmenu.ContextMenuUi_androidKt$ContextMenuColumn$1:
     public final synthetic int $$default
     public final void invoke$2()
@@ -49144,14 +49121,12 @@ androidx.compose.foundation.text.BasicTextFieldKt$DefaultTextFieldDecorator$1
 androidx.compose.foundation.text.BasicTextFieldKt:
     public static final androidx.compose.foundation.text.BasicTextFieldKt$DefaultTextFieldDecorator$1 DefaultTextFieldDecorator
     public static final long MinTouchTargetSizeForHandles
+androidx.compose.foundation.text.BasicTextKt$$InternalSyntheticThrowCCEIfNotNull$166$acc2cacd4ea2a218657d54aa42c2574787ccfa6ccac7a54bf5ec0516e0c9b354$0
 androidx.compose.foundation.text.BasicTextKt$BasicText$1:
     public final void invoke$2()
-androidx.compose.foundation.text.BasicTextKt$BasicText$selectionController$selectableId$1$1:
-    public final java.lang.Long invoke()
-androidx.compose.foundation.text.BasicTextKt$selectionIdSaver$1:
-    public static java.lang.Long invoke$1()
-androidx.compose.foundation.text.BasicTextKt$selectionIdSaver$2:
-    public static java.lang.Long invoke$2()
+androidx.compose.foundation.text.BasicTextKt$BasicText$selectionController$selectableId$1$1
+androidx.compose.foundation.text.BasicTextKt$selectionIdSaver$1
+androidx.compose.foundation.text.BasicTextKt$selectionIdSaver$2
 androidx.compose.foundation.text.ComposableSingletons$BasicTextFieldKt$lambda-1$1
 androidx.compose.foundation.text.ComposableSingletons$BasicTextFieldKt$lambda-2$1
 androidx.compose.foundation.text.ComposableSingletons$BasicTextFieldKt$lambda-3$1
@@ -49162,10 +49137,6 @@ androidx.compose.foundation.text.ComposableSingletons$CoreTextFieldKt
 androidx.compose.foundation.text.ContextMenu_androidKt$ContextMenuArea$1$1:
     public final void invoke()
 androidx.compose.foundation.text.ContextMenu_androidKt$ContextMenuArea$2:
-    public final void invoke$2()
-androidx.compose.foundation.text.ContextMenu_androidKt$ContextMenuArea$5$1:
-    public final void invoke()
-androidx.compose.foundation.text.ContextMenu_androidKt$ContextMenuArea$6:
     public final void invoke$2()
 androidx.compose.foundation.text.ContextMenu_androidKt$TextItem$1:
     public static java.lang.String invoke()
@@ -49200,7 +49171,7 @@ androidx.compose.foundation.text.CoreTextFieldKt$CoreTextField$drawModifier$1$1:
 androidx.compose.foundation.text.CoreTextFieldKt$CoreTextField$focusModifier$1$1$1$1:
     public final java.lang.Object invoke$4()
 androidx.compose.foundation.text.CoreTextFieldKt$CoreTextField$focusModifier$1$1:
-    public final void invoke$28()
+    public static void invoke$28()
 androidx.compose.foundation.text.CoreTextFieldKt$CoreTextField$onPositionedModifier$1$1:
     public final void invoke$18()
 androidx.compose.foundation.text.CoreTextFieldKt$CoreTextField$pointerModifier$1$1:
@@ -49384,6 +49355,7 @@ androidx.compose.foundation.text.LongPressTextDragObserverKt$detectDragGesturesW
     public final void invoke-Uv8p0NA()
 androidx.compose.foundation.text.LongPressTextDragObserverKt$detectPreDragGesturesWithObserver$2:
     public final java.lang.Object invoke$8()
+androidx.compose.foundation.text.LongPressTextDragObserverKt
 androidx.compose.foundation.text.MappedKeys:
     public static final androidx.compose.foundation.text.MappedKeys INSTANCE
     public static long getA-EK5gGoQ()
@@ -49771,7 +49743,6 @@ androidx.compose.foundation.text.input.internal.RecordingInputConnection:
 androidx.compose.foundation.text.input.internal.TextLayoutState:
     public abstract androidx.compose.ui.text.TextLayoutResult getLayoutResult()
     public abstract androidx.compose.ui.layout.LayoutCoordinates getTextLayoutNodeCoordinates()
-androidx.compose.foundation.text.input.internal.TextLayoutStateKt
 androidx.compose.foundation.text.input.internal.ToCharArray_androidKt
 androidx.compose.foundation.text.input.internal.TransformedTextFieldState$Companion
 androidx.compose.foundation.text.input.internal.TransformedTextFieldState:
@@ -49837,43 +49808,17 @@ androidx.compose.foundation.text.modifiers.ParagraphLayoutCache:
     public static androidx.compose.ui.text.TextLayoutResult slowCreateTextLayoutResultOrNull()
     public final void update-L6sJoHM(java.lang.String,androidx.compose.ui.text.TextStyle,androidx.compose.ui.text.font.FontFamily$Resolver,int,boolean,int,int)
 androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringElement$$InternalSyntheticBackport$2$70da0e36b495a8cc1c4c34ecda83e8310733f048b5167eadcfc904daae34e208$0
-androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringElement:
-    public final kotlin.jvm.functions.Function1 onPlaceholderLayout
-    public final java.util.List placeholders
-    static void <clinit>()
-    public static androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringNode create()
-    public static void update$32()
-androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringNode:
-    public static final int $stable
-    static void <clinit>()
-    public static void update-L09Iy8E()
-androidx.compose.foundation.text.modifiers.SelectionController$modifier$1:
-    public final androidx.compose.ui.layout.LayoutCoordinates invoke()
-androidx.compose.foundation.text.modifiers.SelectionController$onRemembered$1:
-    public final androidx.compose.ui.layout.LayoutCoordinates invoke()
-androidx.compose.foundation.text.modifiers.SelectionController$onRemembered$2:
-    public static androidx.compose.ui.text.TextLayoutResult invoke()
-androidx.compose.foundation.text.modifiers.SelectionController:
-    public static final int $stable
-    static void <clinit>()
-    public static void draw()
-    public final androidx.compose.ui.Modifier getModifier()
-    public static void updateGlobalPosition()
-    public static void updateTextLayout()
-androidx.compose.foundation.text.modifiers.SelectionControllerKt$makeSelectionModifier$mouseSelectionObserver$1:
-    public final boolean onExtend-k-4lQ0M()
-    public final boolean onExtendDrag-k-4lQ0M(long)
+androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringElement
+androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringNode
+androidx.compose.foundation.text.modifiers.SelectionController$modifier$1
+androidx.compose.foundation.text.modifiers.SelectionController$onRemembered$1
+androidx.compose.foundation.text.modifiers.SelectionController$onRemembered$2
+androidx.compose.foundation.text.modifiers.SelectionController
+androidx.compose.foundation.text.modifiers.SelectionControllerKt$makeSelectionModifier$longPressDragObserver$1
+androidx.compose.foundation.text.modifiers.SelectionControllerKt$makeSelectionModifier$mouseSelectionObserver$1
 androidx.compose.foundation.text.modifiers.SelectionControllerKt
 androidx.compose.foundation.text.modifiers.StaticTextSelectionParams$Companion
-androidx.compose.foundation.text.modifiers.StaticTextSelectionParams:
-    public static final int $stable
-    public static final androidx.compose.foundation.text.modifiers.StaticTextSelectionParams$Companion Companion
-    public static final synthetic androidx.compose.foundation.text.modifiers.StaticTextSelectionParams access$getEmpty$cp()
-    public static androidx.compose.foundation.text.modifiers.StaticTextSelectionParams copy()
-    public static androidx.compose.ui.layout.LayoutCoordinates getLayoutCoordinates()
-    public static androidx.compose.ui.graphics.Path getPathForRange()
-    public static boolean getShouldClip()
-    public static androidx.compose.ui.text.TextLayoutResult getTextLayoutResult()
+androidx.compose.foundation.text.modifiers.StaticTextSelectionParams
 androidx.compose.foundation.text.modifiers.TextAnnotatedStringElement$$InternalSyntheticBackport$2$2d74f5fbf78092c4a098910a832a9bc7cb691f812374ff9a3f9fbcc78ddfc714$0
 androidx.compose.foundation.text.modifiers.TextAnnotatedStringElement:
     public final kotlin.jvm.functions.Function1 onPlaceholderLayout
@@ -49905,9 +49850,11 @@ androidx.compose.foundation.text.modifiers.TextAnnotatedStringNode$measure$1:
     public final void invoke$3()
 androidx.compose.foundation.text.modifiers.TextAnnotatedStringNode:
     public static final int $stable
+    public androidx.compose.foundation.text.modifiers.SelectionController selectionController
     static void <clinit>()
     public static final void access$invalidateForTranslate(androidx.compose.foundation.text.modifiers.TextAnnotatedStringNode)
     public static void clearSubstitution$foundation_release()
+    public final void doInvalidations(boolean,boolean,boolean,boolean)
     public static void drawNonExtension()
     public static androidx.compose.foundation.text.modifiers.TextAnnotatedStringNode$TextSubstitutionValue getTextSubstitution$foundation_release()
     public static void invalidateForTranslate()
@@ -49917,7 +49864,10 @@ androidx.compose.foundation.text.modifiers.TextAnnotatedStringNode:
     public static int minIntrinsicHeightNonExtension()
     public static int minIntrinsicWidthNonExtension()
     public static boolean setSubstitution()
+    public final boolean updateCallbacks(kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1)
     public final boolean updateDraw(androidx.compose.ui.graphics.ColorProducer,androidx.compose.ui.text.TextStyle)
+    public final boolean updateLayoutRelatedArgs-MPT68mk(androidx.compose.ui.text.TextStyle,int,int,boolean,androidx.compose.ui.text.font.FontFamily$Resolver,int)
+    public final boolean updateText$foundation_release(androidx.compose.ui.text.AnnotatedString)
 androidx.compose.foundation.text.modifiers.TextAnnotatedStringNodeKt
 androidx.compose.foundation.text.modifiers.TextStringSimpleElement$$InternalSyntheticBackport$2$2984f4c9763acab62019b73cbd3c742c65295529e33d1fcae0b1cd3cf3f5c6da$0
 androidx.compose.foundation.text.modifiers.TextStringSimpleElement:
@@ -50026,8 +49976,6 @@ androidx.compose.foundation.text.selection.CrossStatus$EnumUnboxingLocalUtility:
     public static synthetic java.lang.String name(int)
     public static synthetic int valueOf(java.lang.String)
 androidx.compose.foundation.text.selection.CrossStatus
-androidx.compose.foundation.text.selection.Direction$EnumUnboxingLocalUtility
-androidx.compose.foundation.text.selection.Direction
 androidx.compose.foundation.text.selection.HandleImageCache:
     public static final androidx.compose.foundation.text.selection.HandleImageCache INSTANCE
     static void <clinit>()
@@ -50042,45 +49990,16 @@ androidx.compose.foundation.text.selection.HandlePositionProvider:
 androidx.compose.foundation.text.selection.MouseSelectionObserver:
     public abstract boolean onExtend-k-4lQ0M()
     public abstract boolean onExtendDrag-k-4lQ0M(long)
-androidx.compose.foundation.text.selection.MultiSelectionLayout$WhenMappings
-androidx.compose.foundation.text.selection.MultiSelectionLayout$createSubSelections$2$1:
-    public final void invoke$35()
-androidx.compose.foundation.text.selection.MultiSelectionLayout:
-    public final androidx.compose.foundation.text.selection.SelectableInfo getLastInfo()
-    public static boolean shouldAnyInfoRecomputeSelection()
-    public static int slotToIndex()
-androidx.compose.foundation.text.selection.MultiWidgetSelectionDelegate:
-    public static final int $stable
-    static void <clinit>()
-    public final void appendSelectableInfoToBuilder()
-    public final androidx.compose.ui.geometry.Rect getBoundingBox()
-    public final float getCenterYForOffset()
-    public final int getLastVisibleOffset()
-    public final float getLineLeft(int)
-    public final float getLineRight()
-    public final long getRangeOfLineContaining--jx7JFs()
-    public final androidx.compose.foundation.text.selection.Selection getSelectAllSelection()
-    public final long getSelectableId()
-androidx.compose.foundation.text.selection.MultiWidgetSelectionDelegateKt:
-    public static final int getPreviousAdjustedOffset(androidx.compose.foundation.text.selection.Selection$AnchorInfo,androidx.compose.foundation.text.selection.SelectionManager$getSelectionLayout-Wko1d7g$$inlined$compareBy$1,long,int)
-androidx.compose.foundation.text.selection.Selectable:
-    public abstract void appendSelectableInfoToBuilder()
-    public abstract androidx.compose.ui.geometry.Rect getBoundingBox()
-    public abstract float getCenterYForOffset()
-    public abstract long getHandlePosition-dBAh8RU(androidx.compose.foundation.text.selection.Selection,boolean)
-    public abstract int getLastVisibleOffset()
-    public abstract androidx.compose.ui.layout.LayoutCoordinates getLayoutCoordinates()
-    public abstract float getLineLeft(int)
-    public abstract float getLineRight()
-    public abstract long getRangeOfLineContaining--jx7JFs()
-    public abstract androidx.compose.foundation.text.selection.Selection getSelectAllSelection()
-    public abstract long getSelectableId()
-    public abstract androidx.compose.ui.text.AnnotatedString getText()
+androidx.compose.foundation.text.selection.MultiWidgetSelectionDelegate
+androidx.compose.foundation.text.selection.Selectable
 androidx.compose.foundation.text.selection.SelectableInfo:
     public static final int $stable
+    public final long selectableId
+    public final int slot
     static void <clinit>()
     public static androidx.compose.ui.text.style.ResolvedTextDirection getEndRunDirection()
     public final java.lang.String getInputText()
+    public final int getRawCrossStatus()
     public static int getRawEndHandleOffset()
     public static int getRawPreviousHandleOffset()
     public static int getRawStartHandleOffset()
@@ -50088,15 +50007,13 @@ androidx.compose.foundation.text.selection.SelectableInfo:
     public static int getSlot()
     public static androidx.compose.ui.text.style.ResolvedTextDirection getStartRunDirection()
     public static androidx.compose.ui.text.TextLayoutResult getTextLayoutResult()
-    public final int getTextLength()
-    public final androidx.compose.foundation.text.selection.Selection makeSingleLayoutSelection(int,int)
-    public final boolean shouldRecomputeSelection(androidx.compose.foundation.text.selection.SelectableInfo)
+    public static int getTextLength()
+    public static boolean shouldRecomputeSelection()
 androidx.compose.foundation.text.selection.Selection$$InternalSyntheticBackport$3$89e717acd8eaba431195ae9c138cb183bb65ba325ded3ac541ecc4f26cc8622d$0
 androidx.compose.foundation.text.selection.Selection$AnchorInfo$$InternalSyntheticBackport$3$569034539553c37eae7aefdf4894c05807199f338c591881e4d9dc4a07546de1$0
 androidx.compose.foundation.text.selection.Selection$AnchorInfo:
     static void <clinit>()
     public static androidx.compose.foundation.text.selection.Selection$AnchorInfo copy()
-    public static androidx.compose.ui.text.style.ResolvedTextDirection getDirection()
     public static int getOffset()
     public static long getSelectableId()
 androidx.compose.foundation.text.selection.Selection:
@@ -50105,7 +50022,6 @@ androidx.compose.foundation.text.selection.Selection:
     public static androidx.compose.foundation.text.selection.Selection$AnchorInfo getEnd()
     public static boolean getHandlesCrossed()
     public static androidx.compose.foundation.text.selection.Selection$AnchorInfo getStart()
-    public static androidx.compose.foundation.text.selection.Selection merge()
 androidx.compose.foundation.text.selection.SelectionAdjustment$Companion$$InternalSyntheticLambda$2$7d811ce66c4b34a034eff770e95afb84bda3c000fbf2484ccdefdfd7f2a7758f$1
 androidx.compose.foundation.text.selection.SelectionAdjustment$Companion:
     public static final synthetic androidx.compose.foundation.text.selection.SelectionAdjustment$Companion $$INSTANCE
@@ -50121,30 +50037,6 @@ androidx.compose.foundation.text.selection.SelectionAdjustmentKt$updateSelection
     public static androidx.compose.foundation.text.selection.Selection$AnchorInfo invoke()
 androidx.compose.foundation.text.selection.SelectionAdjustmentKt$updateSelectionBoundary$currentRawLine$2:
     public static java.lang.Integer invoke$5()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$1$1:
-    public final void invoke$36()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$2:
-    public final synthetic int $$default
-    public final void invoke$2()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1$1$1$1$1$1:
-    public final java.lang.Object invoke$7()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1$1$1$1$positionProvider$1$1:
-    public final long invoke-F1C5BW0()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1$1$1$1$positionProvider$1$2:
-    public final long invoke-F1C5BW0()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1$1:
-    public final void invoke$2()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3$1:
-    public final void invoke$2()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$3:
-    public final void invoke$2()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$4$1:
-    public final androidx.compose.runtime.DisposableEffectResult invoke()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$5:
-    public final synthetic int $$default
-    public final void invoke$2()
-androidx.compose.foundation.text.selection.SelectionContainerKt$SelectionContainer$registrarImpl$1:
-    public static androidx.compose.foundation.text.selection.SelectionRegistrarImpl invoke()
 androidx.compose.foundation.text.selection.SelectionGesturesKt$mouseSelection$shouldConsumeUp$1
 androidx.compose.foundation.text.selection.SelectionGesturesKt$mouseSelection$shouldConsumeUp$2:
     public final void invoke$15()
@@ -50160,8 +50052,6 @@ androidx.compose.foundation.text.selection.SelectionGesturesKt$updateSelectionTo
     public final java.lang.Object invoke$7()
 androidx.compose.foundation.text.selection.SelectionGesturesKt:
     public static final boolean distanceIsTolerable(androidx.compose.ui.platform.ViewConfiguration,androidx.compose.ui.input.pointer.PointerInputChange,androidx.compose.ui.input.pointer.PointerInputChange)
-    public static final androidx.compose.ui.Modifier selectionGestureInput(androidx.compose.ui.Modifier,androidx.compose.foundation.text.selection.MouseSelectionObserver,androidx.compose.foundation.text.TextDragObserver)
-    public static final androidx.compose.ui.Modifier updateSelectionTouchMode(androidx.compose.ui.Modifier,kotlin.jvm.functions.Function1)
 androidx.compose.foundation.text.selection.SelectionHandleAnchor$EnumUnboxingLocalUtility:
     static void <clinit>()
     public static int _valueOf(java.lang.String)
@@ -50173,25 +50063,13 @@ androidx.compose.foundation.text.selection.SelectionHandleInfo$$InternalSyntheti
 androidx.compose.foundation.text.selection.SelectionHandleInfo:
     static void <clinit>()
 androidx.compose.foundation.text.selection.SelectionHandlesKt:
+    public static final long getAdjustedCoordinates-k-4lQ0M(long)
     public static final float getHandleHeight()
     public static final float getHandleWidth()
     public static final androidx.compose.ui.semantics.SemanticsPropertyKey getSelectionHandleInfoKey()
     public static final boolean isHandleLtrDirection(androidx.compose.ui.text.style.ResolvedTextDirection,boolean)
-androidx.compose.foundation.text.selection.SelectionLayoutBuilder$WhenMappings
-androidx.compose.foundation.text.selection.SelectionLayoutBuilder:
-    public static final int $stable
-    static void <clinit>()
-    public static androidx.compose.foundation.text.selection.SelectableInfo appendInfo()
-    public static androidx.compose.foundation.text.selection.SelectionLayout build()
-    public static androidx.compose.ui.layout.LayoutCoordinates getContainerCoordinates()
-    public static long getCurrentPosition-F1C5BW0()
-    public static long getPreviousHandlePosition-F1C5BW0()
-    public static androidx.compose.foundation.text.selection.Selection getPreviousSelection()
-    public static java.util.Comparator getSelectableIdOrderingComparator()
-    public static boolean isStartHandle()
-androidx.compose.foundation.text.selection.SelectionLayoutKt$WhenMappings
-androidx.compose.foundation.text.selection.SelectionLayoutKt$isCollapsed$1:
-    public final void invoke$35()
+androidx.compose.foundation.text.selection.SelectionLayout
+androidx.compose.foundation.text.selection.SelectionLayoutKt$isCollapsed$1
 androidx.compose.foundation.text.selection.SelectionMagnifierKt$UnspecifiedSafeOffsetVectorConverter$1:
     public final androidx.compose.animation.core.AnimationVector2D invoke-k-4lQ0M()
 androidx.compose.foundation.text.selection.SelectionMagnifierKt$UnspecifiedSafeOffsetVectorConverter$2:
@@ -50210,149 +50088,13 @@ androidx.compose.foundation.text.selection.SelectionMagnifierKt$rememberAnimated
     public final java.lang.Object invoke$4()
 androidx.compose.foundation.text.selection.SelectionMagnifierKt:
     public static final synthetic androidx.compose.animation.core.AnimationVector2D access$getUnspecifiedAnimationVector2D$p()
-    public static final androidx.compose.ui.Modifier animatedSelectionMagnifier(androidx.compose.ui.Modifier,kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1)
     public static final long rememberAnimatedMagnifierPosition$lambda$1(androidx.compose.runtime.State)
-androidx.compose.foundation.text.selection.SelectionManager$1:
-    public final void invoke$6()
-androidx.compose.foundation.text.selection.SelectionManager$2:
-    public static void invoke-Rg1IO4c()
-androidx.compose.foundation.text.selection.SelectionManager$3
-androidx.compose.foundation.text.selection.SelectionManager$4:
-    public final java.lang.Object invoke(java.lang.Boolean,androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset,androidx.compose.ui.geometry.Offset,java.lang.Object,java.lang.Object)
-    public static java.lang.Boolean invoke-pGV3PM0()
-androidx.compose.foundation.text.selection.SelectionManager$5:
-    public final void invoke()
-androidx.compose.foundation.text.selection.SelectionManager$6:
-    public final void invoke$6()
-androidx.compose.foundation.text.selection.SelectionManager$7:
-    public final void invoke$6()
-androidx.compose.foundation.text.selection.SelectionManager$detectNonConsumingTap$2:
-    public final java.lang.Object invoke$8()
-androidx.compose.foundation.text.selection.SelectionManager$handleDragObserver$1:
-    public final void done()
-androidx.compose.foundation.text.selection.SelectionManager$modifier$1:
-    public final void invoke()
-androidx.compose.foundation.text.selection.SelectionManager$modifier$2:
-    public final void invoke$18()
-androidx.compose.foundation.text.selection.SelectionManager$modifier$3:
-    public final void invoke$28()
-androidx.compose.foundation.text.selection.SelectionManager$modifier$4:
-    public final void invoke$29()
-androidx.compose.foundation.text.selection.SelectionManager$modifier$5:
-    public final java.lang.Boolean invoke-ZmokQxo()
-androidx.compose.foundation.text.selection.SelectionManager$onClearSelectionRequested$1$1:
-    public final void invoke-k-4lQ0M()
-androidx.compose.foundation.text.selection.SelectionManager$onClearSelectionRequested$1:
-    public final java.lang.Object invoke$7()
-androidx.compose.foundation.text.selection.SelectionManager$onSelectionChange$1:
-    public final void invoke$36()
-androidx.compose.foundation.text.selection.SelectionManager$onSelectionChange$2:
-    public final void invoke$36()
-androidx.compose.foundation.text.selection.SelectionManager$updateSelectionToolbar$1:
-    public final void invoke()
-androidx.compose.foundation.text.selection.SelectionManager$updateSelectionToolbar$2:
-    public final void invoke()
-androidx.compose.foundation.text.selection.SelectionManager:
-    public static final int $stable
-    static void <clinit>()
-    public static final void access$setDragBeginPosition-k-4lQ0M(androidx.compose.foundation.text.selection.SelectionManager,long)
-    public static final void access$setDragTotalDistance-k-4lQ0M(androidx.compose.foundation.text.selection.SelectionManager,long)
-    public static long convertToContainerCoordinates-R5De75A()
-    public static java.lang.Object detectNonConsumingTap()
-    public final androidx.compose.foundation.text.selection.Selectable getAnchorSelectable$foundation_release(androidx.compose.foundation.text.selection.Selection$AnchorInfo)
-    public static androidx.compose.ui.layout.LayoutCoordinates getContainerLayoutCoordinates()
-    public static androidx.compose.ui.geometry.Rect getContentRect()
-    public static androidx.compose.ui.geometry.Offset getCurrentDragPosition-_m7T9-E()
-    public final long getDragBeginPosition-F1C5BW0$foundation_release()
-    public final long getDragTotalDistance-F1C5BW0$foundation_release()
-    public final androidx.compose.ui.geometry.Offset getEndHandlePosition-_m7T9-E()
-    public static androidx.compose.ui.focus.FocusRequester getFocusRequester()
-    public static androidx.compose.ui.Modifier getModifier()
-    public static kotlin.jvm.functions.Function1 getOnSelectionChange()
-    public static androidx.compose.ui.text.AnnotatedString getSelectedText$foundation_release()
-    public static androidx.compose.foundation.text.selection.SelectionLayout getSelectionLayout-Wko1d7g()
-    public static boolean getShouldShowMagnifier()
-    public final androidx.compose.ui.geometry.Offset getStartHandlePosition-_m7T9-E()
-    public static androidx.compose.foundation.text.TextDragObserver handleDragObserver()
-    public final boolean isTriviallyCollapsedSelection$foundation_release()
-    public static androidx.compose.ui.Modifier onClearSelectionRequested()
-    public static kotlin.Pair selectAllInSelectable$foundation_release()
-    public static void selectionChanged()
-    public static void setClipboardManager()
-    public static void setContainerLayoutCoordinates()
-    public final void setCurrentDragPosition-_kEHs6E(androidx.compose.ui.geometry.Offset)
-    public static void setDragBeginPosition-k-4lQ0M()
-    public static void setDragTotalDistance-k-4lQ0M()
-    public final void setDraggingHandle(androidx.compose.foundation.text.Handle)
-    public final void setEndHandlePosition-_kEHs6E(androidx.compose.ui.geometry.Offset)
-    public static void setHapticFeedBack()
-    public final void setHasFocus(boolean)
-    public static void setOnSelectionChange()
-    public final void setShowToolbar$foundation_release(boolean)
-    public final void setStartHandlePosition-_kEHs6E(androidx.compose.ui.geometry.Offset)
-    public static void setTextToolbar()
-    public static boolean shouldPerformHaptics$foundation_release()
-    public static void startSelection-9KIMszo()
-    public static void toolbarCopy()
-    public static boolean updateSelection-qNKwrvQ$foundation_release()
 androidx.compose.foundation.text.selection.SelectionManagerKt:
-    public static final synthetic androidx.compose.ui.geometry.Rect access$getInvertedInfiniteRect$p()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt$contextMenuBuilder$1$invoke$$inlined$TextItem$1:
-    public final void invoke()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt$contextMenuBuilder$1$invoke$$inlined$TextItem$2:
-    public final void invoke()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt$contextMenuBuilder$1:
-    public final void invoke$38()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1$1$1:
-    public final long invoke-F1C5BW0()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1$2$1$1:
-    public final long invoke-tuRUvjQ$1()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1$2$1$2:
-    public final void invoke-EaSLcWc()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1$2$1:
-    public final androidx.compose.ui.Modifier invoke$1()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt$selectionMagnifier$1:
-    public final androidx.compose.ui.Modifier invoke()
-androidx.compose.foundation.text.selection.SelectionManager_androidKt
-androidx.compose.foundation.text.selection.SelectionRegistrar:
-    public abstract androidx.collection.MutableLongObjectMap getSubselections()
-    public abstract long nextSelectableId()
-    public abstract void notifyPositionChange()
-    public abstract void notifySelectableChange()
-    public abstract boolean notifySelectionUpdate-njBpvok(androidx.compose.ui.layout.LayoutCoordinates,long,long,androidx.compose.foundation.text.selection.SelectionAdjustment,boolean)
-    public abstract void notifySelectionUpdateEnd()
-    public abstract void notifySelectionUpdateStart-ubNVwUQ(androidx.compose.ui.layout.LayoutCoordinates,long,androidx.compose.foundation.text.selection.SelectionAdjustment,boolean)
-    public abstract androidx.compose.foundation.text.selection.Selectable subscribe()
-    public abstract void unsubscribe(androidx.compose.foundation.text.selection.MultiWidgetSelectionDelegate)
-androidx.compose.foundation.text.selection.SelectionRegistrarImpl$Companion$Saver$1:
-    public static java.lang.Long invoke$3()
-androidx.compose.foundation.text.selection.SelectionRegistrarImpl$Companion$Saver$2:
-    public static androidx.compose.foundation.text.selection.SelectionRegistrarImpl invoke$1()
-androidx.compose.foundation.text.selection.SelectionRegistrarImpl$Companion
-androidx.compose.foundation.text.selection.SelectionRegistrarImpl$sort$1:
-    public static java.lang.Integer invoke$6()
-androidx.compose.foundation.text.selection.SelectionRegistrarImpl:
-    public static final int $stable
-    public static final androidx.compose.foundation.text.selection.SelectionRegistrarImpl$Companion Companion
-    public kotlin.jvm.functions.Function2 onSelectionUpdateSelectAll
-    public static androidx.collection.MutableLongObjectMap getSelectableMap$foundation_release()
-    public static java.util.List getSelectables$foundation_release()
-    public final long nextSelectableId()
-    public final void notifyPositionChange()
-    public final void notifySelectableChange()
-    public final void notifySelectionUpdateEnd()
-    public final void notifySelectionUpdateStart-ubNVwUQ(androidx.compose.ui.layout.LayoutCoordinates,long,androidx.compose.foundation.text.selection.SelectionAdjustment,boolean)
-    public static void setAfterSelectableUnsubscribe$foundation_release()
-    public static void setOnPositionChangeCallback$foundation_release()
-    public static void setOnSelectableChangeCallback$foundation_release()
-    public static void setOnSelectionUpdateCallback$foundation_release()
-    public static void setOnSelectionUpdateEndCallback$foundation_release()
-    public static void setOnSelectionUpdateSelectAll$foundation_release()
-    public static void setOnSelectionUpdateStartCallback$foundation_release()
-    public final void setSubselections(androidx.collection.MutableLongObjectMap)
-    public final androidx.compose.foundation.text.selection.Selectable subscribe()
+    public static final androidx.compose.ui.geometry.Rect invertedInfiniteRect
+    static void <clinit>()
+androidx.compose.foundation.text.selection.SelectionRegistrar
 androidx.compose.foundation.text.selection.SelectionRegistrarKt$LocalSelectionRegistrar$1:
-    public static androidx.compose.foundation.text.selection.SelectionRegistrar invoke()
+    public static void invoke$36()
 androidx.compose.foundation.text.selection.SimpleLayoutKt$SimpleLayout$1$1:
     public final void invoke$3()
 androidx.compose.foundation.text.selection.SimpleLayoutKt$SimpleLayout$2:
@@ -50361,7 +50103,20 @@ androidx.compose.foundation.text.selection.SimpleLayoutKt$SimpleLayout$2:
 androidx.compose.foundation.text.selection.SingleSelectionLayout$Companion
 androidx.compose.foundation.text.selection.SingleSelectionLayout:
     public static final androidx.compose.foundation.text.selection.SingleSelectionLayout$Companion Companion
+    public final int endSlot
+    public final int startSlot
     static void <clinit>()
+    public final void forEachMiddleInfo()
+    public final androidx.compose.foundation.text.selection.SelectableInfo getCurrentInfo()
+    public final androidx.compose.foundation.text.selection.SelectableInfo getEndInfo()
+    public final int getEndSlot()
+    public final androidx.compose.foundation.text.selection.SelectableInfo getFirstInfo()
+    public final androidx.compose.foundation.text.selection.Selection getPreviousSelection()
+    public final int getSize()
+    public final androidx.compose.foundation.text.selection.SelectableInfo getStartInfo()
+    public final int getStartSlot()
+    public final boolean isStartHandle()
+    public final boolean shouldRecomputeSelection()
 androidx.compose.foundation.text.selection.TextFieldPreparedSelection:
     public static final int $stable
     static void <clinit>()
@@ -50436,15 +50191,15 @@ androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt$c
 androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt$contextMenuBuilder$1$invoke$$inlined$TextItem$4:
     public final void invoke()
 androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt$contextMenuBuilder$1:
-    public final void invoke$38()
+    public static void invoke$37()
 androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt$textFieldMagnifier$1$1$1:
     public final long invoke-F1C5BW0()
 androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt$textFieldMagnifier$1$2$1$1:
-    public final long invoke-tuRUvjQ$1()
+    public static long invoke-tuRUvjQ$1()
 androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt$textFieldMagnifier$1$2$1$2:
-    public final void invoke-EaSLcWc()
+    public static void invoke-EaSLcWc()
 androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt$textFieldMagnifier$1$2$1:
-    public final androidx.compose.ui.Modifier invoke$1()
+    public static androidx.compose.ui.Modifier invoke$1()
 androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt$textFieldMagnifier$1:
     public final androidx.compose.ui.Modifier invoke()
 androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt
@@ -50462,6 +50217,7 @@ androidx.compose.foundation.text.selection.TextSelectionColorsKt$LocalTextSelect
     public final androidx.compose.foundation.text.selection.TextSelectionColors invoke()
 androidx.compose.foundation.text.selection.TextSelectionColorsKt:
     public static final long DefaultSelectionColor
+androidx.compose.foundation.text.selection.TextSelectionDelegateKt
 androidx.compose.material.icons.Icons$AutoMirrored$Rounded
 androidx.compose.material.icons.Icons$Filled
 androidx.compose.material.icons.Icons$Rounded
@@ -50834,7 +50590,7 @@ androidx.compose.material3.ComposableSingletons$ScaffoldKt:
     public static kotlin.jvm.functions.Function2 getLambda-3$material3_release()
     public static kotlin.jvm.functions.Function2 getLambda-4$material3_release()
 androidx.compose.material3.ComposableSingletons$SnackbarHostKt$lambda-1$1:
-    public static void invoke$39()
+    public static void invoke$38()
 androidx.compose.material3.ComposableSingletons$SnackbarHostKt:
     public static final androidx.compose.material3.ComposableSingletons$SnackbarHostKt INSTANCE
     public static kotlin.jvm.functions.Function3 getLambda-1$material3_release()
@@ -50933,15 +50689,15 @@ androidx.compose.material3.OutlinedTextFieldKt:
     public static final synthetic float access$getOutlinedTextFieldInnerPadding$p()
     public static final int access$substractConstraintSafely(int,int)
 androidx.compose.material3.OutlinedTextFieldMeasurePolicy$maxIntrinsicHeight$1:
-    public final java.lang.Integer invoke$7()
+    public final java.lang.Integer invoke$6()
 androidx.compose.material3.OutlinedTextFieldMeasurePolicy$maxIntrinsicWidth$1:
-    public final java.lang.Integer invoke$7()
+    public final java.lang.Integer invoke$6()
 androidx.compose.material3.OutlinedTextFieldMeasurePolicy$measure$1:
     public final void invoke$3()
 androidx.compose.material3.OutlinedTextFieldMeasurePolicy$minIntrinsicHeight$1:
-    public final java.lang.Integer invoke$7()
+    public final java.lang.Integer invoke$6()
 androidx.compose.material3.OutlinedTextFieldMeasurePolicy$minIntrinsicWidth$1:
-    public final java.lang.Integer invoke$7()
+    public final java.lang.Integer invoke$6()
 androidx.compose.material3.ProgressIndicatorDefaults:
     public static final int CircularDeterminateStrokeCap
     public static final float CircularIndicatorTrackGapSize
@@ -51003,7 +50759,7 @@ androidx.compose.material3.RippleNodeFactory:
     public final androidx.compose.ui.graphics.ColorProducer colorProducer
 androidx.compose.material3.ScaffoldDefaults
 androidx.compose.material3.ScaffoldKt$Scaffold$1$1:
-    public static void invoke$40()
+    public static void invoke$39()
 androidx.compose.material3.ScaffoldKt$Scaffold$2:
     public final void invoke$2()
 androidx.compose.material3.ScaffoldKt$Scaffold$3:
@@ -51072,9 +50828,9 @@ androidx.compose.material3.SliderKt$Slider$13:
     public final synthetic int $$default
     public final void invoke$2()
 androidx.compose.material3.SliderKt$Slider$2:
-    public final void invoke$41()
+    public final void invoke$40()
 androidx.compose.material3.SliderKt$Slider$3:
-    public final void invoke$41()
+    public final void invoke$40()
 androidx.compose.material3.SliderKt$Slider$4:
     public final synthetic int $$default
     public final void invoke$2()
@@ -51219,7 +50975,7 @@ androidx.compose.material3.SnackbarKt$Snackbar$4:
 androidx.compose.material3.SnackbarKt$Snackbar$actionComposable$1$1$1:
     public final void invoke()
 androidx.compose.material3.SnackbarKt$Snackbar$actionComposable$1$2:
-    public final void invoke$42()
+    public final void invoke$41()
 androidx.compose.material3.SnackbarKt$Snackbar$actionComposable$1:
     public final void invoke$2()
 androidx.compose.material3.SnackbarKt$Snackbar$dismissActionComposable$1$1$1:
@@ -51313,15 +51069,15 @@ androidx.compose.material3.TextFieldKt:
     public static final int access$substractConstraintSafely(int,int)
     public static final float getTextFieldWithLabelVerticalPadding()
 androidx.compose.material3.TextFieldMeasurePolicy$maxIntrinsicHeight$1:
-    public final java.lang.Integer invoke$7()
+    public final java.lang.Integer invoke$6()
 androidx.compose.material3.TextFieldMeasurePolicy$maxIntrinsicWidth$1:
-    public final java.lang.Integer invoke$7()
+    public final java.lang.Integer invoke$6()
 androidx.compose.material3.TextFieldMeasurePolicy$measure$1:
     public final void invoke$3()
 androidx.compose.material3.TextFieldMeasurePolicy$minIntrinsicHeight$1:
-    public final java.lang.Integer invoke$7()
+    public final java.lang.Integer invoke$6()
 androidx.compose.material3.TextFieldMeasurePolicy$minIntrinsicWidth$1:
-    public final java.lang.Integer invoke$7()
+    public final java.lang.Integer invoke$6()
 androidx.compose.material3.TextKt$LocalTextStyle$1:
     public static androidx.compose.ui.text.TextStyle invoke()
 androidx.compose.material3.TextKt$Text$1:
@@ -51401,7 +51157,7 @@ androidx.compose.material3.internal.TextFieldImplKt$CommonDecorationBox$3$decora
 androidx.compose.material3.internal.TextFieldImplKt$CommonDecorationBox$3$decoratedPlaceholder$1$1$1:
     public final void invoke$4()
 androidx.compose.material3.internal.TextFieldImplKt$CommonDecorationBox$3$decoratedPlaceholder$1:
-    public static void invoke$43()
+    public static void invoke$42()
 androidx.compose.material3.internal.TextFieldImplKt$CommonDecorationBox$3$decoratedPrefix$1$1$1:
     public final void invoke$4()
 androidx.compose.material3.internal.TextFieldImplKt$CommonDecorationBox$3$decoratedPrefix$1:
@@ -52174,8 +51930,7 @@ androidx.compose.runtime.ComposerImpl:
     public final void recordSideEffect()
     public final void recordUsed(androidx.compose.runtime.RecomposeScopeImpl)
     public static androidx.compose.runtime.Anchor rememberObserverAnchor()
-    public final void reportAllMovableContent()
-    public final void reportFreeMovableContent(int)
+    public static void reportAllMovableContent()
     public static void setReader$runtime_release()
     public final void skipGroup()
     public final void sourceInformation()
@@ -52327,7 +52082,7 @@ androidx.compose.runtime.DerivedSnapshotState$ResultRecord:
     public static void setValidSnapshotId()
     public static void setValidSnapshotWriteCount()
 androidx.compose.runtime.DerivedSnapshotState$currentRecord$result$1$1$result$1:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.runtime.DerivedSnapshotState:
     public static androidx.compose.runtime.snapshots.StateRecord current()
     public static java.lang.String displayValue()
@@ -52567,7 +52322,7 @@ androidx.compose.runtime.RecomposeScope:
     public abstract void invalidate()
 androidx.compose.runtime.RecomposeScopeImpl$Companion
 androidx.compose.runtime.RecomposeScopeImpl$end$1$2:
-    public static void invoke$45()
+    public static void invoke$44()
 androidx.compose.runtime.RecomposeScopeImpl:
     public static final int $stable
     public static final androidx.compose.runtime.RecomposeScopeImpl$Companion Companion
@@ -52623,11 +52378,11 @@ androidx.compose.runtime.Recomposer$join$2:
 androidx.compose.runtime.Recomposer$performRecompose$1$1:
     public final void invoke()
 androidx.compose.runtime.Recomposer$readObserverOf$1:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.runtime.Recomposer$recompositionRunner$2$3:
     public final java.lang.Object invoke$4()
 androidx.compose.runtime.Recomposer$recompositionRunner$2$unregisterApplyObserver$1:
-    public final void invoke$46()
+    public final void invoke$45()
 androidx.compose.runtime.Recomposer$recompositionRunner$2:
     public final java.lang.Object invoke$4()
 androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1:
@@ -52635,7 +52390,7 @@ androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2$1:
 androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2:
     public static java.lang.Object invoke$17()
 androidx.compose.runtime.Recomposer$writeObserverOf$1:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.runtime.Recomposer:
     public static final int $stable
     public static final androidx.compose.runtime.Recomposer$Companion Companion
@@ -52868,9 +52623,9 @@ androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$collectAsState$1$1$2:
 androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$collectAsState$1$1:
     public final java.lang.Object invoke$2()
 androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$snapshotFlow$1$readObserver$1:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$snapshotFlow$1$unregisterApplyObserver$1:
-    public final void invoke$46()
+    public final void invoke$45()
 androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$snapshotFlow$1:
     public int I$0
     public final java.lang.Object invoke$18()
@@ -53347,11 +53102,8 @@ androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$1:
     public final void invoke$2()
 androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$2:
     public final void invoke$2()
-androidx.compose.runtime.internal.ComposableLambdaImpl$invoke$4
 androidx.compose.runtime.internal.ComposableLambdaImpl:
     static void <clinit>()
-    public final java.lang.Object invoke(java.lang.Boolean,androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset,androidx.compose.ui.geometry.Offset,androidx.compose.runtime.Composer,int)
-    public final synthetic bridge java.lang.Object invoke(java.lang.Boolean,androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset,androidx.compose.ui.geometry.Offset,java.lang.Object,java.lang.Object)
     public static java.lang.Object invoke$19()
     public static void trackWrite()
     public static void update$7()
@@ -53448,7 +53200,7 @@ androidx.compose.runtime.saveable.SaverKt:
     public static final androidx.compose.runtime.saveable.Saver autoSaver()
 androidx.compose.runtime.saveable.SaverScope
 androidx.compose.runtime.snapshots.GlobalSnapshot$1$1$1:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.runtime.snapshots.GlobalSnapshot$takeNestedMutableSnapshot$1:
     public static androidx.compose.runtime.snapshots.MutableSnapshot invoke()
 androidx.compose.runtime.snapshots.GlobalSnapshot$takeNestedSnapshot$1:
@@ -53531,13 +53283,13 @@ androidx.compose.runtime.snapshots.SnapshotIdSet:
     public static final synthetic androidx.compose.runtime.snapshots.SnapshotIdSet access$getEMPTY$cp()
     public static int lowest()
 androidx.compose.runtime.snapshots.SnapshotKt$advanceGlobalSnapshot$3:
-    public final void invoke$47()
+    public final void invoke$46()
 androidx.compose.runtime.snapshots.SnapshotKt$emptyLambda$1:
-    public final void invoke$47()
+    public final void invoke$46()
 androidx.compose.runtime.snapshots.SnapshotKt$mergedReadObserver$1:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.runtime.snapshots.SnapshotKt$mergedWriteObserver$1:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.runtime.snapshots.SnapshotKt$takeNewSnapshot$1:
     public static androidx.compose.runtime.snapshots.Snapshot invoke()
 androidx.compose.runtime.snapshots.SnapshotKt:
@@ -53585,9 +53337,9 @@ androidx.compose.runtime.snapshots.SnapshotStateObserver$ObservedScopeMap:
     public static void recordRead()
     public static void rereadDerivedState()
 androidx.compose.runtime.snapshots.SnapshotStateObserver$applyObserver$1:
-    public final void invoke$46()
+    public final void invoke$45()
 androidx.compose.runtime.snapshots.SnapshotStateObserver$readObserver$1:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.runtime.snapshots.SnapshotStateObserver$sendNotifications$1:
     public final void invoke()
 androidx.compose.runtime.snapshots.SnapshotStateObserver:
@@ -54022,7 +53774,7 @@ androidx.compose.ui.focus.FocusOwnerImpl$focusInvalidationManager$1:
 androidx.compose.ui.focus.FocusOwnerImpl$focusSearch$1:
     public final java.lang.Boolean invoke$15()
 androidx.compose.ui.focus.FocusOwnerImpl$modifier$1:
-    public static void invoke$48()
+    public static void invoke$47()
 androidx.compose.ui.focus.FocusOwnerImpl$modifier$2:
     public final androidx.compose.ui.focus.FocusTargetNode create()
     public final void update$44()
@@ -54196,10 +53948,6 @@ androidx.compose.ui.geometry.Rect$Companion
 androidx.compose.ui.geometry.Rect:
     public static final androidx.compose.ui.geometry.Rect$Companion Companion
     public static final synthetic androidx.compose.ui.geometry.Rect access$getZero$cp()
-    public static float component1()
-    public static float component2()
-    public static float component3()
-    public static float component4()
     public static androidx.compose.ui.geometry.Rect copy()
     public static float getBottom()
     public static long getBottomRight-F1C5BW0()
@@ -54404,6 +54152,7 @@ androidx.compose.ui.graphics.ClipOp
 androidx.compose.ui.graphics.Color$Companion:
     public static long getBlue-0d7_KjU()
     public static long getRed-0d7_KjU()
+    public static long getTransparent-0d7_KjU()
     public static long getUnspecified-0d7_KjU()
 androidx.compose.ui.graphics.Color:
     public static final androidx.compose.ui.graphics.Color$Companion Companion
@@ -55082,7 +54831,7 @@ androidx.compose.ui.graphics.vector.FastFloatParserKt$$InternalSyntheticBackport
 androidx.compose.ui.graphics.vector.FastFloatParserKt$$InternalSyntheticBackport$3$a16d99bb3219b15094ca0dc44583ef32a5d215137723b78e33e6d7ad2a9ba35e$2
 androidx.compose.ui.graphics.vector.FastFloatParserKt$$InternalSyntheticBackport$3$a16d99bb3219b15094ca0dc44583ef32a5d215137723b78e33e6d7ad2a9ba35e$3
 androidx.compose.ui.graphics.vector.GroupComponent$wrappedListener$1:
-    public final void invoke$49()
+    public final void invoke$48()
 androidx.compose.ui.graphics.vector.GroupComponent:
     public static final int $stable
     static void <clinit>()
@@ -55259,7 +55008,7 @@ androidx.compose.ui.graphics.vector.VNode:
     public static final int $stable
     static void <clinit>()
 androidx.compose.ui.graphics.vector.VectorComponent$1:
-    public final void invoke$49()
+    public final void invoke$48()
 androidx.compose.ui.graphics.vector.VectorComponent$drawVectorBlock$1:
     public final void invoke$27()
 androidx.compose.ui.graphics.vector.VectorComponent$invalidateCallback$1:
@@ -56041,6 +55790,7 @@ androidx.compose.ui.input.pointer.SuspendPointerInputElement:
 androidx.compose.ui.input.pointer.SuspendingPointerInputFilterKt:
     public static final androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl SuspendingPointerInputModifierNode(kotlin.jvm.functions.Function2)
     public static final androidx.compose.ui.Modifier pointerInput(androidx.compose.ui.Modifier,java.lang.Object,java.lang.Object,kotlin.jvm.functions.Function2)
+    public static final androidx.compose.ui.Modifier pointerInput(androidx.compose.ui.Modifier,java.lang.Object,kotlin.jvm.functions.Function2)
 androidx.compose.ui.input.pointer.SuspendingPointerInputFilter_jvmKt:
     public static final synthetic java.lang.StackTraceElement[] access$getEmptyStackTraceElements$p()
 androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNode:
@@ -56142,9 +55892,9 @@ androidx.compose.ui.layout.AlignmentLine:
     static void <clinit>()
     public abstract kotlin.jvm.functions.Function2 getMerger$ui_release()
 androidx.compose.ui.layout.AlignmentLineKt$FirstBaseline$1:
-    public final java.lang.Integer invoke$8()
+    public final java.lang.Integer invoke$7()
 androidx.compose.ui.layout.AlignmentLineKt$LastBaseline$1:
-    public final java.lang.Integer invoke$8()
+    public final java.lang.Integer invoke$7()
 androidx.compose.ui.layout.ApproachIntrinsicMeasureScope
 androidx.compose.ui.layout.ApproachLayoutModifierNode
 androidx.compose.ui.layout.ApproachMeasureScope
@@ -56364,11 +56114,11 @@ androidx.compose.ui.layout.SubcomposeLayoutKt:
     public static final synthetic androidx.compose.ui.layout.SubcomposeLayoutKt$ReusedSlotId$1 access$getReusedSlotId$p()
 androidx.compose.ui.layout.SubcomposeLayoutState$PrecomposedSlotHandle$-CC
 androidx.compose.ui.layout.SubcomposeLayoutState$setCompositionContext$1:
-    public static void invoke$51()
+    public static void invoke$50()
 androidx.compose.ui.layout.SubcomposeLayoutState$setMeasurePolicy$1:
-    public static void invoke$52()
+    public static void invoke$51()
 androidx.compose.ui.layout.SubcomposeLayoutState$setRoot$1:
-    public static void invoke$53()
+    public static void invoke$52()
 androidx.compose.ui.layout.SubcomposeLayoutState:
     public static final int $stable
     static void <clinit>()
@@ -56409,7 +56159,7 @@ androidx.compose.ui.modifier.ModifierLocalModifierNodeKt
 androidx.compose.ui.modifier.ProvidableModifierLocal:
     static void <clinit>()
 androidx.compose.ui.node.AlignmentLines$recalculate$1:
-    public final void invoke$54()
+    public final void invoke$53()
 androidx.compose.ui.node.AlignmentLines:
     public static final int $stable
     static void <clinit>()
@@ -56453,7 +56203,7 @@ androidx.compose.ui.node.BackwardsCompatNode:
     public static void updateModifierLocalProvider()
 androidx.compose.ui.node.BackwardsCompatNodeKt$onDrawCacheReadsChanged$1
 androidx.compose.ui.node.BackwardsCompatNodeKt$updateModifierLocalConsumer$1:
-    public final void invoke$55()
+    public final void invoke$54()
 androidx.compose.ui.node.BackwardsCompatNodeKt:
     public static final androidx.compose.ui.node.BackwardsCompatNodeKt$onDrawCacheReadsChanged$1 onDrawCacheReadsChanged
     public static final androidx.compose.ui.node.BackwardsCompatNodeKt$updateModifierLocalConsumer$1 updateModifierLocalConsumer
@@ -56475,15 +56225,15 @@ androidx.compose.ui.node.CanFocusChecker:
     public static void reset()
 androidx.compose.ui.node.CenteredArray
 androidx.compose.ui.node.ComposeUiNode$Companion$SetCompositeKeyHash$1:
-    public static void invoke$56()
+    public static void invoke$55()
 androidx.compose.ui.node.ComposeUiNode$Companion$SetDensity$1
 androidx.compose.ui.node.ComposeUiNode$Companion$SetLayoutDirection$1
 androidx.compose.ui.node.ComposeUiNode$Companion$SetMeasurePolicy$1:
-    public static void invoke$59()
+    public static void invoke$58()
 androidx.compose.ui.node.ComposeUiNode$Companion$SetModifier$1:
-    public static void invoke$60()
+    public static void invoke$59()
 androidx.compose.ui.node.ComposeUiNode$Companion$SetResolvedCompositionLocals$1:
-    public static void invoke$61()
+    public static void invoke$60()
 androidx.compose.ui.node.ComposeUiNode$Companion$SetViewConfiguration$1
 androidx.compose.ui.node.ComposeUiNode$Companion$VirtualConstructor$1
 androidx.compose.ui.node.ComposeUiNode$Companion:
@@ -56846,7 +56596,7 @@ androidx.compose.ui.node.LookaheadAlignmentLines:
 androidx.compose.ui.node.LookaheadCapablePlaceable$$InternalSyntheticThrowCCEIfNotNull$76$6a3235e19958f3c800cf563be8a94368cab35ebf77150b804cfafd341b0cc97d$0
 androidx.compose.ui.node.LookaheadCapablePlaceable$$InternalSyntheticThrowCCEIfNotNull$76$6a3235e19958f3c800cf563be8a94368cab35ebf77150b804cfafd341b0cc97d$1
 androidx.compose.ui.node.LookaheadCapablePlaceable$Companion$onCommitAffectingRuler$1:
-    public static void invoke$63()
+    public static void invoke$62()
 androidx.compose.ui.node.LookaheadCapablePlaceable$Companion
 androidx.compose.ui.node.LookaheadCapablePlaceable$captureRulers$3:
     public final void invoke()
@@ -56961,14 +56711,14 @@ androidx.compose.ui.node.NodeChainKt:
     public static final synthetic androidx.compose.ui.node.NodeChainKt$SentinelHead$1 access$getSentinelHead$p()
     public static final int actionForModifiers(androidx.compose.ui.Modifier$Element,androidx.compose.ui.Modifier$Element)
 androidx.compose.ui.node.NodeCoordinator$Companion$onCommitAffectingLayer$1:
-    public final void invoke$64()
+    public final void invoke$63()
 androidx.compose.ui.node.NodeCoordinator$Companion$onCommitAffectingLayerParams$1:
-    public final void invoke$64()
+    public final void invoke$63()
 androidx.compose.ui.node.NodeCoordinator$Companion
 androidx.compose.ui.node.NodeCoordinator$drawBlock$1$1:
     public final void invoke()
 androidx.compose.ui.node.NodeCoordinator$drawBlock$1:
-    public static void invoke$65()
+    public static void invoke$64()
 androidx.compose.ui.node.NodeCoordinator$hit$1:
     public final void invoke()
 androidx.compose.ui.node.NodeCoordinator$hitNear$1:
@@ -57031,7 +56781,7 @@ androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight
 androidx.compose.ui.node.NodeMeasuringIntrinsics$MeasureBlock
 androidx.compose.ui.node.NodeMeasuringIntrinsics
 androidx.compose.ui.node.ObserverNodeOwnerScope$Companion$OnObserveReadsChanged$1:
-    public static void invoke$66()
+    public static void invoke$65()
 androidx.compose.ui.node.ObserverNodeOwnerScope$Companion
 androidx.compose.ui.node.ObserverNodeOwnerScope:
     public static final int $stable
@@ -57107,19 +56857,19 @@ androidx.compose.ui.node.Owner:
 androidx.compose.ui.node.OwnerSnapshotObserver$clearInvalidObservations$1:
     public final java.lang.Boolean invoke$8()
 androidx.compose.ui.node.OwnerSnapshotObserver$onCommitAffectingLayout$1:
-    public final void invoke$67()
+    public final void invoke$66()
 androidx.compose.ui.node.OwnerSnapshotObserver$onCommitAffectingLayoutModifier$1:
-    public final void invoke$67()
+    public final void invoke$66()
 androidx.compose.ui.node.OwnerSnapshotObserver$onCommitAffectingLayoutModifierInLookahead$1:
-    public final void invoke$67()
+    public final void invoke$66()
 androidx.compose.ui.node.OwnerSnapshotObserver$onCommitAffectingLookahead$1:
-    public final void invoke$67()
+    public final void invoke$66()
 androidx.compose.ui.node.OwnerSnapshotObserver$onCommitAffectingLookaheadMeasure$1:
-    public final void invoke$67()
+    public final void invoke$66()
 androidx.compose.ui.node.OwnerSnapshotObserver$onCommitAffectingMeasure$1:
-    public final void invoke$67()
+    public final void invoke$66()
 androidx.compose.ui.node.OwnerSnapshotObserver$onCommitAffectingSemantics$1:
-    public final void invoke$67()
+    public final void invoke$66()
 androidx.compose.ui.node.OwnerSnapshotObserver:
     public static final int $stable
     static void <clinit>()
@@ -57221,7 +56971,7 @@ androidx.compose.ui.platform.AndroidComposeView$ViewTreeOwners:
 androidx.compose.ui.platform.AndroidComposeView$_inputModeManager$1
 androidx.compose.ui.platform.AndroidComposeView$addAndroidView$1$onInitializeAccessibilityNodeInfo$parentId$1
 androidx.compose.ui.platform.AndroidComposeView$configurationChangeObserver$1:
-    public final void invoke$68()
+    public final void invoke$67()
 androidx.compose.ui.platform.AndroidComposeView$contentCaptureManager$1:
     public static androidx.compose.ui.platform.coreshims.ContentCaptureSessionCompat invoke()
 androidx.compose.ui.platform.AndroidComposeView$dispatchKeyEvent$1:
@@ -57307,9 +57057,9 @@ androidx.compose.ui.platform.AndroidComposeView:
     public static boolean startDrag-12SF9DM()
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$$InternalSyntheticLambda$2$c2bede89dd047365e56b025d4954e8b2c5f680c5fc614d2ac7466fdcab6c6930$0:
     public final synthetic androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$sortByGeometryGroupings$2 f$0
-androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$$InternalSyntheticThrowCCEIfNotNull$178$5b888b6b8a06c044ebff764588480198db071ec6f17d78b86d37ef1d3b96bbab$0
-androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$$InternalSyntheticThrowCCEIfNotNull$178$5b888b6b8a06c044ebff764588480198db071ec6f17d78b86d37ef1d3b96bbab$1
-androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$$InternalSyntheticThrowCCEIfNotNull$180$a4d911081e3242b8e95ee28be239d6f311aa2e66f7281e89afd4af97344dfc3d$0
+androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$$InternalSyntheticThrowCCEIfNotNull$204$5b888b6b8a06c044ebff764588480198db071ec6f17d78b86d37ef1d3b96bbab$0
+androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$$InternalSyntheticThrowCCEIfNotNull$204$5b888b6b8a06c044ebff764588480198db071ec6f17d78b86d37ef1d3b96bbab$1
+androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$$InternalSyntheticThrowCCEIfNotNull$231$a4d911081e3242b8e95ee28be239d6f311aa2e66f7281e89afd4af97344dfc3d$0
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$Api24Impl:
     public static final androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$Api24Impl INSTANCE
     static void <clinit>()
@@ -57337,7 +57087,7 @@ androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$onSen
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$scheduleScrollEventIfNeeded$1:
     public final void invoke()
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$scheduleScrollEventIfNeededLambda$1:
-    public static void invoke$69()
+    public static void invoke$68()
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$semanticComparator$$inlined$thenBy$1:
     public final synthetic androidx.compose.ui.node.LayoutNode$$InternalSyntheticLambda$1$ad19c1ade945c1b410181ff043145a1bd393feeda5d933dd1d351f56359fcea4$0 $comparator
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$sendSubtreeChangeAccessibilityEvents$1
@@ -57345,7 +57095,7 @@ androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$sendS
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$sortByGeometryGroupings$2$1
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$sortByGeometryGroupings$2$2
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$sortByGeometryGroupings$2:
-    public static java.lang.Integer invoke$9()
+    public static java.lang.Integer invoke$8()
 androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat:
     public static final int $stable
     public static final androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat$Companion Companion
@@ -57409,7 +57159,7 @@ androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$LocalSavedStateR
 androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$LocalView$1:
     public static android.view.View invoke$1()
 androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$ProvideAndroidCompositionLocals$1$1:
-    public final void invoke$68()
+    public final void invoke$67()
 androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$ProvideAndroidCompositionLocals$2$1:
     public final androidx.compose.runtime.DisposableEffectResult invoke()
 androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$ProvideAndroidCompositionLocals$3:
@@ -57420,8 +57170,6 @@ androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$obtainImageVecto
     public final androidx.compose.runtime.DisposableEffectResult invoke()
 androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$obtainResourceIdCache$1$1:
     public final androidx.compose.runtime.DisposableEffectResult invoke()
-androidx.compose.ui.platform.AndroidCompositionLocals_androidKt:
-    public static final androidx.compose.runtime.StaticProvidableCompositionLocal getLocalContext()
 androidx.compose.ui.platform.AndroidFontResourceLoader:
     public static final int $stable
     public final android.content.Context context
@@ -57448,6 +57196,7 @@ androidx.compose.ui.platform.AndroidTextToolbar:
     static void <clinit>()
     public final int getStatus()
     public final void hide()
+    public final void showMenu()
 androidx.compose.ui.platform.AndroidUiDispatcher$Companion$Main$2$dispatcher$1:
     public int label
     public final java.lang.Object invoke$4()
@@ -57593,7 +57342,7 @@ androidx.compose.ui.platform.EncodeHelper:
 androidx.compose.ui.platform.GlobalSnapshotManager$ensureStarted$1:
     public final java.lang.Object invoke$4()
 androidx.compose.ui.platform.GlobalSnapshotManager$ensureStarted$2:
-    public final void invoke$44()
+    public final void invoke$43()
 androidx.compose.ui.platform.GlobalSnapshotManager:
     public static final int $stable
     public static final androidx.compose.ui.platform.GlobalSnapshotManager INSTANCE
@@ -57613,7 +57362,7 @@ androidx.compose.ui.platform.InfiniteAnimationPolicyKt$$InternalSyntheticThrowCC
 androidx.compose.ui.platform.InfiniteAnimationPolicyKt$withInfiniteAnimationFrameNanos$2
 androidx.compose.ui.platform.InfiniteAnimationPolicyKt
 androidx.compose.ui.platform.InputMethodSession$createInputConnection$1$1:
-    public static void invoke$70()
+    public static void invoke$69()
 androidx.compose.ui.platform.InputMethodSession:
     public static android.view.inputmethod.InputConnection createInputConnection()
     public static void dispose()
@@ -57649,9 +57398,9 @@ androidx.compose.ui.platform.OutlineResolver:
     public static void updateCacheWithRect()
     public static void updateCacheWithRoundRect()
 androidx.compose.ui.platform.PlatformTextInputMethodRequest
-androidx.compose.ui.platform.PlatformTextInputModifierNodeKt$$InternalSyntheticThrowCCEIfNotNull$194$2ed3c0b113b81a457a962d97ce7e17b96d3c42f6f70edfec8b9b2fe9251b3070$0
+androidx.compose.ui.platform.PlatformTextInputModifierNodeKt$$InternalSyntheticThrowCCEIfNotNull$189$2ed3c0b113b81a457a962d97ce7e17b96d3c42f6f70edfec8b9b2fe9251b3070$0
 androidx.compose.ui.platform.PlatformTextInputModifierNodeKt$LocalChainedPlatformTextInputInterceptor$1:
-    public static void invoke$71()
+    public static void invoke$70()
 androidx.compose.ui.platform.PlatformTextInputSession:
     public abstract android.view.View getView()
     public abstract void startInputMethod(androidx.compose.foundation.text.input.internal.LegacyTextInputMethodRequest,kotlin.coroutines.jvm.internal.ContinuationImpl)
@@ -57677,10 +57426,10 @@ androidx.compose.ui.platform.RenderNodeApi29:
     public final androidx.compose.ui.platform.AndroidComposeView ownerView
     static void <clinit>()
 androidx.compose.ui.platform.RenderNodeLayer$Companion$getMatrix$1:
-    public static void invoke$72()
+    public static void invoke$71()
 androidx.compose.ui.platform.RenderNodeLayer$Companion
 androidx.compose.ui.platform.RenderNodeLayer$updateDisplayList$1$1:
-    public static void invoke$73()
+    public static void invoke$72()
 androidx.compose.ui.platform.RenderNodeLayer:
     public static final int $stable
     public static final androidx.compose.ui.platform.RenderNodeLayer$Companion Companion
@@ -57715,11 +57464,10 @@ androidx.compose.ui.platform.SemanticsUtils_androidKt:
 androidx.compose.ui.platform.SoftwareKeyboardController:
     public abstract void hide()
     public abstract void show()
-androidx.compose.ui.platform.TextToolbar$-CC
 androidx.compose.ui.platform.TextToolbar:
     public abstract int getStatus()
     public abstract void hide()
-    public abstract void showMenu(androidx.compose.ui.geometry.Rect,kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function0)
+    public abstract void showMenu()
 androidx.compose.ui.platform.TextToolbarStatus$EnumUnboxingLocalUtility
 androidx.compose.ui.platform.TextToolbarStatus
 androidx.compose.ui.platform.ValueElementSequence
@@ -57740,7 +57488,7 @@ androidx.compose.ui.platform.ViewConfiguration$-CC
 androidx.compose.ui.platform.ViewConfiguration:
     public abstract void getDoubleTapMinTimeMillis()
 androidx.compose.ui.platform.ViewLayer$Companion$getMatrix$1:
-    public static void invoke$74()
+    public static void invoke$73()
 androidx.compose.ui.platform.ViewLayer$Companion:
     public static boolean getHasRetrievedMethod()
     public static boolean getShouldUseDispatchDraw()
@@ -57807,7 +57555,7 @@ androidx.compose.ui.platform.WrappedComposition$setContent$1$1$3:
 androidx.compose.ui.platform.WrappedComposition$setContent$1$1:
     public final void invoke$2()
 androidx.compose.ui.platform.WrappedComposition$setContent$1:
-    public static void invoke$75()
+    public static void invoke$74()
 androidx.compose.ui.platform.WrappedComposition:
     public static androidx.compose.runtime.Composition getOriginal()
     public static androidx.compose.ui.platform.AndroidComposeView getOwner()
@@ -57902,7 +57650,7 @@ androidx.compose.ui.scrollcapture.RelativeScroller:
     public final java.lang.Object scrollTo(float,kotlin.coroutines.jvm.internal.ContinuationImpl)
 androidx.compose.ui.scrollcapture.ScrollCapture$$InternalSyntheticApiModelOutline$2$913b8bf4d8b2b3ed2002f73385578c2f834a5212135e73e207dbb72d9a37483d$0
 androidx.compose.ui.scrollcapture.ScrollCapture$onScrollCaptureSearch$1:
-    public static void invoke$76()
+    public static void invoke$75()
 androidx.compose.ui.scrollcapture.ScrollCapture$onScrollCaptureSearch$2:
     public final java.lang.Comparable invoke()
 androidx.compose.ui.scrollcapture.ScrollCapture$onScrollCaptureSearch$3:
@@ -58264,9 +58012,9 @@ androidx.compose.ui.text.LinkAnnotation:
     public abstract void getLinkInteractionListener()
 androidx.compose.ui.text.LinkInteractionListener
 androidx.compose.ui.text.MultiParagraph$fillBoundingBoxes$1:
-    public final void invoke$78()
+    public final void invoke$77()
 androidx.compose.ui.text.MultiParagraph$getPathForRange$2:
-    public final void invoke$78()
+    public final void invoke$77()
 androidx.compose.ui.text.MultiParagraph:
     public static final int $stable
     static void <clinit>()
@@ -58526,6 +58274,7 @@ androidx.compose.ui.text.TextLayoutResult:
     public final boolean getDidOverflowHeight()
     public static boolean getDidOverflowWidth()
     public static float getFirstBaseline()
+    public final boolean getHasVisualOverflow()
     public static float getHorizontalPosition()
     public static float getLastBaseline()
     public static androidx.compose.ui.text.TextLayoutInput getLayoutInput()
@@ -59362,7 +59111,7 @@ androidx.compose.ui.text.platform.URLSpanCache:
 androidx.compose.ui.text.platform.extensions.PlaceholderExtensions_androidKt$$InternalSyntheticThrowCCEIfNotNull$58$32614fd8d788949766461ebc067dfea79cc99315fa4097a02d518bc6d8b78f1e$0
 androidx.compose.ui.text.platform.extensions.PlaceholderExtensions_androidKt
 androidx.compose.ui.text.platform.extensions.SpannableExtensions_androidKt$setFontAttributes$1:
-    public static void invoke$80()
+    public static void invoke$79()
 androidx.compose.ui.text.platform.extensions.SpannableExtensions_androidKt:
     public static final void setBackground-RPmYEkk(android.text.Spannable,long,int,int)
 androidx.compose.ui.text.platform.extensions.TextPaintExtensions_androidKt
@@ -59665,16 +59414,16 @@ androidx.compose.ui.unit.fontscaling.MathUtils
 androidx.compose.ui.util.ListUtilsKt:
     public static final java.util.ArrayList fastFilterNotNull(java.util.ArrayList)
 androidx.compose.ui.viewinterop.AndroidViewHolder$Companion$OnCommitAffectingUpdate$1:
-    public static void invoke$81()
+    public static void invoke$80()
 androidx.compose.ui.viewinterop.AndroidViewHolder$Companion
 androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$1:
-    public static void invoke$82()
+    public static void invoke$81()
 androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$2:
-    public static void invoke$83()
+    public static void invoke$82()
 androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$3:
-    public final void invoke$84()
+    public final void invoke$83()
 androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$4:
-    public final void invoke$84()
+    public final void invoke$83()
 androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$5$measure$1:
     public final void invoke$3()
 androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$5$measure$2:
@@ -59727,27 +59476,27 @@ androidx.compose.ui.viewinterop.AndroidView_androidKt$AndroidView$2$1
 androidx.compose.ui.viewinterop.AndroidView_androidKt$AndroidView$2$2
 androidx.compose.ui.viewinterop.AndroidView_androidKt$AndroidView$2$3
 androidx.compose.ui.viewinterop.AndroidView_androidKt$AndroidView$3$1:
-    public final void invoke$85()
+    public final void invoke$84()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$AndroidView$3$2:
-    public final void invoke$85()
+    public final void invoke$84()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$AndroidView$4:
     public final synthetic int $$default
     public final void invoke$2()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$NoOpUpdate$1:
-    public static void invoke$86()
+    public static void invoke$85()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$createAndroidViewNodeFactory$1$1:
     public final androidx.compose.ui.node.LayoutNode invoke()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$updateViewHolderParams$1:
-    public static void invoke$87()
+    public static void invoke$86()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$updateViewHolderParams$2:
-    public static void invoke$88()
+    public static void invoke$87()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$updateViewHolderParams$3:
-    public static void invoke$89()
+    public static void invoke$88()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$updateViewHolderParams$4:
-    public static void invoke$90()
+    public static void invoke$89()
 androidx.compose.ui.viewinterop.AndroidView_androidKt$updateViewHolderParams$5$WhenMappings
 androidx.compose.ui.viewinterop.AndroidView_androidKt$updateViewHolderParams$5:
-    public static void invoke$91()
+    public static void invoke$90()
 androidx.compose.ui.viewinterop.AndroidView_androidKt:
     public static final androidx.compose.ui.viewinterop.AndroidView_androidKt$NoOpUpdate$1 NoOpUpdate
     static void <clinit>()
@@ -59873,7 +59622,7 @@ androidx.compose.ui.window.DialogProperties:
     public static int getSecurePolicy()
     public static boolean getUsePlatformDefaultWidth()
 androidx.compose.ui.window.DialogWrapper$2:
-    public static void invoke$92()
+    public static void invoke$91()
 androidx.compose.ui.window.DialogWrapper$WhenMappings
 androidx.compose.ui.window.DialogWrapper:
     public final float maxSupportedElevation
@@ -59882,7 +59631,7 @@ androidx.compose.ui.window.DialogWrapper:
     public static void setLayoutDirection$1()
     public static void setSecurePolicy()
 androidx.compose.ui.window.PopupLayout$Companion$onCommitAffectingPopupPosition$1:
-    public static void invoke$93()
+    public static void invoke$92()
 androidx.compose.ui.window.PopupLayout$Companion
 androidx.compose.ui.window.PopupLayout$Content$4:
     public final void invoke$2()
@@ -61100,7 +60849,7 @@ androidx.lifecycle.ProcessLifecycleOwner:
     public static void dispatchPauseIfNeeded$lifecycle_process_release()
     public final void dispatchStopIfNeeded$lifecycle_process_release()
 androidx.lifecycle.ReportFragment$ActivityInitializationListener
-androidx.lifecycle.ReportFragment$Companion$$InternalSyntheticThrowCCEIfNotNull$190$6606f6a9d6c00feabd13f693204c7c685bcfd577a1c056fdbb01af5d22a24ba7$0
+androidx.lifecycle.ReportFragment$Companion$$InternalSyntheticThrowCCEIfNotNull$244$6606f6a9d6c00feabd13f693204c7c685bcfd577a1c056fdbb01af5d22a24ba7$0
 androidx.lifecycle.ReportFragment$Companion:
     public static androidx.lifecycle.ReportFragment get()
 androidx.lifecycle.ReportFragment$LifecycleCallbacks$Companion:
@@ -63367,10 +63116,10 @@ com.moviedeck.app.MainActivity:
     public static android.os.PowerManager$WakeLock getPlaybackWakeLock$app_release()
     public static final boolean isTvUiRef$lambda$2()
     public static final kotlin.Unit onPipClosedRef$lambda$3()
-    public final void setOnPipClosedRef$app_release(kotlin.jvm.functions.Function0)
+    public static void setOnPipClosedRef$app_release()
     public static void setPlaybackWakeLock$app_release()
-    public final void setTvUiRef$app_release(kotlin.jvm.functions.Function0)
-    public final void setVideoPlayingRef$app_release(kotlin.jvm.functions.Function0)
+    public static void setTvUiRef$app_release()
+    public static void setVideoPlayingRef$app_release()
     public static final boolean videoPlayingRef$lambda$0()
 com.moviedeck.app.MainActivityKt$$InternalSyntheticLambda$1$74211ffc20151fd4db7f7dc45216716608e92e5cada0b0a9cd33747c328c3cb6$6:
     public final synthetic com.moviedeck.app.viewmodel.DeckViewModel f$0
@@ -63393,31 +63142,31 @@ com.moviedeck.app.MainActivityKt$MovieDeckApp$13$1$1:
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$10$1:
     public final void invoke$31()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$11$1:
-    public final void invoke$94()
+    public final void invoke$93()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$12$1:
-    public final void invoke$95()
+    public final void invoke$94()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$13$1:
-    public final void invoke$96()
+    public final void invoke$95()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$14$1:
-    public final void invoke$97()
+    public final void invoke$96()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$15$1:
-    public static void invoke$98()
+    public static void invoke$97()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$3$1:
     public final void invoke$31()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$4$1:
     public final void invoke$31()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$5$1:
-    public final void invoke$94()
+    public final void invoke$93()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$6$1:
-    public final void invoke$95()
+    public final void invoke$94()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$7$1:
-    public final void invoke$96()
+    public final void invoke$95()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$8$1:
-    public final void invoke$97()
+    public final void invoke$96()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13$2$9$1:
     public final void invoke$31()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$13:
-    public static void invoke$99()
+    public static void invoke$98()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$2$1:
     public final java.lang.Object invoke$4()
 com.moviedeck.app.MainActivityKt$MovieDeckApp$3$1$1:
@@ -63435,7 +63184,6 @@ com.moviedeck.app.MainActivityKt$MovieDeckApp$9$1:
     public final java.lang.Object invoke$4()
 com.moviedeck.app.MainActivityKt$WhenMappings
 com.moviedeck.app.MainActivityKt:
-    public static final com.moviedeck.app.viewmodel.DeckUiState MovieDeckApp$lambda$0(androidx.compose.runtime.MutableState)
     public static final void MovieDeckApp$lambda$40(androidx.compose.runtime.MutableState,boolean)
     public static final void MovieDeckApp$lambda$51(androidx.compose.runtime.MutableIntState,int)
 com.moviedeck.app.R$drawable
@@ -63445,10 +63193,10 @@ com.moviedeck.app.data.AppSettings:
     static void <clinit>()
     public static com.moviedeck.app.data.AppSettings copy()
     public static java.lang.String getAccentId()
-    public final boolean getDisableSubtitlesByDefault()
-    public final int getLastTab()
+    public static boolean getDisableSubtitlesByDefault()
+    public static int getLastTab()
     public static java.lang.String getStreamFormat()
-    public final float getSubtitleScale()
+    public static float getSubtitleScale()
     public static java.lang.String getThemeId()
     public final boolean getUse24HourClock()
 com.moviedeck.app.data.AuthSession:
@@ -63482,7 +63230,6 @@ com.moviedeck.app.data.EpgProgram:
 com.moviedeck.app.data.FavouriteEntry:
     static void <clinit>()
     public static java.lang.String getExtension()
-    public final java.lang.String getId()
     public static java.lang.String getImageUrl()
     public static int getItemId()
     public static com.moviedeck.app.data.MediaKind getKind()
@@ -63504,18 +63251,12 @@ com.moviedeck.app.data.LocalStore:
     static void <clinit>()
     public static void addRecentLive()
     public final java.io.File catalogFile()
-    public final boolean isTrialUnlocked()
     public static com.moviedeck.app.data.CatalogData loadCatalog()
     public static com.moviedeck.app.data.XtreamCredentials loadCredentials()
     public static com.moviedeck.app.data.AppSettings loadSettings()
     public static com.moviedeck.app.data.UserInfo loadUserInfo()
     public static void saveFavourites()
     public static void saveSettings()
-    public static void setCachedCodeHashes()
-    public static void setTrialUnlocked()
-    public static void setUnlockedCodeHash()
-    public static long trialFirstLaunchAt()
-    public static java.lang.String unlockedCodeHash()
 com.moviedeck.app.data.MediaKind:
     public static final synthetic kotlin.enums.EnumEntries $ENTRIES
     public static final enum com.moviedeck.app.data.MediaKind MOVIE
@@ -63525,12 +63266,13 @@ com.moviedeck.app.data.PlaybackMedia:
     public final com.moviedeck.app.data.SeriesEpisode nextEpisode
     static void <clinit>()
     public static java.lang.String getAlternateLiveUrl()
-    public final java.lang.String getImageUrl()
+    public static java.lang.String getImageUrl()
     public final com.moviedeck.app.data.MediaKind getKind()
     public static void getNextEpisode()
     public static com.moviedeck.app.data.SeriesItem getSeriesItem()
+    public final int getStreamId()
     public static java.lang.String getSubtitle()
-    public final java.lang.String getTitle()
+    public static java.lang.String getTitle()
 com.moviedeck.app.data.SeriesDetail
 com.moviedeck.app.data.SeriesEpisode
 com.moviedeck.app.data.SeriesItem:
@@ -63544,8 +63286,6 @@ com.moviedeck.app.data.SeriesItem:
     public static java.lang.String getRating()
     public static java.lang.String getReleaseDate()
     public static int getSeriesId()
-com.moviedeck.app.data.TrialCodes$$InternalSyntheticLambda$6$963da48ceb17cc4e76384eaf089663c1cb580143a353a9d5dcd06d7e61e4a36d$0
-com.moviedeck.app.data.TrialCodes
 com.moviedeck.app.data.UserInfo$$InternalSyntheticBackport$1$f7dc17edfd8625d45e8813523a62b72e515598cba2d465f603fc8702b449bc8c$0
 com.moviedeck.app.data.UserInfo:
     static void <clinit>()
@@ -63621,7 +63361,7 @@ com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambd
 com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambda-10$1:
     public final void invoke$2()
 com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambda-11$1:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambda-12$1:
     public final void invoke$2()
 com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambda-13$1:
@@ -63643,7 +63383,7 @@ com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambd
 com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambda-6$1:
     public final void invoke$2()
 com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambda-7$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambda-8$1:
     public final void invoke$2()
 com.moviedeck.app.ui.player.ComposableSingletons$NativeVideoPlayerScreenKt$lambda-9$1:
@@ -63687,25 +63427,25 @@ com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$11
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$13$1:
     public final java.lang.Boolean invoke-ZmokQxo()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$12:
-    public final void invoke$101()
+    public final void invoke$100()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$1:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$2:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$3:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$4$1$1:
     public final void invoke()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$5:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$6$1$1$2:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$6:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$7:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$8:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$1$2$1$9$1$1:
     public final void invoke()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$invoke$lambda$9$lambda$8$lambda$7$$inlined$items$default$1
@@ -63721,7 +63461,7 @@ com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13$invoke$lambda$9$lambda$8$lambda$7$$inlined$items$default$8:
     public final void invoke$19()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$13:
-    public final void invoke$101()
+    public final void invoke$100()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$14$1$2$1$2$1$1:
     public final void invoke()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$14$invoke$lambda$11$lambda$10$lambda$9$$inlined$items$default$1
@@ -63733,7 +63473,7 @@ com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$14$invoke$lambda$11$lambda$10$lambda$9$$inlined$items$default$4:
     public final void invoke$19()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$14:
-    public final void invoke$101()
+    public final void invoke$100()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$5$$InternalSyntheticLambda$3$2b11a55afdc51540e5824534c9a8cdcfcc0eae5be7a759c460f98947cb753562$6:
     public final synthetic androidx.compose.foundation.layout.RowScopeInstance f$1
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$5$1$2$10:
@@ -63745,20 +63485,19 @@ com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$5$1$2$7:
     public final void invoke$2()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$5:
-    public final void invoke$101()
+    public final void invoke$100()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$8$$InternalSyntheticLambda$3$0a521f03c1127e268252ccf593db663c2e4bd478ce132a64ff5d1451f8e3bdf4$0
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$8$$InternalSyntheticLambda$3$0a521f03c1127e268252ccf593db663c2e4bd478ce132a64ff5d1451f8e3bdf4$1
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$8:
-    public final synthetic com.moviedeck.app.data.PlaybackMedia $media
     public final synthetic kotlin.jvm.functions.Function2 $onPlayNextEpisode
     public final synthetic com.moviedeck.app.ui.theme.DeckPalette $palette
     public final synthetic androidx.compose.runtime.MutableIntState $upNextCountdown$delegate
     public final synthetic androidx.compose.runtime.MutableState $upNextDismissed$delegate
-    public final void invoke$101()
+    public final void invoke$100()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$9$1$4$3:
     public final void invoke$2()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$16$9:
-    public final void invoke$101()
+    public final void invoke$100()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$3$1:
     public final java.lang.Object invoke$4()
 com.moviedeck.app.ui.player.NativeVideoPlayerScreenKt$NativeVideoPlayerScreen$4$1:
@@ -63797,13 +63536,13 @@ com.moviedeck.app.ui.screens.ComposableSingletons$LiveTvScreenKt$lambda-1$1:
 com.moviedeck.app.ui.screens.ComposableSingletons$LiveTvScreenKt$lambda-2$1:
     public final void invoke$2()
 com.moviedeck.app.ui.screens.ComposableSingletons$LiveTvScreenKt$lambda-3$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$LiveTvScreenKt$lambda-4$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$LiveTvScreenKt$lambda-5$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$LiveTvScreenKt$lambda-6$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$LiveTvScreenKt:
     public static final com.moviedeck.app.ui.screens.ComposableSingletons$LiveTvScreenKt INSTANCE
     public static kotlin.jvm.functions.Function2 getLambda-1$app_release()
@@ -63823,43 +63562,37 @@ com.moviedeck.app.ui.screens.ComposableSingletons$LoginScreenKt:
 com.moviedeck.app.ui.screens.ComposableSingletons$MovieWebScreenKt$lambda-1$1:
     public final void invoke$2()
 com.moviedeck.app.ui.screens.ComposableSingletons$MovieWebScreenKt$lambda-2$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$MovieWebScreenKt$lambda-3$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$MovieWebScreenKt:
     public static final com.moviedeck.app.ui.screens.ComposableSingletons$MovieWebScreenKt INSTANCE
     public static kotlin.jvm.functions.Function2 getLambda-1$app_release()
     public static kotlin.jvm.functions.Function3 getLambda-2$app_release()
     public static kotlin.jvm.functions.Function3 getLambda-3$app_release()
 com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-1$1:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-2$1:
-    public final void invoke$2()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-3$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-4$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-5$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-6$1:
-    public final void invoke$42()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-7$1:
-    public final void invoke$42()
-com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-8$1:
-    public final void invoke$100()
-com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt$lambda-9$1:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt:
     public static final com.moviedeck.app.ui.screens.ComposableSingletons$SettingsScreenKt INSTANCE
     public static kotlin.jvm.functions.Function3 getLambda-1$app_release()
-    public static kotlin.jvm.functions.Function2 getLambda-2$app_release()
+    public static kotlin.jvm.functions.Function3 getLambda-2$app_release()
     public static kotlin.jvm.functions.Function3 getLambda-3$app_release()
     public static kotlin.jvm.functions.Function3 getLambda-4$app_release()
     public static kotlin.jvm.functions.Function3 getLambda-5$app_release()
     public static kotlin.jvm.functions.Function3 getLambda-6$app_release()
     public static kotlin.jvm.functions.Function3 getLambda-7$app_release()
-    public static kotlin.jvm.functions.Function3 getLambda-8$app_release()
-    public static kotlin.jvm.functions.Function3 getLambda-9$app_release()
 com.moviedeck.app.ui.screens.LiveTvScreenKt$$InternalSyntheticLambda$3$139cae85b0e9e2caac8ff5e9e5af756cbac8cd16b1d903f96473118cbfb6b97e$0
 com.moviedeck.app.ui.screens.LiveTvScreenKt$$InternalSyntheticLambda$3$139cae85b0e9e2caac8ff5e9e5af756cbac8cd16b1d903f96473118cbfb6b97e$10:
     public final synthetic float f$7
@@ -63874,13 +63607,13 @@ com.moviedeck.app.ui.screens.LiveTvScreenKt$LiveTvScreen$4$1:
     public int label
     public final java.lang.Object invoke$4()
 com.moviedeck.app.ui.screens.LiveTvScreenKt$LiveTvScreen$5$3:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.LiveTvScreenKt$LiveTvScreen$5$4$1$1:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.LiveTvScreenKt$LiveTvScreen$5$4$1$2:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.LiveTvScreenKt$LiveTvScreen$5$4$1$3:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.LiveTvScreenKt$LiveTvScreen$5$4$1$5$1$1:
     public final void invoke()
 com.moviedeck.app.ui.screens.LiveTvScreenKt$LiveTvScreen$5$5$1$1$1:
@@ -63947,7 +63680,7 @@ com.moviedeck.app.ui.screens.LiveTvScreenKt:
     public static final boolean LiveTvScreen$lambda$9(androidx.compose.runtime.MutableState)
     public static final long access$LiveTvScreen$lambda$15(androidx.compose.runtime.MutableLongState)
 com.moviedeck.app.ui.screens.LoginScreenKt$LoginScreen$1$1$1$6:
-    public final void invoke$42()
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.LoginScreenKt:
     public static final java.lang.String LoginScreen$lambda$1(androidx.compose.runtime.MutableState)
     public static final java.lang.String LoginScreen$lambda$4(androidx.compose.runtime.MutableState)
@@ -63975,35 +63708,29 @@ com.moviedeck.app.ui.screens.MovieWebScreenKt:
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$1$1:
     public final void invoke$2()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$1:
-    public final void invoke$100()
-com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$2$1$3$1:
-    public final void invoke$2()
+    public final void invoke$99()
+com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$2$1$1$2:
+    public final void invoke$41()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$2$1:
     public final void invoke$2()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$2:
-    public final void invoke$100()
-com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$3$1$1$2:
-    public final void invoke$42()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$3$1:
     public final void invoke$2()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$3:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$4$1:
     public final void invoke$2()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$4:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$5$1:
     public final void invoke$2()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$5:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$6$1:
     public final void invoke$2()
 com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$6:
-    public final void invoke$100()
-com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$7$1:
-    public final void invoke$2()
-com.moviedeck.app.ui.screens.SettingsScreenKt$SettingsScreen$1$1$7:
-    public final void invoke$100()
+    public final void invoke$99()
 com.moviedeck.app.ui.screens.SiteAssetsPathHandler:
     public static java.lang.String guessMime()
     public static android.webkit.WebResourceResponse handle()
@@ -64099,26 +63826,22 @@ com.moviedeck.app.viewmodel.DeckUiState:
     public static final int $stable
     static void <clinit>()
     public static com.moviedeck.app.viewmodel.DeckUiState copy()
-    public final com.moviedeck.app.data.CatalogData getCatalog()
     public final java.util.Map getEpgByChannel()
     public final java.util.Set getEpgLoadingChannelIds()
     public final java.util.List getFavourites()
     public final java.util.List getLiveRecents()
-    public final com.moviedeck.app.data.PlaybackMedia getPlayback()
     public static com.moviedeck.app.data.AuthSession getSession()
+    public final com.moviedeck.app.data.AppSettings getSettings()
     public static java.lang.String getToastMessage()
     public static boolean isSyncingCatalog()
 com.moviedeck.app.viewmodel.DeckViewModel$$InternalSyntheticThrowCCEIfNotNull$157$386f2bbf1b304905d0385c2d250a1fbfa4d2e23b735783291498b0177114cb2a$0
 com.moviedeck.app.viewmodel.DeckViewModel$$InternalSyntheticThrowCCEIfNotNull$157$386f2bbf1b304905d0385c2d250a1fbfa4d2e23b735783291498b0177114cb2a$1
 com.moviedeck.app.viewmodel.DeckViewModel$$InternalSyntheticThrowCCEIfNotNull$157$386f2bbf1b304905d0385c2d250a1fbfa4d2e23b735783291498b0177114cb2a$2
 com.moviedeck.app.viewmodel.DeckViewModel$$InternalSyntheticThrowCCEIfNotNull$157$386f2bbf1b304905d0385c2d250a1fbfa4d2e23b735783291498b0177114cb2a$3
-com.moviedeck.app.viewmodel.DeckViewModel$2:
+com.moviedeck.app.viewmodel.DeckViewModel$3$cached$1:
     public int label
     public final java.lang.Object invoke$4()
-com.moviedeck.app.viewmodel.DeckViewModel$4$cached$1:
-    public int label
-    public final java.lang.Object invoke$4()
-com.moviedeck.app.viewmodel.DeckViewModel$4:
+com.moviedeck.app.viewmodel.DeckViewModel$3:
     public final java.lang.Object invoke$4()
 com.moviedeck.app.viewmodel.DeckViewModel$loadEpgBatch$1$1:
     public final java.lang.Object invoke$4()
@@ -64139,15 +63862,12 @@ com.moviedeck.app.viewmodel.DeckViewModel:
     public final java.util.LinkedHashMap _seriesDetailCache
     static void <clinit>()
     public static void consumeToast()
-    public static kotlinx.coroutines.flow.StateFlow getTrialRevokedFlow()
     public static kotlinx.coroutines.flow.StateFlow getUiState()
-    public final boolean hasPreviousLiveChannel()
-    public static boolean isTrialUnlocked()
+    public static boolean hasPreviousLiveChannel()
     public static void playSeriesEpisode()
     public static void recallPreviousLive()
     public static void signIn()
     public static void signOut()
-    public static long trialRemainingMs()
 kotlin.DeprecationLevel:
     public static final synthetic kotlin.enums.EnumEntries $ENTRIES
     public static final enum kotlin.DeprecationLevel ERROR
@@ -64388,9 +64108,7 @@ kotlin.internal.jdk7.JDK7PlatformImplementations$ReflectSdkVersion:
 kotlin.internal.jdk7.JDK7PlatformImplementations
 kotlin.internal.jdk8.JDK8PlatformImplementations
 kotlin.io.FilesKt__UtilsKt
-kotlin.io.LinesSequence$iterator$1:
-    public static java.lang.String next()
-kotlin.io.TextStreamsKt$readLines$1
+kotlin.io.TextStreamsKt
 kotlin.jvm.functions.Function10
 kotlin.jvm.functions.Function11
 kotlin.jvm.functions.Function13
@@ -64403,8 +64121,7 @@ kotlin.jvm.functions.Function19
 kotlin.jvm.functions.Function20
 kotlin.jvm.functions.Function21
 kotlin.jvm.functions.Function5
-kotlin.jvm.functions.Function6:
-    public abstract java.lang.Object invoke(java.lang.Boolean,androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset,androidx.compose.ui.geometry.Offset,java.lang.Object,java.lang.Object)
+kotlin.jvm.functions.Function6
 kotlin.jvm.functions.Function7
 kotlin.jvm.functions.Function8
 kotlin.jvm.functions.Function9
@@ -64515,7 +64232,6 @@ kotlin.sequences.SequencesKt__SequenceBuilderKt:
     public static kotlin.sequences.SequencesKt__SequenceBuilderKt$sequence$$inlined$Sequence$1 sequence(kotlin.jvm.functions.Function2)
 kotlin.sequences.SequencesKt__SequencesKt:
     public static kotlin.sequences.Sequence asSequence(java.util.Iterator)
-    public static kotlin.sequences.Sequence constrainOnce(kotlin.sequences.Sequence)
 kotlin.sequences.SequencesKt___SequencesKt$filterNotNull$1:
     public final java.lang.Boolean invoke$8()
 kotlin.sequences.SequencesKt___SequencesKt
@@ -64671,7 +64387,7 @@ kotlinx.coroutines.CoroutineExceptionHandler:
 kotlinx.coroutines.CoroutineExceptionHandlerKt:
     public static final java.lang.Throwable handlerException(java.lang.Throwable,java.lang.Throwable)
 kotlinx.coroutines.CoroutineId$$InternalSyntheticBackport$1$2b7cb1301806cb43cf4d42689484004904fc70136481df3bae2bf06fdcc87183$0
-kotlinx.coroutines.CoroutineId$$InternalSyntheticThrowCCEIfNotNull$328$a7d8b984f14ef6811fc36f0d030a1c8a7f27075d192601697212118d266ca07a$0
+kotlinx.coroutines.CoroutineId$$InternalSyntheticThrowCCEIfNotNull$331$a7d8b984f14ef6811fc36f0d030a1c8a7f27075d192601697212118d266ca07a$0
 kotlinx.coroutines.CoroutineId$$InternalSyntheticThrowCCEIfNotNull$36$db4fcf294f73e0414b61d779f72a560fad56831e560e6b71def36fecaf64a8d1$0
 kotlinx.coroutines.CoroutineId$Key
 kotlinx.coroutines.CoroutineId
@@ -65013,7 +64729,6 @@ kotlinx.coroutines.flow.DistinctFlowImpl:
     public final kotlinx.coroutines.flow.FlowKt__DistinctKt$defaultAreEquivalent$1 areEquivalent
     public final kotlinx.coroutines.flow.FlowKt__DistinctKt$defaultKeySelector$1 keySelector
 kotlinx.coroutines.flow.FlowKt:
-    public static final kotlinx.coroutines.flow.ReadonlyStateFlow asStateFlow(kotlinx.coroutines.flow.StateFlowImpl)
     public static final kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest mapLatest(kotlinx.coroutines.flow.Flow,kotlin.jvm.functions.Function2)
     public static final kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest transformLatest(kotlinx.coroutines.flow.Flow,kotlin.jvm.functions.Function3)
 kotlinx.coroutines.flow.FlowKt__BuildersKt$flowOf$$inlined$unsafeFlow$2
@@ -65055,7 +64770,7 @@ kotlinx.coroutines.flow.ReadonlyStateFlow:
 kotlinx.coroutines.flow.SafeFlow:
     public static java.lang.Object collectSafely()
 kotlinx.coroutines.flow.SharedFlow
-kotlinx.coroutines.flow.SharedFlowImpl$$InternalSyntheticThrowCCEIfNotNull$212$8a81ae7abf994ef8d5da0c3a1e1fcc00bff1251b789a1cb954e12c66d854807b$0
+kotlinx.coroutines.flow.SharedFlowImpl$$InternalSyntheticThrowCCEIfNotNull$241$8a81ae7abf994ef8d5da0c3a1e1fcc00bff1251b789a1cb954e12c66d854807b$0
 kotlinx.coroutines.flow.SharedFlowImpl$WhenMappings
 kotlinx.coroutines.flow.SharedFlowImpl:
     public static void cancelEmitter()
@@ -65103,7 +64818,7 @@ kotlinx.coroutines.flow.StartedWhileSubscribed$command$2:
     public final java.lang.Object invoke$44()
 kotlinx.coroutines.flow.StartedWhileSubscribed:
     public final kotlinx.coroutines.flow.Flow command(kotlinx.coroutines.flow.internal.SubscriptionCountStateFlow)
-kotlinx.coroutines.flow.StateFlowImpl$$InternalSyntheticThrowCCEIfNotNull$212$f1d1f40a1c8fc04c0a8d71575b6c25dc238f9224ed939db2b509a92e2c81cbda$0
+kotlinx.coroutines.flow.StateFlowImpl$$InternalSyntheticThrowCCEIfNotNull$241$f1d1f40a1c8fc04c0a8d71575b6c25dc238f9224ed939db2b509a92e2c81cbda$0
 kotlinx.coroutines.flow.StateFlowImpl:
     public static kotlinx.coroutines.flow.StateFlowSlot createSlot()
     public static kotlinx.coroutines.flow.StateFlowSlot[] createSlotArray()
@@ -65155,14 +64870,14 @@ kotlinx.coroutines.flow.internal.NullSurrogateKt:
     public static final kotlinx.coroutines.internal.Symbol DONE
     public static final kotlinx.coroutines.internal.Symbol UNINITIALIZED
 kotlinx.coroutines.flow.internal.SafeCollector$collectContextSize$1:
-    public final java.lang.Integer invoke$10()
+    public final java.lang.Integer invoke$9()
 kotlinx.coroutines.flow.internal.SafeCollector:
     public static void checkContext()
     public static void exceptionTransparencyViolated()
 kotlinx.coroutines.flow.internal.SafeCollectorKt$emitFun$1:
     public final java.lang.Object invoke$42()
 kotlinx.coroutines.flow.internal.SafeCollector_commonKt$checkContext$result$1:
-    public final java.lang.Integer invoke$10()
+    public final java.lang.Integer invoke$9()
 kotlinx.coroutines.flow.internal.SafeCollector_commonKt
 kotlinx.coroutines.flow.internal.StackFrameContinuation:
     public final java.lang.StackTraceElement getStackTraceElement()
@@ -65289,8 +65004,8 @@ kotlinx.coroutines.internal.SystemPropsKt__SystemProps_commonKt
 kotlinx.coroutines.internal.ThreadContextKt$countAll$1:
     public static java.lang.Object invoke$48()
 kotlinx.coroutines.internal.ThreadContextKt$findOne$1:
-    public static void invoke$103()
-kotlinx.coroutines.internal.ThreadContextKt$updateState$1$$InternalSyntheticThrowCCEIfNotNull$328$3ff7ef4e574584d34e294bf8ac548819e9de353a79a9bbbdd8ea1b7dd939fd97$0
+    public static void invoke$102()
+kotlinx.coroutines.internal.ThreadContextKt$updateState$1$$InternalSyntheticThrowCCEIfNotNull$331$3ff7ef4e574584d34e294bf8ac548819e9de353a79a9bbbdd8ea1b7dd939fd97$0
 kotlinx.coroutines.internal.ThreadContextKt$updateState$1:
     public static kotlinx.coroutines.internal.ThreadState invoke()
 kotlinx.coroutines.internal.ThreadContextKt:
@@ -66756,11 +66471,11 @@ okio.internal.ZipEntry:
     public static long getSize()
     public static boolean isDirectory()
 okio.internal.ZipFilesKt$readCentralDirectoryZipEntry$1$1:
-    public final void invoke$104()
+    public final void invoke$103()
 okio.internal.ZipFilesKt$readCentralDirectoryZipEntry$1:
-    public final void invoke$104()
+    public final void invoke$103()
 okio.internal.ZipFilesKt$readOrSkipLocalHeader$1:
-    public final void invoke$104()
+    public final void invoke$103()
 okio.internal.ZipFilesKt:
     public static final long filetimeToEpochMillis(long)
 okio.internal._ZlibJvmKt
