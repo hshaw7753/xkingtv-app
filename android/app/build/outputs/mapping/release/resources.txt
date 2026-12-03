@@ -205,6 +205,7 @@ cookieJar
 m
 archDays
 p
+1.0.3
 Red
 r
 s
@@ -219,7 +220,6 @@ x
 information
 ProgressBarRangeInfo
 data:
-1.0.2
 propertyXName
 custom_cache_key
 PRIORITY
@@ -688,8 +688,8 @@ darkseagreen
 MeteringMode
 StripByteCounts
 domain
-MovieDeckWeb
 groupAnchor
+MovieDeckWeb
 TraceCompat
 ahannah
 Link
@@ -1029,8 +1029,8 @@ min
 kotlinx.coroutines.channels.defaultBu...
 ExoPlayer:WakeLockManager
 androidx.media3.exoplayer.downloadSer...
-application/javascript
 Exclusion
+application/javascript
 supports
 getBoolean
 SEEK
@@ -1793,8 +1793,8 @@ segment
 V1
 Disabled
 javaName
-slug
 US
+slug
 testTag
 V5
 unreachable
@@ -4641,8 +4641,8 @@ tan
 salmon
 ACTION_COPY
 RESULT_UNSUPPORTED_ART_VERSION
-webp
 Pragma
+webp
 webm
 aquaman
 TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA

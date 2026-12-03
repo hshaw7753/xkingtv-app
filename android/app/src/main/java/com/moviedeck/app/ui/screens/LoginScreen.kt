@@ -54,10 +54,11 @@ import com.moviedeck.app.ui.theme.tvFocused
 fun LoginScreen(
     isSigningIn: Boolean,
     errorMessage: String?,
+    initialUsername: String = "",
     onSignIn: (String, String) -> Unit
 ) {
     val palette = LocalDeckPalette.current
-    var username by remember { mutableStateOf("") }
+    var username by remember { mutableStateOf(initialUsername) }
     var password by remember { mutableStateOf("") }
 
     Box(

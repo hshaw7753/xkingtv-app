@@ -86,6 +86,10 @@ class MainActivity : ComponentActivity() {
     internal var playbackWakeLock: android.os.PowerManager.WakeLock? = null
     internal var playbackSession: android.media.session.MediaSession? = null
 
+    // Current playing title for the MediaSession metadata (Fire TV shows it
+    // on the now-playing overlay / ambient card).
+    internal var sessionTitleRef: () -> String = { "" }
+
     // Fire TV's Ambient screensaver starts on idle even mid-playback; the one
     // thing it always respects is an active MediaSession in PLAYING state
     // (same mechanism Netflix/YT use). We run a bare playing session while
@@ -111,6 +115,19 @@ class MainActivity : ComponentActivity() {
                             sessionTickPosition,
                             1f,
                             System.currentTimeMillis()
+                        )
+                        .build()
+                )
+                val title = sessionTitleRef().ifBlank { "Live TV" }
+                s.setMetadata(
+                    android.media.MediaMetadata.Builder()
+                        .putString(
+                            android.media.MediaMetadata.METADATA_KEY_TITLE,
+                            title
+                        )
+                        .putString(
+                            android.media.MediaMetadata.METADATA_KEY_ARTIST,
+                            "XKing TV NI Premium VOD"
                         )
                         .build()
                 )
@@ -330,6 +347,7 @@ fun MovieDeckApp(viewModel: DeckViewModel, updater: AppUpdater) {
         LoginScreen(
             isSigningIn = isSigningIn,
             errorMessage = loginError,
+            initialUsername = viewModel.lastUsername(),
             onSignIn = { username, password ->
                 isSigningIn = true
                 loginError = null
@@ -362,6 +380,7 @@ fun MovieDeckApp(viewModel: DeckViewModel, updater: AppUpdater) {
     // Wire PiP gates for onUserLeaveHint (plain Activity callback, no recomposition)
     (context.findActivity() as? MainActivity)?.let { act ->
         act.videoPlayingRef = { viewModel.uiState.value.playback != null || webHolder.playerOpen }
+        act.sessionTitleRef = { viewModel.uiState.value.playback?.title ?: "" }
         act.isTvUiRef = {
             (act.getSystemService(android.content.Context.UI_MODE_SERVICE) as? android.app.UiModeManager)
                 ?.currentModeType == Configuration.UI_MODE_TYPE_TELEVISION

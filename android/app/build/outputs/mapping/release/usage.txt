@@ -54152,7 +54152,6 @@ androidx.compose.ui.graphics.ClipOp
 androidx.compose.ui.graphics.Color$Companion:
     public static long getBlue-0d7_KjU()
     public static long getRed-0d7_KjU()
-    public static long getTransparent-0d7_KjU()
     public static long getUnspecified-0d7_KjU()
 androidx.compose.ui.graphics.Color:
     public static final androidx.compose.ui.graphics.Color$Companion Companion
@@ -63108,16 +63107,20 @@ com.moviedeck.app.MainActivity$onCreate$1:
     public final void invoke$2()
 com.moviedeck.app.MainActivity:
     public static final int $stable
-    public static synthetic kotlin.Unit $r8$lambda$BadFtiHB6P5hirZs_KGp2_oT2Cw()
     public static synthetic boolean $r8$lambda$NuOiF7osXpLNLYD8DrJRaIkEdbI()
-    public static synthetic boolean $r8$lambda$_9j0UbcVVih2HWKCtEhQevjPeME()
+    public static synthetic java.lang.String $r8$lambda$_61dqeoIM5R3ISgsknCUQh2nO34()
+    public static synthetic boolean $r8$lambda$gIgrviNpXBeh3NH4mr3jTPeetts()
+    public static synthetic kotlin.Unit $r8$lambda$kcmMhlEOAcDzrpKFN7QX_l8z70s()
     static void <clinit>()
     public static android.media.session.MediaSession getPlaybackSession$app_release()
     public static android.os.PowerManager$WakeLock getPlaybackWakeLock$app_release()
-    public static final boolean isTvUiRef$lambda$2()
-    public static final kotlin.Unit onPipClosedRef$lambda$3()
+    public static kotlin.jvm.functions.Function0 getSessionTitleRef$app_release()
+    public static final boolean isTvUiRef$lambda$3()
+    public static final kotlin.Unit onPipClosedRef$lambda$4()
+    public static final java.lang.String sessionTitleRef$lambda$1()
     public static void setOnPipClosedRef$app_release()
     public static void setPlaybackWakeLock$app_release()
+    public static void setSessionTitleRef$app_release()
     public static void setTvUiRef$app_release()
     public static void setVideoPlayingRef$app_release()
     public static final boolean videoPlayingRef$lambda$0()
@@ -63252,7 +63255,6 @@ com.moviedeck.app.data.LocalStore:
     public static void addRecentLive()
     public final java.io.File catalogFile()
     public static com.moviedeck.app.data.CatalogData loadCatalog()
-    public static com.moviedeck.app.data.XtreamCredentials loadCredentials()
     public static com.moviedeck.app.data.AppSettings loadSettings()
     public static com.moviedeck.app.data.UserInfo loadUserInfo()
     public static void saveFavourites()
@@ -63679,6 +63681,8 @@ com.moviedeck.app.ui.screens.LiveTvScreenKt:
     public static final java.lang.String LiveTvScreen$lambda$6(androidx.compose.runtime.MutableState)
     public static final boolean LiveTvScreen$lambda$9(androidx.compose.runtime.MutableState)
     public static final long access$LiveTvScreen$lambda$15(androidx.compose.runtime.MutableLongState)
+com.moviedeck.app.ui.screens.LoginScreenKt$$InternalSyntheticLambda$2$7b36ee8bd458cd98d7a2a014f657f7c15c9ea5cbca93ff354fc98e38fda7707c$3:
+    public final synthetic int f$5
 com.moviedeck.app.ui.screens.LoginScreenKt$LoginScreen$1$1$1$6:
     public final void invoke$41()
 com.moviedeck.app.ui.screens.LoginScreenKt:
@@ -63752,7 +63756,7 @@ com.moviedeck.app.ui.theme.DeckPalette:
     static void <clinit>()
     public static com.moviedeck.app.ui.theme.DeckPalette copy-dVHXu7A()
     public static long getAccentSecondary-0d7_KjU()
-    public static long getBackground-0d7_KjU()
+    public final long getBackground-0d7_KjU()
     public final long getBorder-0d7_KjU()
     public static long getGold-0d7_KjU()
     public final long getLiveRed-0d7_KjU()
@@ -63864,6 +63868,7 @@ com.moviedeck.app.viewmodel.DeckViewModel:
     public static void consumeToast()
     public static kotlinx.coroutines.flow.StateFlow getUiState()
     public static boolean hasPreviousLiveChannel()
+    public static java.lang.String lastUsername()
     public static void playSeriesEpisode()
     public static void recallPreviousLive()
     public static void signIn()

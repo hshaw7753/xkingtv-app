@@ -154,6 +154,9 @@ class DeckViewModel(private val localStore: LocalStore) : ViewModel() {
         }
     }
 
+    /** Last signed-in username, for prefilling the login screen. */
+    fun lastUsername(): String = localStore.loadCredentials()?.username ?: ""
+
     fun toggleFavourite(entry: FavouriteEntry) {
         val current = _uiState.value.favourites
         val next = if (current.any { it.id == entry.id }) {
