@@ -13,8 +13,8 @@ android {
         // API 21+ so 1st/2nd-gen Fire TV Stick (Android 5/6) can install
         minSdk = 21
         targetSdk = 35
-        versionCode = 4
-        versionName = "1.0.3"
+        versionCode = 5
+        versionName = "1.0.4"
 
         // Hidden Xtream Codes portal DNS — compiled into BuildConfig, never displayed in the UI.
         buildConfigField("String", "XTREAM_BASE_URL", "\"http://simplemedia.tech\"")
